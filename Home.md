@@ -15,6 +15,7 @@
  <center><small>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</small></center><br/>
 
 #####Cenário 2.
+
  <center><small>Fig.2 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando MAF, janela de 10k comportando 296 SNPs</small></center><br/>
  
 #####Cenário 3.
