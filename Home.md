@@ -1,10 +1,6 @@
 
 ---
 title: "<center> <h1>Análises Exploratórias<center> <h1>"
-author: ''
-date: "28 de junho de 2016"
-output: html_document
----
 
 <br/>
 <p style="text-align: justify;">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p>
@@ -15,17 +11,15 @@ output: html_document
 <p style="text-align: justify;"> SFS formados por todos os SNPs em três cenários diferentes: 1) SFS utilizando LogMAF; 2) SFS utilizando MAF; 3) SFS utilizando MAFs acima de 1%, visando excluir variantes muito raras.<br/><br/>
 
 #####Cenário 1.
-![title](/LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_coding_positive.png)
+![](![title](/LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_coding_positive.png))
 
  <center><small>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</small></center><br/>
 
 #####Cenário 2.
-
- ![title](/LuizCarlosMachado/positive_selection/Figures/seg_rodada/sfs_coding_positive.png)
  <center><small>Fig.2 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando MAF, janela de 10k comportando 296 SNPs</small></center><br/>
  
 #####Cenário 3.
-![title](/LuizCarlosMachado/positive_selection/Figures/ter_rodada/sfs_coding_positive.png)
+![](![title](/LuizCarlosMachado/positive_selection/Figures/ter_rodada/sfs_coding_positive.png))
 <center><small>Fig.3 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu,usando MAFs maiores que 1%, janela de 10k comportando 59 SNPs</small></center><br/>
 
 <p style="text-align: justify;">É importante ressaltar que nesse cenário, o corte de frequência foi resposável pela queda de SNPs selecionados de 296 para 59, formando um cenário com poucas variantes. Aumentamos a janela para 20k (o dobro dos cenários mostrados) objetivando conseguir um número maior de SNPs com o mesmo corte inicial de MAF, e obtivemos 77 SNPs. Quanto maior a janela, maior a diversidade se aproxima da média genomica, como o ganho de SNPs não foi significativo, mantivemos a janela de 10k.<br/><br/>
@@ -35,19 +29,16 @@ output: html_document
 <p> SFS formados por SNPs não-sinônimos em três cenários diferentes: 1) SFS utilizando LogMAF; 2) SFS utilizando MAF; 3) SFS utilizando MAFs acima de 1%, visando excluir variantes muito raras.<br/><br/>
 
 ##### Cenário 1.
-
- ![title](/LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_non_synonymous_positive.png)
+![](![title](/LuizCarlosMachado/positive_selection/Figures/ter_rodada/sfs_coding_positive.png))
 <center><small>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</small></center><br/>
 
-
 #####Cenário 2.
-
- ![title](/LuizCarlosMachado/positive_selection/Figures/seg_rodada/sfs_non_synonymous_positive.png)
+![]( ![title](/LuizCarlosMachado/positive_selection/Figures/seg_rodada/sfs_non_synonymous_positive.png))
  <center><small>Fig.2 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando MAF, janela de 10k comportando 296 SNPs</small></center><br/>
  
  
 #####Cenário 3.
-![title](/LuizCarlosMachado/positive_selectionFigures/ter_rodada/sfs_non_synonymous_positive.png)
+![](![title](/LuizCarlosMachado/positive_selectionFigures/ter_rodada/sfs_non_synonymous_positive.png))
 <center><small>Fig.3 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu,usando MAFs maiores que 1%, janela de 10k comportando 59 SNPs</small></center><br/>
 
 
@@ -55,19 +46,15 @@ output: html_document
 <p> SFS formados por SNPs sinônimos em três cenários diferentes: 1) SFS utilizando LogMAF; 2) SFS utilizando MAF; 3) SFS utilizando MAFs acima de 1%, visando excluir variantes muito raras.<br/><br/>
 
 ##### Cenário 1.
-
- ![title](/LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_synonymous_positive.png)
+![]( ![title](/LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_synonymous_positive.png))
 <center><small>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</small></center><br/>
 
-
 #####Cenário 2.
-
- ![title](/LuizCarlosMachado/positive_selection/Figures/seg_rodada/sfs_synonymous_positive.png)
+![]( ![title](/LuizCarlosMachado/positive_selection/Figures/seg_rodada/sfs_synonymous_positive.png))
  <center><small>Fig.2 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando MAF, janela de 10k comportando 296 SNPs</small></center><br/>
  
- 
 #####Cenário 3.
-![title](/LuizCarlosMachado/positive_selection/Figures/ter_rodada/sfs_synonymous_positive.png)
+![](![title](/LuizCarlosMachado/positive_selection/Figures/ter_rodada/sfs_synonymous_positive.png))
 <center><small>Fig.3 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu,usando MAFs maiores que 1%, janela de 10k comportando 59 SNPs</small></center>
 
 
