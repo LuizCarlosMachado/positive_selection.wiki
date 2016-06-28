@@ -10,7 +10,7 @@
 <p style="text-align: justify;"> SFS formados por todos os SNPs em três cenários diferentes: 1) SFS utilizando LogMAF; 2) SFS utilizando MAF; 3) SFS utilizando MAFs acima de 1%, visando excluir variantes muito raras.<br/><br/>
 
 #####Cenário 1.
-![](![title](/positive_selection/Figures/prim_rodada/sfs_coding_positive.png))
+![](LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_coding_positive.png)
 
  <center><small>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</small></center><br/>
 
