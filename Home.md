@@ -1,7 +1,6 @@
 
 <center> <h1>Análises Exploratórias<center> <h1>
 
-<br/>
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p>
 
 <p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu. Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos, e esses, comparamos com o resto do genoma. No total, temos 30 genes e o número de SNPs variam nos cenários propostos <br/><br/>
@@ -12,7 +11,7 @@
 #####Cenário 1.
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_coding_positive.png)
 
- <center>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</center>
+ <sub>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs<sub>>
 
 #####Cenário 2.
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/seg_rodada/sfs_coding_positive.png)
