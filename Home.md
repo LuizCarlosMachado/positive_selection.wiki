@@ -1,6 +1,5 @@
 
----
-title: "<center> <h1>Análises Exploratórias<center> <h1>"
+<center> <h1>Análises Exploratórias<center> <h1>
 
 <br/>
 <p style="text-align: justify;">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p>
@@ -11,7 +10,7 @@ title: "<center> <h1>Análises Exploratórias<center> <h1>"
 <p style="text-align: justify;"> SFS formados por todos os SNPs em três cenários diferentes: 1) SFS utilizando LogMAF; 2) SFS utilizando MAF; 3) SFS utilizando MAFs acima de 1%, visando excluir variantes muito raras.<br/><br/>
 
 #####Cenário 1.
-![](![title](/LuizCarlosMachado/positive_selection/Figures/prim_rodada/sfs_coding_positive.png))
+![](![title](/positive_selection/Figures/prim_rodada/sfs_coding_positive.png))
 
  <center><small>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 10k comportando 296 SNPs</small></center><br/>
 
