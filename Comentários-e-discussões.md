@@ -2,7 +2,7 @@
 
 - Alguns comentários sobre o documento
 
- - [X] Organize a wiki para ter um "home" e um documento separado em que vamos colocando resultados e discussões.
+ - [] Organize a wiki para ter um "home" e um documento separado em que vamos colocando resultados e discussões.
 
  - Coloque sempre a data associada a cada atualização (inclusão de novas análises, etc). Veja a wiki do projeto de RNAseq para ter uma ideia.
  
