@@ -4,13 +4,13 @@
 
  - [X] Organize a wiki para ter um "home" e um documento separado em que vamos colocando resultados e discussões.
 
- - Coloque sempre a data associada a cada atualização (inclusão de novas análises, etc). Veja a wiki do projeto de RNAseq para ter uma ideia.
+ - [X]Coloque sempre a data associada a cada atualização (inclusão de novas análises, etc). Veja a wiki do projeto de RNAseq para ter uma ideia.
  
- - Justificativa inicial está clara e convincente. O complemento ideal seria a inclusão da lista de genes ou uma ideia de quantos genes pertencem a esse conjunto.
+ - [X]Justificativa inicial está clara e convincente. O complemento ideal seria a inclusão da lista de genes ou uma ideia de quantos genes pertencem a esse conjunto.
 
- - A análise é descrita como fazendo o seguinte: "escolhemos os sítios altamente diferenciados entre europeus e africanos, e esses, comparamos com o resto do genoma". Isso dá a impressão que só foram comprados os próprios sítios altamente diferenciados, que hipotetizamos estarem sob seleção. Mas na verdade deve haver uma janela em torno dos sítios selecionados. Tente deixar isso mais claro.
+ - [X] A análise é descrita como fazendo o seguinte: "escolhemos os sítios altamente diferenciados entre europeus e africanos, e esses, comparamos com o resto do genoma". Isso dá a impressão que só foram comprados os próprios sítios altamente diferenciados, que hipotetizamos estarem sob seleção. Mas na verdade deve haver uma janela em torno dos sítios selecionados. Tente deixar isso mais claro.
 
- - Você fala que janela de 10k comporta 296 SNPs. Isso significa que há uma janela para cada um dos genes selecionados. Novamente, veja que é importante saber quantos genes temos. 
+ - [X] Você fala que janela de 10k comporta 296 SNPs. Isso significa que há uma janela para cada um dos genes selecionados. Novamente, veja que é importante saber quantos genes temos. 
 
  - Quando você diz "É importante ressaltar que nesse cenário..." você não explicita qual dos cenários tem em mente.
 
