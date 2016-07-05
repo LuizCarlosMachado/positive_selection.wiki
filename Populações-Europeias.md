@@ -1,3 +1,9 @@
+```{r}
+summary(cars$dist)
+summary(cars$speed)
+```
+
+
 <div align="center"><h2>Análises Exploratórias de Populações Europeias</h2></div>
 
 
