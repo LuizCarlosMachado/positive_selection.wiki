@@ -2,7 +2,10 @@
 
 
 <div align="center"><h2>Análises Exploratórias de Populações Europeias</h2></div>
-
+<math>
+	
+	(<box>Pd1 + <box>Pd2 + <box>Pb) <over> <box>Pn </box>))
+</math>
 
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p><br/>
 
