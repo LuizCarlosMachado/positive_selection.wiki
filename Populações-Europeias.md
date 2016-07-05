@@ -77,3 +77,30 @@
 - Criar um sumário dos dados, afim de facilitar a observação padrões claros nas amostras, que algumas vezes se perdem nas análises (algo parecido com a tabela que o Jonatas criou, contendo o número das variáveis para todas as populações)
 - montar uma tabela de contingência, contendo variantes sinônimas e não-sinônimas, e testar se existe diferença na distribuiçao dessas variantes entre controle e amostra, para diferentes cortes de MAF e tamanhos de janelas, utilizando o teste de fisher
 - Refazer as análises com outras regiões e populações, seguindo Colonna ou pesquisando genes selecionados positivamente em diferentes partes do mundo.
+
+
+#### Summary load dos genes da janela (30kb)
+|selection |GeneName | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
+|:---------|:--------|-----:|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
+|positive  |CELSR1   |   101|  0.98| 50| 51| 26|  14|   9| 0.98| 0.88|     0.30| 12.21|
+|positive  |ATP6V1H  |     6|  1.00|  5|  1|  4|   1|   0| 5.00| 0.25|     0.20| 18.91|
+|positive  |FOXP1    |     8|  1.00|  4|  4|  1|   2|   1| 1.00| 3.00|     0.60| 14.98|
+|positive  |TRMU     |     9|  1.00|  5|  4|  1|   3|   1| 1.25| 4.00|     0.80| 18.35|
+|positive  |SMYD3    |    10|  1.00|  6|  4|  4|   2|   0| 1.50| 0.50|     0.25| 13.69|
+|positive  |RB1      |    10|  1.00|  6|  4|  2|   2|   2| 1.50| 2.00|     0.67| 19.15|
+|positive  |HIP1     |    11|  1.00|  4|  7|  1|   3|   0| 0.57| 3.00|     0.38| 16.05|
+|positive  |PRKCH    |    11|  1.00|  7|  4|  6|   1|   0| 1.75| 0.17|     0.10| 16.58|
+|positive  |ZEB1     |    12|  1.00|  9|  3|  5|   3|   1| 3.00| 0.80|     0.50| 13.96|
+|positive  |MAP4K2   |    13|  1.00|  8|  5|  3|   4|   1| 1.60| 1.67|     0.62| 19.74|
+|positive  |RASGRP2  |    13|  1.00| 10|  3|  4|   0|   6| 3.33| 1.50|     0.86| 21.80|
+|positive  |LRRC4B   |    14|  1.00|  7|  7|  5|   0|   2| 1.00| 0.40|     0.17| 11.15|
+|positive  |EPHA6    |    17|  1.00|  7| 10|  3|   2|   2| 0.70| 1.33|     0.31| 14.73|
+|positive  |OSGIN1   |    17|  1.00| 10|  7|  4|   4|   2| 1.43| 1.50|     0.55| 15.07|
+|positive  |GALNT5   |    18|  1.00| 14|  4|  8|   5|   1| 3.50| 0.75|     0.50| 15.67|
+|positive  |ARHGAP10 |    19|  1.00|  9| 10|  4|   5|   0| 0.90| 1.25|     0.36| 16.38|
+|positive  |TLR1     |    20|  1.00| 15|  5|  5|   6|   4| 3.00| 2.00|     1.00| 14.97|
+|positive  |PYGM     |    21|  1.00| 14|  7|  6|   6|   2| 2.00| 1.33|     0.62| 20.97|
+|positive  |NECAB2   |    21|  1.00| 12|  9|  5|   6|   1| 1.33| 1.40|     0.50| 13.58|
+|positive  |TLR6     |    22|  1.00| 16|  6| 14|   1|   1| 2.67| 0.14|     0.10|  6.70|
+|positive  |TLR10    |    26|  1.00| 18|  8| 14|   3|   1| 2.25| 0.29|     0.18|  9.82|
+|positive  |CNTNAP4  |    28|  1.00| 14| 14|  7|   4|   3| 1.00| 1.00|     0.33| 13.41|
