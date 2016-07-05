@@ -84,7 +84,7 @@ As anotações do PolyPhen determinam um SNP não-sinônimo ($$\Pn$$) como:  pro
 
 <math>
 	
-	(<box>Pd1+<box>Pd2+<box>Pb)<over><box>Pn</box>)
+	(<box>Pd1+<box>Pd2+<box>Pb) <over> <box>Pn</box>))
 </math>
 
 |selection |GeneName | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
