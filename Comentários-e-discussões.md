@@ -4,9 +4,9 @@
 
  - [X] Organize a wiki para ter um "home" e um documento separado em que vamos colocando resultados e discussões.
 
- - [X]Coloque sempre a data associada a cada atualização (inclusão de novas análises, etc). Veja a wiki do projeto de RNAseq para ter uma ideia.
+ - [X] Coloque sempre a data associada a cada atualização (inclusão de novas análises, etc). Veja a wiki do projeto de RNAseq para ter uma ideia.
  
- - [X]Justificativa inicial está clara e convincente. O complemento ideal seria a inclusão da lista de genes ou uma ideia de quantos genes pertencem a esse conjunto.
+ - [X] Justificativa inicial está clara e convincente. O complemento ideal seria a inclusão da lista de genes ou uma ideia de quantos genes pertencem a esse conjunto.
 
  - [X] A análise é descrita como fazendo o seguinte: "escolhemos os sítios altamente diferenciados entre europeus e africanos, e esses, comparamos com o resto do genoma". Isso dá a impressão que só foram comprados os próprios sítios altamente diferenciados, que hipotetizamos estarem sob seleção. Mas na verdade deve haver uma janela em torno dos sítios selecionados. Tente deixar isso mais claro.
 
