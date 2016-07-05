@@ -82,6 +82,8 @@
 **Summary load dos genes da janela (30kb)**
 As anotações do PolyPhen determinam um SNP não-sinônimo ($$\Pn$$) como:  probably damaging ($$Pd1$$) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen.
 
+$$\sum_{k=1}^Nk(N-k+1)$$
+
 |selection |GeneName | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
 |:---------|:--------|-----:|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
 |positive  |CELSR1   |   101|  0.98| 50| 51| 26|  14|   9| 0.98| 0.88|     0.30| 12.21|
