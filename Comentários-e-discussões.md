@@ -12,7 +12,7 @@
 
  - [X] Você fala que janela de 10k comporta 296 SNPs. Isso significa que há uma janela para cada um dos genes selecionados. Novamente, veja que é importante saber quantos genes temos. 
 
- - Quando você diz "É importante ressaltar que nesse cenário..." você não explicita qual dos cenários tem em mente.
+ - [X] Quando você diz "É importante ressaltar que nesse cenário..." você não explicita qual dos cenários tem em mente.
 
 - Comentários sobre planejamento.
 
