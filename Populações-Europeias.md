@@ -32,7 +32,7 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/ter_rodada/sfs_coding_positive.png)
 <div align="center"><sub>Fig.3 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu,usando MAFs maiores que 1%, janela de 10k comportando 59 SNPs<sub></div><br/>
 
-<p align="justify">É importante ressaltar que nesse cenário, o corte de frequência foi resposável pela queda de SNPs selecionados de 296 para 59, formando um cenário com poucas variantes. Aumentamos a janela para 20k (o dobro dos cenários mostrados) objetivando conseguir um número maior de SNPs com o mesmo corte inicial de MAF, e obtivemos 77 SNPs. Quanto maior a janela, maior a diversidade se aproxima da média genomica, como o ganho de SNPs não foi significativo, mantivemos a janela de 10k.<br/><br/>
+<p align="justify">É importante ressaltar que o cenário 3, em todas as variáveis analisadas, o corte de frequência foi responsável por uma grande queda de SNPs selecionados (de 296 para 59), formando um cenário com poucas variantes. Quanto maior a janela, maior a diversidade se aproxima da média genômica, assim, ainda serão testadas diferentes tamanhos de janelas visando aumentar o número de SNPs sem que a diversidade atinja limites que prejudique nossa análise .<br/><br/>
 
 
 #### Não-Sinônimos
