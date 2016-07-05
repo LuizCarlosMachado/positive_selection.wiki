@@ -80,6 +80,7 @@
 
 
 **Summary load dos genes da janela (30kb)**
+
 |selection |GeneName | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
 |:---------|:--------|-----:|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
 |positive  |CELSR1   |   101|  0.98| 50| 51| 26|  14|   9| 0.98| 0.88|     0.30| 12.21|
