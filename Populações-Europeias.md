@@ -1,9 +1,4 @@
-```{r}
-"ABCA12"       "AGAP1"        "ARHGAP10"     "ATP1A1"       "ATP6V1H"      "CD226"       
-"CELSR1"       "CNTNAP4"      "CYP26B1"      "DNAJB6"       "FOXP1"        "MTHFD2L"     
-"NECAB2"       "OSGIN1"       "PDE7B"        "PYGM"         "RCBTB2"       "RP11-47I22.3"
-"SF1"          "SMYD3"        "TLR1"         "ZEB1" 
-```
+
 
 
 <div align="center"><h2>Análises Exploratórias de Populações Europeias</h2></div>
