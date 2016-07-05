@@ -4,12 +4,6 @@
 <div align="center"><h2>Análises Exploratórias de Populações Europeias</h2></div>
 
 
-<math>
-	C <box>dV<sub>out</sub><over>dt</box> = I<sub>b</sub>
-	&tanh;(<box>κ(V<sub>in</sub>-V<sub>out</sub>)<over>2</box>)
-</math>
-
-
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p><br/>
 
 <p align="justify"> Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu. Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 20 kb, formadas por 10 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. No total, temos 22 genes e o número de SNPs variam nos cenários propostos. <br/><br/>
@@ -86,34 +80,30 @@
 
 
 **Summary load dos genes da janela (30kb)**
-As anotações do PolyPhen determinam um SNP não-sinônimo ($$\Pn$$) como:  probably damaging ($$Pd1$$) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen.
+<p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 34 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen<p><br/>
 
-<math>
-	
-	(<box>Pd1+<box>Pd2+<box>Pb) <over> <box>Pn</box>))
-</math>
 
-|selection |GeneName | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
-|:---------|:--------|-----:|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
-|positive  |CELSR1   |   101|  0.98| 50| 51| 26|  14|   9| 0.98| 0.88|     0.30| 12.21|
-|positive  |ATP6V1H  |     6|  1.00|  5|  1|  4|   1|   0| 5.00| 0.25|     0.20| 18.91|
-|positive  |FOXP1    |     8|  1.00|  4|  4|  1|   2|   1| 1.00| 3.00|     0.60| 14.98|
-|positive  |TRMU     |     9|  1.00|  5|  4|  1|   3|   1| 1.25| 4.00|     0.80| 18.35|
-|positive  |SMYD3    |    10|  1.00|  6|  4|  4|   2|   0| 1.50| 0.50|     0.25| 13.69|
-|positive  |RB1      |    10|  1.00|  6|  4|  2|   2|   2| 1.50| 2.00|     0.67| 19.15|
-|positive  |HIP1     |    11|  1.00|  4|  7|  1|   3|   0| 0.57| 3.00|     0.38| 16.05|
-|positive  |PRKCH    |    11|  1.00|  7|  4|  6|   1|   0| 1.75| 0.17|     0.10| 16.58|
-|positive  |ZEB1     |    12|  1.00|  9|  3|  5|   3|   1| 3.00| 0.80|     0.50| 13.96|
-|positive  |MAP4K2   |    13|  1.00|  8|  5|  3|   4|   1| 1.60| 1.67|     0.62| 19.74|
-|positive  |RASGRP2  |    13|  1.00| 10|  3|  4|   0|   6| 3.33| 1.50|     0.86| 21.80|
-|positive  |LRRC4B   |    14|  1.00|  7|  7|  5|   0|   2| 1.00| 0.40|     0.17| 11.15|
-|positive  |EPHA6    |    17|  1.00|  7| 10|  3|   2|   2| 0.70| 1.33|     0.31| 14.73|
-|positive  |OSGIN1   |    17|  1.00| 10|  7|  4|   4|   2| 1.43| 1.50|     0.55| 15.07|
-|positive  |GALNT5   |    18|  1.00| 14|  4|  8|   5|   1| 3.50| 0.75|     0.50| 15.67|
-|positive  |ARHGAP10 |    19|  1.00|  9| 10|  4|   5|   0| 0.90| 1.25|     0.36| 16.38|
-|positive  |TLR1     |    20|  1.00| 15|  5|  5|   6|   4| 3.00| 2.00|     1.00| 14.97|
-|positive  |PYGM     |    21|  1.00| 14|  7|  6|   6|   2| 2.00| 1.33|     0.62| 20.97|
-|positive  |NECAB2   |    21|  1.00| 12|  9|  5|   6|   1| 1.33| 1.40|     0.50| 13.58|
-|positive  |TLR6     |    22|  1.00| 16|  6| 14|   1|   1| 2.67| 0.14|     0.10|  6.70|
-|positive  |TLR10    |    26|  1.00| 18|  8| 14|   3|   1| 2.25| 0.29|     0.18|  9.82|
-|positive  |CNTNAP4  |    28|  1.00| 14| 14|  7|   4|   3| 1.00| 1.00|     0.33| 13.41|
+|GeneName | n_snp| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
+|:--------|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
+|CELSR1   |   101| 50| 51| 26|  14|   9| 0.98| 0.88|     0.30| 12.21|
+|ATP6V1H  |     6|  5|  1|  4|   1|   0| 5.00| 0.25|     0.20| 18.91|
+|FOXP1    |     8|  4|  4|  1|   2|   1| 1.00| 3.00|     0.60| 14.98|
+|TRMU     |     9|  5|  4|  1|   3|   1| 1.25| 4.00|     0.80| 18.35|
+|SMYD3    |    10|  6|  4|  4|   2|   0| 1.50| 0.50|     0.25| 13.69|
+|RB1      |    10|  6|  4|  2|   2|   2| 1.50| 2.00|     0.67| 19.15|
+|HIP1     |    11|  4|  7|  1|   3|   0| 0.57| 3.00|     0.38| 16.05|
+|PRKCH    |    11|  7|  4|  6|   1|   0| 1.75| 0.17|     0.10| 16.58|
+|ZEB1     |    12|  9|  3|  5|   3|   1| 3.00| 0.80|     0.50| 13.96|
+|MAP4K2   |    13|  8|  5|  3|   4|   1| 1.60| 1.67|     0.62| 19.74|
+|RASGRP2  |    13| 10|  3|  4|   0|   6| 3.33| 1.50|     0.86| 21.80|
+|LRRC4B   |    14|  7|  7|  5|   0|   2| 1.00| 0.40|     0.17| 11.15|
+|EPHA6    |    17|  7| 10|  3|   2|   2| 0.70| 1.33|     0.31| 14.73|
+|OSGIN1   |    17| 10|  7|  4|   4|   2| 1.43| 1.50|     0.55| 15.07|
+|GALNT5   |    18| 14|  4|  8|   5|   1| 3.50| 0.75|     0.50| 15.67|
+|ARHGAP10 |    19|  9| 10|  4|   5|   0| 0.90| 1.25|     0.36| 16.38|
+|TLR1     |    20| 15|  5|  5|   6|   4| 3.00| 2.00|     1.00| 14.97|
+|PYGM     |    21| 14|  7|  6|   6|   2| 2.00| 1.33|     0.62| 20.97|
+|NECAB2   |    21| 12|  9|  5|   6|   1| 1.33| 1.40|     0.50| 13.58|
+|TLR6     |    22| 16|  6| 14|   1|   1| 2.67| 0.14|     0.10|  6.70|
+|TLR10    |    26| 18|  8| 14|   3|   1| 2.25| 0.29|     0.18|  9.82|
+|CNTNAP4  |    28| 14| 14|  7|   4|   3| 1.00| 1.00|     0.33| 13.41|
