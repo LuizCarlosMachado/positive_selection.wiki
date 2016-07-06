@@ -112,4 +112,202 @@
 
 
 ---------------------------------------------------------------------------------------------------------------
-<table><tr><th>CHR</th><th>POS</th><th>GeneName</th><th>POP</th><th>Consequencetotranscript</th></tr><tr><td>1</td><td>116935068</td><td>ATP1A1</td><td>EUR</td><td>downstream_gene_variant;intron_variant;</td></tr><tr><td>14</td><td>62038307</td><td>na</td><td>EUR</td><td>intron_variant;NMD_transcript_variant;upstream_gene_variant;</td></tr><tr><td>4</td><td>38803255</td><td>TLR1</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>2</td><td>215975232</td><td>ABCA12</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>16</td><td>76523792</td><td>CNTNAP4</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>15</td><td>34258834</td><td>AVEN</td><td>EUR</td><td>intron_variant;upstream_gene_variant;</td></tr><tr><td>22</td><td>46771921</td><td>CELSR1</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>2</td><td>72368190</td><td>CYP26B1</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>10</td><td>31786137</td><td>ZEB1</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>7</td><td>75238617</td><td>HIP1</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>13</td><td>72272535</td><td>DACH1</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>18</td><td>67624554</td><td>CD226</td><td>EUR</td><td>intron_variant;upstream_gene_variant;</td></tr><tr><td>4</td><td>148820303</td><td>ARHGAP10</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>16</td><td>84007565</td><td>NECAB2</td><td>EUR</td><td>intron_variant;upstream_gene_variant;</td></tr><tr><td>4</td><td>75036044</td><td>MTHFD2L</td><td>EUR</td><td>intron_variant;NMD_transcript_variant;</td></tr><tr><td>2</td><td>29980408</td><td>ALK</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>6</td><td>136516257</td><td>PDE7B</td><td>EUR</td><td>3_prime_UTR_variant;intron_variant;nc_transcript_variant;upstream_gene_variant;</td></tr><tr><td>13</td><td>49067103</td><td>RCBTB2</td><td>EUR</td><td>intron_variant;upstream_gene_variant;</td></tr><tr><td>1</td><td>246074181</td><td>SMYD3</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>3</td><td>188675732</td><td>TPRG1</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>3</td><td>188703960</td><td>TPRG1</td><td>EUR</td><td>downstream_gene_variant;intron_variant;nc_transcript_variant;</td></tr><tr><td>7</td><td>157197114</td><td>DNAJB6</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>11</td><td>19620227</td><td>NAV2</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>7</td><td>146401434</td><td>CNTNAP2</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>11</td><td>64532579</td><td>SF1</td><td>EUR</td><td>3_prime_UTR_variant;downstream_gene_variant;NMD_transcript_variant;upstream_gene_variant;</td></tr><tr><td>8</td><td>54704553</td><td>ATP6V1H</td><td>EUR</td><td>downstream_gene_variant;intron_variant;nc_transcript_variant;NMD_transcript_variant;</td></tr><tr><td>2</td><td>158126458</td><td>GALNT5</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>19</td><td>51062940</td><td>LRRC4B</td><td>EUR</td><td>intron_variant;upstream_gene_variant;</td></tr><tr><td>17</td><td>73349497</td><td>GRB2</td><td>EUR</td><td>intron_variant;nc_transcript_variant;</td></tr><tr><td>3</td><td>71088268</td><td>FOXP1</td><td>EUR</td><td>downstream_gene_variant;intron_variant;NMD_transcript_variant;</td></tr><tr><td>2</td><td>236886196</td><td>AGAP1</td><td>EUR</td><td>intron_variant;</td></tr><tr><td>3</td><td>96610897</td><td>EPHA6</td><td>EUR</td><td>intron_variant;</td></tr></table>
+{| class="wikitable"
+! CHR
+! POS
+! GeneName
+! POP
+! Consequencetotranscript
+|-
+| 1
+| 116935068
+| ATP1A1
+| EUR
+| downstream_gene_variant;intron_variant;
+|-
+| 14
+| 62038307
+| na
+| EUR
+| intron_variant;NMD_transcript_variant;upstream_gene_variant;
+|-
+| 4
+| 38803255
+| TLR1
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 2
+| 215975232
+| ABCA12
+| EUR
+| intron_variant;
+|-
+| 16
+| 76523792
+| CNTNAP4
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 15
+| 34258834
+| AVEN
+| EUR
+| intron_variant;upstream_gene_variant;
+|-
+| 22
+| 46771921
+| CELSR1
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 2
+| 72368190
+| CYP26B1
+| EUR
+| intron_variant;
+|-
+| 10
+| 31786137
+| ZEB1
+| EUR
+| intron_variant;
+|-
+| 7
+| 75238617
+| HIP1
+| EUR
+| intron_variant;
+|-
+| 13
+| 72272535
+| DACH1
+| EUR
+| intron_variant;
+|-
+| 18
+| 67624554
+| CD226
+| EUR
+| intron_variant;upstream_gene_variant;
+|-
+| 4
+| 148820303
+| ARHGAP10
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 16
+| 84007565
+| NECAB2
+| EUR
+| intron_variant;upstream_gene_variant;
+|-
+| 4
+| 75036044
+| MTHFD2L
+| EUR
+| intron_variant;NMD_transcript_variant;
+|-
+| 2
+| 29980408
+| ALK
+| EUR
+| intron_variant;
+|-
+| 6
+| 136516257
+| PDE7B
+| EUR
+| 3_prime_UTR_variant;intron_variant;nc_transcript_variant;upstream_gene_variant;
+|-
+| 13
+| 49067103
+| RCBTB2
+| EUR
+| intron_variant;upstream_gene_variant;
+|-
+| 1
+| 246074181
+| SMYD3
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 3
+| 188675732
+| TPRG1
+| EUR
+| intron_variant;
+|-
+| 3
+| 188703960
+| TPRG1
+| EUR
+| downstream_gene_variant;intron_variant;nc_transcript_variant;
+|-
+| 7
+| 157197114
+| DNAJB6
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 11
+| 19620227
+| NAV2
+| EUR
+| intron_variant;
+|-
+| 7
+| 146401434
+| CNTNAP2
+| EUR
+| intron_variant;
+|-
+| 11
+| 64532579
+| SF1
+| EUR
+| 3_prime_UTR_variant;downstream_gene_variant;NMD_transcript_variant;upstream_gene_variant;
+|-
+| 8
+| 54704553
+| ATP6V1H
+| EUR
+| downstream_gene_variant;intron_variant;nc_transcript_variant;NMD_transcript_variant;
+|-
+| 2
+| 158126458
+| GALNT5
+| EUR
+| intron_variant;
+|-
+| 19
+| 51062940
+| LRRC4B
+| EUR
+| intron_variant;upstream_gene_variant;
+|-
+| 17
+| 73349497
+| GRB2
+| EUR
+| intron_variant;nc_transcript_variant;
+|-
+| 3
+| 71088268
+| FOXP1
+| EUR
+| downstream_gene_variant;intron_variant;NMD_transcript_variant;
+|-
+| 2
+| 236886196
+| AGAP1
+| EUR
+| intron_variant;
+|-
+| 3
+| 96610897
+| EPHA6
+| EUR
+| intron_variant;
+|}
