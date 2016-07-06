@@ -110,238 +110,33 @@
 
 
 
-
----------------------------------------------------------------------------------------------------------------
-<table>
+<style type="text/css">
+.tg  {border-collapse:collapse;border-spacing:0;border-color:#999;border:none;}
+.tg td{font-family:Arial, sans-serif;font-size:14px;padding:10px 5px;border-style:solid;border-width:0px;overflow:hidden;word-break:normal;border-color:#999;color:#444;background-color:#F7FDFA;}
+.tg th{font-family:Arial, sans-serif;font-size:14px;font-weight:normal;padding:10px 5px;border-style:solid;border-width:0px;overflow:hidden;word-break:normal;border-color:#999;color:#fff;background-color:#26ADE4;}
+.tg .tg-baqh{text-align:center;vertical-align:top}
+.tg .tg-lqy6{text-align:right;vertical-align:top}
+.tg .tg-yw4l{vertical-align:top}
+</style>
+<table class="tg">
   <tr>
-    <th>CHR</th>
-    <th>POS</th>
-    <th>GeneName</th>
-    <th>POP</th>
-    <th>Consequencetotranscript</th>
+    <th class="tg-yw4l">Tables</th>
+    <th class="tg-baqh">Are</th>
+    <th class="tg-lqy6">Cool</th>
   </tr>
   <tr>
-    <td>1</td>
-    <td>116935068</td>
-    <td>ATP1A1</td>
-    <td>EUR</td>
-    <td>downstream_gene_variant;intron_variant;</td>
+    <td class="tg-yw4l">col 1 is</td>
+    <td class="tg-baqh">left-aligned</td>
+    <td class="tg-lqy6">$1600</td>
   </tr>
   <tr>
-    <td>14</td>
-    <td>62038307</td>
-    <td>na</td>
-    <td>EUR</td>
-    <td>intron_variant;NMD_transcript_variant;upstream_gene_variant;</td>
+    <td class="tg-yw4l">col 2 is</td>
+    <td class="tg-baqh">centered</td>
+    <td class="tg-lqy6">$12</td>
   </tr>
   <tr>
-    <td>4</td>
-    <td>38803255</td>
-    <td>TLR1</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>215975232</td>
-    <td>ABCA12</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>16</td>
-    <td>76523792</td>
-    <td>CNTNAP4</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>15</td>
-    <td>34258834</td>
-    <td>AVEN</td>
-    <td>EUR</td>
-    <td>intron_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>22</td>
-    <td>46771921</td>
-    <td>CELSR1</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>72368190</td>
-    <td>CYP26B1</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>10</td>
-    <td>31786137</td>
-    <td>ZEB1</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>7</td>
-    <td>75238617</td>
-    <td>HIP1</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>13</td>
-    <td>72272535</td>
-    <td>DACH1</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>18</td>
-    <td>67624554</td>
-    <td>CD226</td>
-    <td>EUR</td>
-    <td>intron_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>148820303</td>
-    <td>ARHGAP10</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>16</td>
-    <td>84007565</td>
-    <td>NECAB2</td>
-    <td>EUR</td>
-    <td>intron_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>4</td>
-    <td>75036044</td>
-    <td>MTHFD2L</td>
-    <td>EUR</td>
-    <td>intron_variant;NMD_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>29980408</td>
-    <td>ALK</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>6</td>
-    <td>136516257</td>
-    <td>PDE7B</td>
-    <td>EUR</td>
-    <td>3_prime_UTR_variant;intron_variant;nc_transcript_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>13</td>
-    <td>49067103</td>
-    <td>RCBTB2</td>
-    <td>EUR</td>
-    <td>intron_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>1</td>
-    <td>246074181</td>
-    <td>SMYD3</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>188675732</td>
-    <td>TPRG1</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>188703960</td>
-    <td>TPRG1</td>
-    <td>EUR</td>
-    <td>downstream_gene_variant;intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>7</td>
-    <td>157197114</td>
-    <td>DNAJB6</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>11</td>
-    <td>19620227</td>
-    <td>NAV2</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>7</td>
-    <td>146401434</td>
-    <td>CNTNAP2</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>11</td>
-    <td>64532579</td>
-    <td>SF1</td>
-    <td>EUR</td>
-    <td>3_prime_UTR_variant;downstream_gene_variant;NMD_transcript_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>8</td>
-    <td>54704553</td>
-    <td>ATP6V1H</td>
-    <td>EUR</td>
-    <td>downstream_gene_variant;intron_variant;nc_transcript_variant;NMD_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>158126458</td>
-    <td>GALNT5</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>19</td>
-    <td>51062940</td>
-    <td>LRRC4B</td>
-    <td>EUR</td>
-    <td>intron_variant;upstream_gene_variant;</td>
-  </tr>
-  <tr>
-    <td>17</td>
-    <td>73349497</td>
-    <td>GRB2</td>
-    <td>EUR</td>
-    <td>intron_variant;nc_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>71088268</td>
-    <td>FOXP1</td>
-    <td>EUR</td>
-    <td>downstream_gene_variant;intron_variant;NMD_transcript_variant;</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>236886196</td>
-    <td>AGAP1</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>96610897</td>
-    <td>EPHA6</td>
-    <td>EUR</td>
-    <td>intron_variant;</td>
+    <td class="tg-yw4l">col 3 is</td>
+    <td class="tg-baqh">right-aligned</td>
+    <td class="tg-lqy6">$1</td>
   </tr>
 </table>
