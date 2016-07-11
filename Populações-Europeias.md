@@ -110,6 +110,7 @@
 
 
 **Tabela de Contingência de variantes europeias**
+
 |Selection  | Pn      | Ps      | 
 |:----------|--------:|--------:|
 |Positive   | 276     | 214     |
