@@ -83,6 +83,7 @@
 <p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 21 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen.<p><br/>
 
 <br/>
+
 |GeneName | n_snp| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
 |:--------|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
 |CELSR1   |   101| 50| 51| 26|  14|   9| 0.98| 0.88|     0.30| 12.21|
@@ -107,6 +108,7 @@
 |TLR6     |    22| 16|  6| 14|   1|   1| 2.67| 0.14|     0.10|  6.70|
 |TLR10    |    26| 18|  8| 14|   3|   1| 2.25| 0.29|     0.18|  9.82|
 |CNTNAP4  |    28| 14| 14|  7|   4|   3| 1.00| 1.00|     0.33| 13.41|
+
 <br/>
 
 **Tabelas de Contingência de variantes europeias, com diferentes cortes iniciais de MAF**
