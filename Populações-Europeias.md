@@ -134,3 +134,16 @@
 |----------:|--------:|--------:|
 |Positive   | 46      | 49      |
 |Control    | 28545   | 27888   |
+
+
+
+
+|             |          Grouping           ||
+First Header  | Second Header | Third Header |
+ ------------ | :-----------: | -----------: |
+Content       |          *Long Cell*        ||
+Content       |   **Cell**    |         Cell |
+
+New section   |     More      |         Data |
+And more      | With an escaped '\|'         ||  
+[Prototype table]
