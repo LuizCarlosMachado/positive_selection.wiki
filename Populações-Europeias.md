@@ -113,8 +113,7 @@
 
 **<div align="center">Tabelas de Contingência de variantes europeias, com diferentes cortes iniciais de MAF</div>**
 
-<center>
-
+<div align="center">
 **MAF maior que zero**
          
 |               | **Pn**  | **Ps**  | 
@@ -139,4 +138,4 @@
 |Positive   | 46      | 49      |
 |Control    | 28545   | 27888   |
 
-</center>
+</div>
