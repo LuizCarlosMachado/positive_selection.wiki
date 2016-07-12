@@ -111,7 +111,7 @@
 
 <br/>
 
-<div align="center">###Tabelas de Contingência de variantes europeias, com diferentes cortes iniciais de MAF</div>
+<div align="center">**Tabelas de Contingência de variantes europeias, com diferentes cortes iniciais de MAF**</div>
 
 **MAF maior que zero**
          
