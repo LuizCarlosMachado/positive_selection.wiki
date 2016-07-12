@@ -109,9 +109,9 @@
 |CNTNAP4  |    28| 14| 14|  7|   4|   3| 1.00| 1.00|     0.33| 13.41|
 
 
-**Tabela de Contingência de variantes europeias**
+**Tabelas de Contingência de variantes europeias, com diferentes cortes iniciais de MAF**
 
-|             MAF > 0           | 
+** MAF maior que zero**          | 
 |Selection  | Pn      | Ps      | 
 |:----------|--------:|--------:| 
 |Positive   | 276     | 214     | 
@@ -119,7 +119,8 @@
 
 
 
-|             MAF > 0.001       |
+**MAF maior que 0.1%**
+
 |Selection  | Pn      | Ps      | 
 |----------:|--------:|--------:|
 |Positive   | 276     | 214     |
