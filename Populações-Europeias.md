@@ -111,7 +111,6 @@
 
 **Tabela de Contingência de variantes europeias**
 
-|             MAF > 0           |     |             MAF > 0.001       |
 |Selection  | Pn      | Ps      |     |Selection  | Pn      | Ps      | 
 |:----------|--------:|--------:|     |----------:|--------:|--------:|
 |Positive   | 276     | 214     |     |Positive   | 276     | 214     |
