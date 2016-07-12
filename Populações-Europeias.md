@@ -113,39 +113,26 @@
 
 *MAF maior que zero*
          
-|Selection  | Pn      | Ps      | 
+|           | Pn      | Ps      | 
 |:----------|--------:|--------:| 
 |Positive   | 276     | 214     | 
 |Control    | 137985  | 91915   |
 
 
+*MAF maior que 0.001*
 
-*MAF maior que 0.1%*
-
-|Selection  | Pn      | Ps      | 
+|           | Pn      | Ps      | 
 |----------:|--------:|--------:|
 |Positive   | 276     | 214     |
 |Control    | 137985  | 91915   |
 
-*MAF maior que 0.05%*
 
-|Selection  | Pn      | Ps      | 
-|----------:|--------:|--------:|
-|Positive   | 96      | 74      |
-|Control    | 35133   | 32581   |
 
-*MAF maior que 0.1%*
+*MAF maior que 0.01%*
 
-|Selection  | Pn      | Ps      | 
+|           | Pn      | Ps      | 
 |----------:|--------:|--------:|
 |Positive   | 46      | 49      |
 |Control    | 28545   | 27888   |
 
 
-
-|      |               |          | Selection |         |
-|------|---------------|----------|-----------|---------|
-|      |               | Positive |           | Control |
-|      | Synonymous    | 214      |           | 91915   |
-| SNPs |               |          |           |         |
-|      | Nonsynonymous | 276      |           | 137985  |
