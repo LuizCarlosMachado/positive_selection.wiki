@@ -111,7 +111,16 @@
 
 **Tabela de Contingência de variantes europeias**
 
-|Selection  | Pn      | Ps      |     |Selection  | Pn      | Ps      | 
-|:----------|--------:|--------:|     |----------:|--------:|--------:|
-|Positive   | 276     | 214     |     |Positive   | 276     | 214     |
-|Control    | 137985  | 91915   |     |Control    | 137985  | 91915   | 
+|             MAF > 0           | 
+|Selection  | Pn      | Ps      | 
+|:----------|--------:|--------:| 
+|Positive   | 276     | 214     | 
+|Control    | 137985  | 91915   |
+
+
+
+|             MAF > 0.001       |
+|Selection  | Pn      | Ps      | 
+|----------:|--------:|--------:|
+|Positive   | 276     | 214     |
+|Control    | 137985  | 91915   |
