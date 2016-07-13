@@ -112,4 +112,7 @@
 *p-value = 0.2493*
 
 **Conclusão parcial**
-<p align="justify">Aparentemente os SFS das amostras e dos controles não apresentam grandes diferenças, sendo necessários alguns testes para determinar se a seleção positiva está afetando as regiões vizinhas dos loci selecionados. Estratégias para verificar a diferença entre os histogramas serão discutidas na próxima seção deste documento.<p><br/>
+
+<p align="justify">O teste exato de Fisher nos mostra que não há diferença na composição de polimorfismo entre a janela selecionada e o controle genômico. As estatísticas utilizadas no violin plot também descartam o acúmulo de variantes deletérias na região de estudo. Podemos ter a ausência do efeito de seleção positiva nas variantes vizinhas, ausência real ou ausência  para as estatísticas utilizada nesse estudo.<p><br/>
+<p align="justify">Outra possibilidade, é que a janela montada, com base nos dados de Colonna, não corresponda a variantes com forte seleção positiva. Essa segunda opção pode ser um erro meu, ao manipular erroneamente os dados da Colonna, ou, seus dados não sejam os ideias para responder nossa pergunta. <p><br/>
+
