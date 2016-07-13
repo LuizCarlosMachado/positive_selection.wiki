@@ -18,12 +18,20 @@
 
   - [X] O que essa análise de SFS lhe informou? Faltou uma conclusão sobre essas análises (ou mesmo sobre o fato delas serem inconclusivas). Mas de qualquer forma, é importante encerrar as análises com uma recado sobre o que elas revelam.
 
- - O sumário dos dados, listando genes usados etc., é importante.
+ - [X] O sumário dos dados, listando genes usados etc., é importante.
 
- - A ideia de uma tabela de contingência é interessante, é uma boa forma de testar se há diferenças entre os genes sob estudo e os controle. Acho interessante. Porém, como você vai lidar com o fato do controle ser definido por um pool de genes gigantesco, em relação aos selecionados? Teria que re-amostrar e ver o resultado da tabela em cada re-amostragem.
+ - [X] A ideia de uma tabela de contingência é interessante, é uma boa forma de testar se há diferenças entre os genes sob estudo e os controle. Acho interessante. Porém, como você vai lidar com o fato do controle ser definido por um pool de genes gigantesco, em relação aos selecionados? Teria que re-amostrar e ver o resultado da tabela em cada re-amostragem.
 
  - [X] Sobre estudar outras regiões, sugiro de início focar nos Europeus, para os quais há mais casos de seleção positiva documentada. 
 
  - Sugiro fazer uma leitura atenta do paper Chun e Fay, pois de certa forma você está replicando as análises deles, porém com outro dataset. Você tb pode considerar que seu estudo examina um conjunto de sítios maior, pois também pode vir a usar o scores que vêem se há mudanças deletérias nas regiões não-codificadoras.
 
- - De modo geral, acho que as análises propostas devem incluir ideias bem objetivas, referentes a coisas que serão feitas de imediato, além de metas mais amplas. Metas específicas são mais fáceis de discutirmos e implementarmos. Acho que você lista metas nessas duas categorias, o que é bom.
+ - [X] De modo geral, acho que as análises propostas devem incluir ideias bem objetivas, referentes a coisas que serão feitas de imediato, além de metas mais amplas. Metas específicas são mais fáceis de discutirmos e implementarmos. Acho que você lista metas nessas duas categorias, o que é bom.
+
+---------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
