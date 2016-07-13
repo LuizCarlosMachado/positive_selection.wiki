@@ -31,11 +31,22 @@
 
 ##### Não-Sinônimos
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_non_synonymous_positive.png)
-<div align="center"><sub>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+<div align="center"><sub>Fig.2 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
 
 ##### Sinônimos
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_synonymous_positive.png)
-<div align="center"><sub>Fig.1 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+<div align="center"><sub>Fig.3 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+
+##### Probably Damaging
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_probably_damaging_positive.png)
+<div align="center"><sub>Fig.4 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+
+#### Estatísticas gerais 
+ 
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
+<div align="center"><sub>Fig.5 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/>
+
+
 
 **Conclusão parcial**
 <p align="justify">Aparentemente os SFS das amostras e dos controles não apresentam grandes diferenças, sendo necessários alguns testes para determinar se a seleção positiva está afetando as regiões vizinhas dos loci selecionados. Estratégias para verificar a diferença entre os histogramas serão discutidas na próxima seção deste documento.<p><br/>
