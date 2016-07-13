@@ -10,7 +10,12 @@
 
 **Genes Selecionados nesta janela**
 ```{r}
- "AL136376.1" "ATP1A1" "SMYD3" "CYP26B1" "GALNT5" "EPHA6" "FOXP1" "AC093677.1" "ARHGAP10" "MTHFD2L" "TLR1"         "TLR10" "TLR6" "PDE7B" "DNAJB6" "HIP1" "ATP6V1H" "ZEB1" "MAP4K2" "PYGM" "RASGRP2" "SF1" "DACH1" "RB1" "RCBTB2"       "PRKCH" "RP11-47I22.3" "RP11-47I22.4" "CNTNAP4" "NECAB2" "OSGIN1" "RP11-505K9.4" "LRRC4B" "CELSR1" "TRMU"   
+"AL136376.1"   "ATP1A1"       "SMYD3"        "CYP26B1"      "GALNT5"       "EPHA6"       
+"FOXP1"        "AC093677.1"   "ARHGAP10"     "MTHFD2L"      "TLR1"         "TLR10"       
+"TLR6"         "PDE7B"        "DNAJB6"       "HIP1"         "ATP6V1H"      "ZEB1"        
+"MAP4K2"       "PYGM"         "RASGRP2"      "SF1"          "DACH1"        "RB1"         
+"RCBTB2"       "PRKCH"        "RP11-47I22.3" "RP11-47I22.4" "CNTNAP4"      "NECAB2"      
+"OSGIN1"       "RP11-505K9.4" "LRRC4B"       "CELSR1"       "TRMU"           
 ```
 
 #### SNPs Codificadores ( Sinônimos e Não Sinônimos)
