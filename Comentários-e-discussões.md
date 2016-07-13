@@ -38,7 +38,7 @@
 
  - O Documento reduziu, como conversamos, os gráficos de MAF seriam redundantes aos de logMAF, e os cortes de MAF reduziriam muito a quantidade de SNP. Assim, estou trabalhando apenas com MAF>0 e gráficos de logMAF. 
 
- - Todo conteúdo gerado do Wiki até o momento tenho documentado, apenas estou colocando atualizações. Mantenho os Wikis anteriores documentados no local,  por que não achei no GitHub o mesmo padrão de controle de versões que eles têm para scripts, achei prudente manter os markdown anteriores salvos.   
+ - Todo conteúdo gerado do Wiki até o momento tenho documentado, apenas estou colocando atualizações. Mantenho os Wikis anteriores documentados no local,  porque não achei no GitHub o mesmo padrão de controle de versões que eles têm para scripts, achei prudente manter os markdown anteriores salvos.   
  
  - A média da taxa de heterezigosidade da janela selecionada de 0.039, e do controle 0.056, vou fazer reamostragens do controle para o tamanho da amostra e monto o gráfico para a próxima rodada.
  
