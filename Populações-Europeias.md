@@ -6,14 +6,11 @@
 
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p><br/>
 
-<p align="justify"> Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu. Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 20 kb, formadas por 10 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. No total, temos 22 genes e o número de SNPs variam nos cenários propostos. <br/><br/>
+<p align="justify"> Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu. Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 490 SNPs compondo 35 genes. <br/><br/>
 
 **Genes Selecionados nesta janela**
 ```{r}
-"ABCA12"       "AGAP1"        "ARHGAP10"     "ATP1A1"       "ATP6V1H"      "CD226"       
-"CELSR1"       "CNTNAP4"      "CYP26B1"      "DNAJB6"       "FOXP1"        "MTHFD2L"     
-"NECAB2"       "OSGIN1"       "PDE7B"        "PYGM"         "RCBTB2"       "RP11-47I22.3"
-"SF1"          "SMYD3"        "TLR1"         "ZEB1" 
+ "AL136376.1" "ATP1A1" "SMYD3" "CYP26B1" "GALNT5" "EPHA6" "FOXP1" "AC093677.1" "ARHGAP10" "MTHFD2L" "TLR1"         "TLR10" "TLR6" "PDE7B" "DNAJB6" "HIP1" "ATP6V1H" "ZEB1" "MAP4K2" "PYGM" "RASGRP2" "SF1" "DACH1" "RB1" "RCBTB2"       "PRKCH" "RP11-47I22.3" "RP11-47I22.4" "CNTNAP4" "NECAB2" "OSGIN1" "RP11-505K9.4" "LRRC4B" "CELSR1" "TRMU"   
 ```
 
 #### SNPs Codificadores ( Sinônimos e Não Sinônimos)
