@@ -42,29 +42,15 @@
 <div align="center"><sub>Fig.4 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
 
 #### Estatísticas gerais 
- 
+ ##### Violin Plot
+
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
 <div align="center"><sub>Fig.5 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/>
-
-
-
-**Conclusão parcial**
-<p align="justify">Aparentemente os SFS das amostras e dos controles não apresentam grandes diferenças, sendo necessários alguns testes para determinar se a seleção positiva está afetando as regiões vizinhas dos loci selecionados. Estratégias para verificar a diferença entre os histogramas serão discutidas na próxima seção deste documento.<p><br/>
-
  
-#### Tarefas para se discutir em reunião
+ ##### Summary load dos genes da janela (30kb)
 
-<p align="justify">Para próxima semana, quais passos seguir? Segue lista de tarefas que acredito serem importantes para esta etapa<p> 
+<p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 21 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen. Para chegarmos a esse conjunto de genes excluímos dos 35 totais aqueles que apresentavam menos de 4 SNPs<p><br/>
 
-- Criar um sumário dos dados, afim de facilitar a observação padrões claros nas amostras, que algumas vezes se perdem nas análises (algo parecido com a tabela que o Jonatas criou, contendo o número das variáveis para todas as populações)
-- montar uma tabela de contingência, contendo variantes sinônimas e não-sinônimas, e testar se existe diferença na distribuiçao dessas variantes entre controle e amostra, para diferentes cortes de MAF e tamanhos de janelas, utilizando o teste de fisher
-- Refazer as análises com outras regiões e populações, seguindo Colonna ou pesquisando genes selecionados positivamente em diferentes partes do mundo.
-
-
-**Summary load dos genes da janela (30kb)**
-<p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 21 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen.<p><br/>
-
-<br/>
 
 |GeneName | n_snp| pn| ps| pb| pd1| pd2| pnps| pdpb| pdelpneu| PHRED|
 |:--------|-----:|--:|--:|--:|---:|---:|----:|----:|--------:|-----:|
@@ -95,6 +81,8 @@
 
 **<div align="center">Tabelas de Contingência de variantes europeias, com diferentes cortes iniciais de MAF</div><br/>**
 
+ ##### Tabela de contingência
+<p align="justify"> Com a recente expansão territorial de nossa espécie, as variantes comuns do genoma humano são, em sua maioria, mais antigas que a saída da África, e suas diferentes frequências entre populações são uma ferramenta valiosa na interpretação dos eventos que levaram à manutenção desses polimorfismos.  Se nossa hipótese estiver correta, a seleção positiva está permitindo a manutenção de variantes em sítios vizinhos por efeito carona. Desta forma, esperamos que ao excluir as variantes raras, que, como visto nos SFS estão presentes em grandes quantidades nas duas categorias, acentuaríamos as diferenças entre controle e a janela selecionada. Para testar se existe diferença  na composição de polimorfismos entre a janela selecionada e genoma, e, se os cortes iniciais de MAFs vão de encontro com nossa previsão, montamos tabelas de contingências para diferentes cortes iniciais de MAFs e expusemos os dados a um teste exato de Fisher. <p><br/>
 
 **MAF maior que zero**
          
@@ -103,6 +91,7 @@
 |**Positive**   | 276     | 214     | 
 |**Control**    | 137985  | 91915   |
 
+*p-value = 0.09673*
 
 **MAF maior que 0.001**
 
@@ -111,11 +100,16 @@
 |**Positive**   | 276     | 214     |
 |**Control**    | 137985  | 91915   |
 
+*p-value = 0.3525*
 
-
-**MAF maior que 0.01%**
+**MAF maior que 0.05**
 
 |               | **Pn**  | **Ps**  | 
 |:-------------:|:-------:|:-------:|
 |**Positive**   | 46      | 49      |
 |**Control**    | 28545   | 27888   |
+
+*p-value = 0.2493*
+
+**Conclusão parcial**
+<p align="justify">Aparentemente os SFS das amostras e dos controles não apresentam grandes diferenças, sendo necessários alguns testes para determinar se a seleção positiva está afetando as regiões vizinhas dos loci selecionados. Estratégias para verificar a diferença entre os histogramas serão discutidas na próxima seção deste documento.<p><br/>
