@@ -44,5 +44,4 @@
  
  - Vou voltar aos dados iniciais da Colonna buscando possíveis erros e pensei também em retomar aquela sua ideia de olhar genes já classicamente descritos como positivamente selecionados.
  
- - Destrinchar o Fay ainda tá na lista é a próxima tarefa que farei. 
-
+ - Destrinchar o Chun e Fay ainda tá na lista é a próxima tarefa que farei. 
