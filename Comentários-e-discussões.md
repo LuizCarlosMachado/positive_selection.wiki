@@ -46,8 +46,8 @@
  
  - Destrinchar o Chun e Fay ainda tá na lista é a próxima tarefa que farei. 
 
-
-** DM em 21-Jul-2016**
+---
+**DM em 21-Jul-2016**
 
 Comentários sobre ["Análises exploratórias de populações Europeias"](https://github.com/LuizCarlosMachado/positive_selection/wiki/Popula%C3%A7%C3%B5es-Europeias)
 
