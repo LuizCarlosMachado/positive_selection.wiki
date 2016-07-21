@@ -45,3 +45,27 @@
  - Vou voltar aos dados iniciais da Colonna buscando possíveis erros e pensei também em retomar aquela sua ideia de olhar genes já classicamente descritos como positivamente selecionados.
  
  - Destrinchar o Chun e Fay ainda tá na lista é a próxima tarefa que farei. 
+
+
+** DM em 21-Jul-2016**
+
+Comentários sobre ["Análises exploratórias de populações Europeias"](https://github.com/LuizCarlosMachado/positive_selection/wiki/Popula%C3%A7%C3%B5es-Europeias)
+
+- Sobre forma, busque trabalhar o texto da maneira melhor possível. Há algumas frases com redação pouco clara, e a minha ideia é que se os textos aqui estiverem claros, eles servirão de ponto de partida para a dissertação. Posso editar alguns trechos para ilustrar formas de melhorar.
+
+ - Um exemplo. Você se refere a "Com essa janela, trabalhamos com 490 SNPs compondo 35 genes", mas na verdade a redação mais fácil de entender seria "Com janelas desse tamanho delimitamos 35 regiões do genoma, dentro das quais há 490 SNPs".  
+
+- Sobre os genes usados, notei alguns casos clássicos de genes selecionados em europeus que não aparecem na lista. Entre esses temos o da lactase (LCT) o um de pigmentação (SLC24A5). Eu acho importante você ter em mãos uma revisão detalhada com base em estudos de seleção no 1000 Genomas, para termos uma lista muito confiável de genes selecionados. Talvez esses dois genes não apareçam como selecionados no 1000G, mas vale verificar. 
+
+- Eu ainda não estou enxergando uma conclusão clara quanto à análise do SFS.
+
+- Tente apresentar os resultados numa sequência apropriada. Por exemplo, me parece quando você explora PdbPn = 1 como critério de inclusão você está definindo quais genes devem entrar nas análises para o teste de enriquecimento de deletérias. Sendo assim, isso deveria vir antes dos resultados apresentados usando os violin plots. Porém, caso os violin plots tenham sido realizados sem esse filtro de PdbPn = 1, isso deveria ser dito.
+
+- Os resultados para a tabela de contingência estão feitos apenas para Pn/Ps, entretanto o seu único resultado significativo é para Pd1. Dois pontos aqui: você precisa explicar o que significa esse "Pd1" (o que está sendo estimado e como). Em segundo lugar, dada essa significância, me parece que para a tabela de contingência seria importante justamente ver se há enriquecimento dessa categoria.
+
+- Na discussão final, você se refere a possíveis erros. Para podermos planejar formas de corrigi-los é importante que você seja mais específico sobre a natureza dos erros dos quais suspeita. Erros no uso das coordenadas com diferentes versões do genoma? Erro ao demarcar a janela?
+
+
+
+
+
