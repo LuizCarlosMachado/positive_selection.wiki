@@ -8,7 +8,7 @@ Discutido em reunião
  - Quantas vezes a janela atinge os genes vizinhos
 
 - Nova abordagem 
- - Partir para uma nova abordagem com genes classicamente descritos como selecionados, todas as análises feitas até agora serão colocadas em uma abordagem baseada em Colonna.
+ - Partir para uma nova abordagem com genes classicamente descritos sob seleção positiva, todas as análises feitas até agora serão colocadas em uma abordagem baseada em Colonna.
 
 
 
