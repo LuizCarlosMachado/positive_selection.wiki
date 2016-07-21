@@ -1,3 +1,18 @@
+**Luiz em 21-Jul-2016**
+
+Discutido em reunião
+
+-Análise exploratória em Europeus
+ - Incluir todos os SNPs
+ - Fazer análise de contingência para Pb1
+ - Quantas vezes a janela atinge os genes vizinhos
+
+-Nova abordagem 
+ - Partir para uma nova abordagem com genes classicamente descritos como selecionados, todas as análises feitas até agora serão colocadas em uma abordagem baseada em Colonna.
+
+
+
+
 **DM em 21-Jul-2016**
 
 Comentários sobre ["Análises exploratórias de populações Europeias"](https://github.com/LuizCarlosMachado/positive_selection/wiki/Popula%C3%A7%C3%B5es-Europeias)
