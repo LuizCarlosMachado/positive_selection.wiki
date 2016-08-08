@@ -7,11 +7,11 @@
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p>
 
 
-<p align="justify">Sob o modelo de varredura seletiva, um alelo selecionado positivamente aumenta de frequência de modo que sua ascensão varre (i.e. diminui) a variação em sítios neutros ligados, reduzindo a diversidade adjacente dentro da população. Assim, a primeira etapa de nossos estudo, foi verificar se nossos dados vão ao encontro a essa previsão teórica. Para isso, a partir dos sítios europeus anotados por Colonna, montamos janelas de tamanhos distintos e medimos a diversidade média dessas janelas e as comparamos com a média da diversidade do genoma. <br/>
+<p align="justify">Sob o modelo de varredura seletiva, um alelo selecionado positivamente aumenta de frequência de modo que sua ascensão varre (i.e. diminui) a variação em sítios neutros ligados, reduzindo a diversidade adjacente dentro da população. Assim, a primeira etapa de nossos estudo, foi verificar se nossos dados vão ao encontro a essa previsão teórica. Para isso, a partir dos sítios europeus anotados por Colonna, montamos janelas de tamanhos distintos e medimos a diversidade média dessas janelas e as comparamos com a média da diversidade do genoma. <br/><br/>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
-<div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div><br/>
+<div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div>
 
 
 <p align="justify"> Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 660 SNPs compondo 35 genes. <br/><br/>
