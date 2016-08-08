@@ -13,7 +13,9 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
 <div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div><br/>
 
+
 <p align="justify"> Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 660 SNPs compondo 35 genes. <br/><br/>
+
 
 **Genes Selecionados nesta janela**
 ```{r}
