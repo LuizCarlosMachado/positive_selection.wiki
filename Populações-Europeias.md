@@ -10,8 +10,8 @@
 <p align="justify">Sob o modelo de varredura seletiva, um alelo selecionado positivamente aumenta de frequência de modo que sua ascensão varre (i.e. diminui) a variação em sítios neutros ligados, reduzindo a diversidade adjacente dentro da população. Assim, a primeira etapa de nossos estudo, foi verificar se nossos dados vão ao encontro a essa previsão teórica. Para isso, a partir dos sítios europeus anotados por Colonna, montamos janelas de tamanhos distintos e medimos a diversidade média dessas janelas e as comparamos com a média da diversidade do genoma. <br/><br/>
 
 ![]
-https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png
-<div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 490 SNPs<sub></div>
+(https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
+<div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div>
 
 <p align="justify"> Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 660 SNPs compondo 35 genes. <br/><br/>
 
