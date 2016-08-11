@@ -58,7 +58,7 @@
  
 #### Summary load dos genes da janela (30kb)
 
-<p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 29 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen.<p><br/>
+<p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen.<p><br/>
 
 
 |GeneName     | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pd1pneu| PHRED|  htz|
@@ -71,11 +71,15 @@
 |ATP1A1       |     7|  1.00|  2|  5|  2|   0|   0| 0.40| 0.00|    0.00| 15.39| 0.02|
 |MTHFD2L      |     7|  1.00|  3|  4|  1|   1|   1| 0.75| 2.00|    0.17| 16.98| 0.00|
 |RCBTB2       |     7|  1.00|  3|  4|  2|   0|   1| 0.75| 0.50|    0.00| 14.34| 0.00|
+|AVEN         |     7|  1.00|  3|  4|  1|   2|   0| 0.75| 2.00|    0.40| 14.11| 0.01|
 |FOXP1        |     8|  1.00|  4|  4|  1|   2|   1| 1.00| 3.00|    0.33| 14.98| 0.00|
 |TRMU         |     9|  1.00|  5|  4|  1|   3|   1| 1.25| 4.00|    0.50| 18.35| 0.03|
 |SMYD3        |    10|  1.00|  6|  4|  4|   2|   0| 1.50| 0.50|    0.25| 13.69| 0.07|
 |CYP26B1      |    10|  1.00|  2|  8|  2|   0|   0| 0.25| 0.00|    0.00|  9.04| 0.04|
+|MEN1         |    10|  1.00|  4|  6|  3|   0|   1| 0.67| 0.33|    0.00| 14.09| 0.05|
 |RB1          |    10|  1.00|  6|  4|  2|   2|   2| 1.50| 2.00|    0.25| 19.15| 0.00|
+|EXOC6B       |    11|  1.00|  5|  6|  2|   2|   1| 0.83| 1.50|    0.22| 14.16| 0.05|
+|MTFR2        |    11|  1.00|  4|  7|  2|   2|   0| 0.57| 1.00|    0.22| 14.61| 0.01|
 |HIP1         |    11|  1.00|  4|  7|  1|   3|   0| 0.57| 3.00|    0.38| 16.05| 0.07|
 |PRKCH        |    11|  1.00|  7|  4|  6|   1|   0| 1.75| 0.17|    0.10| 16.58| 0.05|
 |ZEB1         |    12|  1.00|  9|  3|  5|   3|   1| 3.00| 0.80|    0.33| 13.96| 0.01|
@@ -86,12 +90,14 @@
 |OSGIN1       |    17|  1.00| 10|  7|  4|   4|   2| 1.43| 1.50|    0.31| 15.07| 0.05|
 |GALNT5       |    18|  1.00| 14|  4|  8|   5|   1| 3.50| 0.75|    0.38| 15.67| 0.03|
 |ARHGAP10     |    19|  1.00|  9| 10|  4|   5|   0| 0.90| 1.25|    0.36| 16.38| 0.01|
+|SLC38A8      |    19|  1.00| 10|  9|  4|   4|   2| 1.11| 1.50|    0.27| 14.55| 0.04|
 |TLR1         |    20|  1.00| 15|  5|  5|   6|   4| 3.00| 2.00|    0.43| 14.97| 0.08|
 |PYGM         |    21|  1.00| 14|  7|  6|   6|   2| 2.00| 1.33|    0.40| 20.97| 0.01|
 |NECAB2       |    21|  1.00| 12|  9|  5|   6|   1| 1.33| 1.40|    0.40| 13.58| 0.04|
 |TLR6         |    22|  1.00| 16|  6| 14|   1|   1| 2.67| 0.14|    0.05|  6.70| 0.08|
 |TLR10        |    26|  1.00| 18|  8| 14|   3|   1| 2.25| 0.29|    0.13|  9.82| 0.13|
 |CNTNAP4      |    28|  1.00| 14| 14|  7|   4|   3| 1.00| 1.00|    0.17| 13.41| 0.04|
+|ALK          |    36|  1.00| 18| 18|  9|   6|   3| 1.00| 1.00|    0.20| 15.28| 0.08|
 
 <br/>
 
