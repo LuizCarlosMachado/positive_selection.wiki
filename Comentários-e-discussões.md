@@ -1,7 +1,11 @@
 **Luiz em 12-Ago-2016**
-- Fiz algumas análises, mas ainda faltam 3 coisas nesse mesmo ciclo. 
+
+- Fiz algumas análises, mas ainda faltam algumas tarefas importantes. 
  - Melhorar o controle do gráfico que varia o tamanho das janelas, implementando a reamostragem de janelas de mesmo tamanho das amostras, pra verificar se meus dados estão fora do desvio padrão da media normalizada pelo tamanho.
- - Quero terminar um gráfico de número de SNPs por distância ao locus selecionado, esbarrei no mesmo problema de reamostragem. Acho que ele é importante pra mostrar acúmulo de SNPs em nossas janelas, pra mim isso reforça evidência de Carona.
+ - Quero terminar um gráfico de número de SNPs por distância ao locus selecionado, esbarrei no mesmo problema de reamostragem. Acho que ele é importante pra mostrar acúmulo de SNPs em nossas janelas, pra mim isso reforça evidência de carona.
+ - Tentar esclarecer a história do PnPs.
+
+- Podemos marcar um dia da semana pra eu atualizar o wiki? Eu fico mais confortável tendo um dia fixo, e podendo mudar, claro, de acordo com as necessidades semanais do projeto. Ficaria no mínimo um dia da semana. Tudo bem pra você? Eu pensei em quinta, pra nossa conversa de sexta, mas posso qualquer outro dia. 
 
 **Luiz em 21-Jul-2016**
 
