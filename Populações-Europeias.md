@@ -11,20 +11,20 @@
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
-<div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div>
+<div align="center"><sub>Fig.1 Heterosigosidade variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
 
 <br/><p align="justify"> Há uma queda na diversidade nas menores janelas, ou seja, na região mais próximas aos sítios selecionados (Figura 1). Considerando a variação no tamanho da janela, a partir de 78kb a diferença entre a média genômica e a média da diversidade da janela não são  significativamente diferentes e a partir de uma janela de 2200kb a diversidade atinge numericamente a média genômica. É importante notar que em uma janela de 80kb, ou seja, a essa distância do sítio selecionado, 50% da diferença da diversidade genômica com a diversidade do sítio sob seleção já foi atingida (Figura 2).<p>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade_xlim200.png)
-<div align="center"><sub>Fig.2 Foco da Heterosigosidade por janela em menores distâncias<sub></div>
+<div align="center"><sub>Fig.2 Heterosigosidade por janela com menor número de janelas<sub></div>
 
 <br/>
 
 <p align="justify"> Além da diversidade, algumas estatísticas também variam proporcionalmente conforme o tamanho da janela (Figura 3), indicando  que a seleção natural no sítio de interesse influencia diferentemente regiões mais próximas do que regiões mais distantes do sítio. Mais especificamente, verificamos o Pn/Ps, ou seja, a divisão de contagem entre polimorfismos não-sinônimos (Pn) e sinônimos (Ps); o Pdel/Pneu, para o qual seguimos anotações do PolyPhen, uma  ferramenta que prediz o possível impacto de uma substituição de aminoácidos na estrutura e a função da proteína, onde Pdel = SNPs não-sinônimos categorizados como “Probably Damaging”, e Pneu = a soma dos não-sinônimos “Possibly Damaging”e “Benign” com as variantes sinônimas. Deixando somente os SNPs náo-sinonimos no numerador, focaremos nossas analises na possível manutenção de SNPs com maior probabilidade de causarem dano. Também calculamos o PHRED, uma medida escalonada de C-score que classifica uma variante em relação a todas as substituições possíveis do genoma humano ( eu preciso ler com atenção o artigo do CADD e definir melhor PHRED). Todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada (Figura 3). As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma. <p><br/>
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/estatistica_por_janela.png)
-<div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED em diferentes tamanhos de janelas<sub></div>
+<div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
 <br/>
 **Definindo a janela**
 <br/>
@@ -77,7 +77,7 @@
 <p align="justify">Definido a janela, fizemos remostrarem com janelas de tamanhos iguais selecionadas ao acaso no genoma e as expomos as três estatísticas descritas anteriormente . Em seguida, verificamos onde, nessa distribuição de estatísticas, nossos dados estavam inseridos em uma análise de outlier (Figura 4).<p><br/>
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
-<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div>
+<div align="center"><sub>Fig.4 violino plot Comparando entre a janela selecionada e controle para diversas estatísticas<sub></div>
 <br/>
 
 <p align="justify">Os resultados de PdelPneu vai ao encontro da previsão teórica, onde regiões adjacentes a sítios selecionados positivamente apresentariam um enriquecimento de variantes deletérias. Já PnPs , embora significante, apresentam resultados contrários aos que esperávamos, sendo necessário entender melhor seu significado. PHRED em janelas maiores (não apresentadas) se mostram significantemente diferentes do genoma, porém, se trata de uma análise de conservação filogenética onde se considera regiões excluídas nessas análises (íntrons, regiões intergenicas). É interessante verificar a captação de um sinal provocado pela seleção natural, porém será mais informativo quando realizada análise com todas regiões de interesse.<p><br/>
