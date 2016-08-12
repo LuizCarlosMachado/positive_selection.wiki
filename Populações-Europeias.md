@@ -44,8 +44,12 @@
 <p align="justify">Na figura 3 podemos perceber que todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada. As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.<br/><br/>
 <p align="justify">A janela de 78 kb apresentou desvio significante da média genômica para a heterozigosidade. Resolvemos então observar como se comportam as outras estatísticas nessa janela (Figura 4).<br/><br/>
 
+
+
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
-<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/>
+<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/><br/>
+
+
 
 ### Site Frequency Spectrum
 <p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
