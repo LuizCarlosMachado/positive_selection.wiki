@@ -17,7 +17,7 @@
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade_xlim200.png)
-<div align="center"><sub>Fig.2 Heterosigosidade por janela com menor número de janelas<sub></div>
+<div align="center"><sub>Fig.2 Heterosigosidade por janela com menor número de janelas. Linha vertical pontilhada marca a janela de 78, onde a Heterosigosidade passa a não ser mais significantemente menor que a média genômica <sub></div>
 
 <br/>
 
