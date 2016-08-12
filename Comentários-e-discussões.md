@@ -1,3 +1,8 @@
+**Luiz em 12-Ago-2016**
+- Fiz algumas análises, mas ainda faltam 3 coisas nesse mesmo ciclo. 
+ - Melhorar o controle do gráfico que varia o tamanho das janelas, implementando a reamostragem de janelas de mesmo tamanho das amostras, pra verificar se meus dados estão fora do desvio padrão da media normalizada pelo tamanho.
+ - Quero terminar um gráfico de número de SNPs por distância ao locus selecionado, esbarrei no mesmo problema de reamostragem. Acho que ele é importante pra mostrar acúmulo de SNPs em nossas janelas, pra mim isso reforça evidência de Carona.
+
 **Luiz em 21-Jul-2016**
 
 Discutido em reunião
@@ -77,4 +82,3 @@ ___
  - Sugiro fazer uma leitura atenta do paper Chun e Fay, pois de certa forma você está replicando as análises deles, porém com outro dataset. Você tb pode considerar que seu estudo examina um conjunto de sítios maior, pois também pode vir a usar o scores que vêem se há mudanças deletérias nas regiões não-codificadoras.
 
  - [X] De modo geral, acho que as análises propostas devem incluir ideias bem objetivas, referentes a coisas que serão feitas de imediato, além de metas mais amplas. Metas específicas são mais fáceis de discutirmos e implementarmos. Acho que você lista metas nessas duas categorias, o que é bom.
-
