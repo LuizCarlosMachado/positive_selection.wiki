@@ -14,7 +14,7 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
 <div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div>
 
-<br/><p align="justify">No gráfico anterior podemos ver a queda na diversidade nos sítios selecionados, apesar da diversidade atingir a média genômica apenas em janelas de 2200kb, ela apresenta um desvio significante da média em janelas de até 39 kb. Isso por que a recuperação completa da diversidade acontece em longas distâncias, porém (figura 2.) a 40 kb do sítio selecionado já se recupera 50% da diversidade.<p>
+<br/><p align="justify"> Há uma queda na diversidade nas menores janelas, ou seja, na região mais próximas aos sítios selecionados (Figura 1). Considerando a variação no tamanho da janela, a partir de 39kb a diferença entre a média genômica e a média da diversidade da janela não são  significativamente diferentes e a partir de uma janela de 2200kb a diversidade atinge numericamente a média genômica. É importante notar que em uma janela de 40kb, ou seja, a essa distância do sítio selecionado, 50% da diferença da diversidade genômica com a diversidade do sítio sob seleção já foi atingida (Figura 2).<p>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade_xlim200.png)
