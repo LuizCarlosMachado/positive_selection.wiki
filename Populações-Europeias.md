@@ -9,11 +9,15 @@
 
 <p align="justify">Sob o modelo de varredura seletiva, um alelo selecionado positivamente aumenta de frequência de modo que sua ascensão varre (i.e. diminui) a variação em sítios neutros ligados, reduzindo a diversidade adjacente dentro da população. Assim, a primeira etapa de nossos estudo, foi verificar se nossos dados vão ao encontro a essa previsão. Para isso, a partir dos sítios europeus anotados por Colonna, montamos janelas de tamanhos distintos e medimos a diversidade média dessas janelas e as comparamos com a média da diversidade do genoma.<p>
 
-<p align="justify">Abaixo podemos ver a queda na diversidade nos sítios selecionados, apesar da diversidade atingir a média genômica apenas em janelas de 2200kb, ela apresenta um desvio significante da média em janelas de até 39 kb.<p>
-
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
 <div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div>
+
+<p align="justify">No gráfico anterior podemos ver a queda na diversidade nos sítios selecionados, apesar da diversidade atingir a média genômica apenas em janelas de 2200kb, ela apresenta um desvio significante da média em janelas de até 39 kb. Isso por que a recuperação completa da diversidade acontece em longas distâncias, porém (figura 2.) a 40 kb do sítio selecionado já se recupera 50% da diversidade.<p>
+
+![]
+(https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade_xlim200.png)
+<div align="center"><sub>Fig.2 Foco da Heterosigosidade por janela em menores distâncias<sub></div>
 
 
 <p align="justify"> Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 660 SNPs compondo 35 genes. <br/><br/>
