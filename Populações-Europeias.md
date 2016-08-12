@@ -13,7 +13,7 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
 <div align="center"><sub>Fig.1 Heterosigosidade média por janela, janela de 100k comportando 660 SNPs<sub></div>
 
-<p align="justify">No gráfico anterior podemos ver a queda na diversidade nos sítios selecionados, apesar da diversidade atingir a média genômica apenas em janelas de 2200kb, ela apresenta um desvio significante da média em janelas de até 39 kb. Isso por que a recuperação completa da diversidade acontece em longas distâncias, porém (figura 2.) a 40 kb do sítio selecionado já se recupera 50% da diversidade.<p>
+<br/><p align="justify">No gráfico anterior podemos ver a queda na diversidade nos sítios selecionados, apesar da diversidade atingir a média genômica apenas em janelas de 2200kb, ela apresenta um desvio significante da média em janelas de até 39 kb. Isso por que a recuperação completa da diversidade acontece em longas distâncias, porém (figura 2.) a 40 kb do sítio selecionado já se recupera 50% da diversidade.<p>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade_xlim200.png)
@@ -41,7 +41,7 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/estatistica_por_janela.png)
 <div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED em diferentes tamanhos de janelas<sub></div>
 
-<p align="justify">Na figura 3 podemos perceber que todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada. As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.<p><br/>
+<br/><p align="justify">Na figura 3 podemos perceber que todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada. As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.<p><br/>
 <p align="justify">A janela de 78 kb apresentou desvio significante da média genômica para a heterozigosidade. Resolvemos então observar como se comportam as outras estatísticas nessa janela (Figura 4).<p><br/>
 
 
@@ -50,7 +50,7 @@
 <div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div>
 
 
-
+<br/>
 ### Site Frequency Spectrum
 <p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
 
