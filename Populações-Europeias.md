@@ -1,7 +1,6 @@
 
 
 
-<div align="center"><h2>Análises Exploratórias de Populações Europeias</h2></div>
 
 
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p>
@@ -20,13 +19,14 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade_xlim200.png)
 <div align="center"><sub>Fig.2 Foco da Heterosigosidade por janela em menores distâncias<sub></div>
 
+<br/>
 
-<p align="justify"> Além da diversidade, algumas estatísticas também variam proporcionalmente conforme o tamanho da janela (Figura 3), indicando  que a seleção natural no sítio de interesse influencia diferentemente regiões mais próximas do que regiões mais distantes do sítio. Mais especificamente, verificamos o Pn/Ps, ou seja, a divisão de contagem entre polimorfismos não-sinônimos (Pn) e sinônimos (Ps); o Pdel/Pneu, para o qual seguimos anotações do PolyPhen, uma  ferramenta que prediz o possível impacto de uma substituição de aminoácidos na estrutura e a função da proteína, onde Pdel = SNPs não-sinônimos categorizados como “Probably Damaging”, e Pneu = a soma dos não-sinônimos “Possibly Damaging”e “Benign” com as variantes sinônimas. Deixando somente os SNPs náo-sinonimos no numerador, focaremos nossas analises na possível manutenção de SNPs com maior probabilidade de causarem dano. Também calculamos o PHRED, uma medida escalonada de C-score que classifica uma variante em relação a todas as substituições possíveis do genoma humano ( eu preciso ler com atenção o artigo do CADD e definir melhor PHRED). Todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada (Figura 3). As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.  <p><br/>
+<p align="justify"> Além da diversidade, algumas estatísticas também variam proporcionalmente conforme o tamanho da janela (Figura 3), indicando  que a seleção natural no sítio de interesse influencia diferentemente regiões mais próximas do que regiões mais distantes do sítio. Mais especificamente, verificamos o Pn/Ps, ou seja, a divisão de contagem entre polimorfismos não-sinônimos (Pn) e sinônimos (Ps); o Pdel/Pneu, para o qual seguimos anotações do PolyPhen, uma  ferramenta que prediz o possível impacto de uma substituição de aminoácidos na estrutura e a função da proteína, onde Pdel = SNPs não-sinônimos categorizados como “Probably Damaging”, e Pneu = a soma dos não-sinônimos “Possibly Damaging”e “Benign” com as variantes sinônimas. Deixando somente os SNPs náo-sinonimos no numerador, focaremos nossas analises na possível manutenção de SNPs com maior probabilidade de causarem dano. Também calculamos o PHRED, uma medida escalonada de C-score que classifica uma variante em relação a todas as substituições possíveis do genoma humano ( eu preciso ler com atenção o artigo do CADD e definir melhor PHRED). Todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada (Figura 3). As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma. <p><br/>
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/estatistica_por_janela.png)
 <div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED em diferentes tamanhos de janelas<sub></div>
 
-** Definindo a janela **
+**Definindo a janela**
 
 <p align="justify">Considerando metade da perda da diversidade está contida nas primeiras 39 kb (i.e. janelas com até este tamanho), que a partir desse tamanho de janela a diversidade não é mais significantemente diferente da média genômica e que o tamanho da janela influencia nas estatísticas calculadas, para as próximas etapas foi adotada a janela de 39kb. Esses sítios ainda passaram por um filtro confiança seguindo as anotações do PolyPhen, que determinam um SNP não-sinônimo (Pn) como:  "Probably Damaging" (Pd1) , "Possibly Damaging" (Pd2) ou  "Benign" (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de 520 SNPs altamente anotados pelo PolyPhen, os quais trabalharemos nas análises a seguir.<p><br/>
 
@@ -70,6 +70,9 @@
 |TLR10        |    26|  1.00| 18|  8| 14|   3|   1| 2.25| 0.29|    0.13|  9.82| 0.13|
 |CNTNAP4      |    28|  1.00| 14| 14|  7|   4|   3| 1.00| 1.00|    0.17| 13.41| 0.04|
 |ALK          |    36|  1.00| 18| 18|  9|   6|   3| 1.00| 1.00|    0.20| 15.28| 0.08|
+
+
+
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
