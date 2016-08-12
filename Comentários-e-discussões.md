@@ -12,8 +12,8 @@
 Discutido em reunião
 
 - Análise exploratória em Europeus
- [X] Incluir todos os SNPs
- [X] Fazer análise de contingência para Pb1
+ - Incluir todos os SNPs
+ - Fazer análise de contingência para Pb1
  - Quantas vezes a janela atinge os genes vizinhos
 
 - Nova abordagem 
