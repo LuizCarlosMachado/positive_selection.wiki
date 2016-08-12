@@ -20,7 +20,7 @@
 <div align="center"><sub>Fig.2 Foco da Heterosigosidade por janela em menores distâncias<sub></div>
 
 
-<p align="justify"> Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 660 SNPs compondo 35 genes. <p><br/><br/>
+<p align="justify"> Para eleger as regiões sob seleção positiva, escolhemos os sítios altamente diferenciados entre europeus e africanos. Montamos  uma janela de 60 kb, formadas por 30 kb para cada lado dos loci selecionados e comparamos essas com outras janelas de mesmo tamanho retiradas do resto do genoma. Com essa janela, trabalhamos com 660 SNPs compondo 35 genes. <p><br/>
 
 
 **Genes Selecionados nesta janela**
@@ -36,18 +36,18 @@
 ```
 ###Diversas estatísticas em diferentes tamanhos de janelas
 
-<p align="justify">O segundo passo de nosso estudo foi realizar “um experimento” semelhante ao anterior. Verificamos com se comportam diversas estatísticas conforme se aumenta a distância do locus selecionado (Figura 3). Verificamos o Pn/Ps, ou seja, uma simples divisão de contagem entre polimorfismos não-sinônimos (Pn) e sinônimos (Ps). O PdelPneu, onde seguimos anotações do PolyPhen, uma  ferramenta que prediz o possível impacto de uma substituição de aminoácidos na estrutura e a função da proteína, onde Pdel é formado pelos SNPs não-sinônimos categorizados como “Probably Damaging”, e Pneu, a soma dos também não-sinônimos “Possibly Damaging”e “Benign” com as variantes sinônimas. Assim, focaremos nossas analises na possível manutenção de SNPs com maior probabilidade de causarem dano. Também calculamos o PHRED, uma medida escalonada de C-score classifica uma variante em relação a todas as substituições possíveis do genoma humano ( eu preciso ler com atenção o artigo do CADD e definir melhor PHRED).<p><br/><br/>
+<p align="justify">O segundo passo de nosso estudo foi realizar “um experimento” semelhante ao anterior. Verificamos com se comportam diversas estatísticas conforme se aumenta a distância do locus selecionado (Figura 3). Verificamos o Pn/Ps, ou seja, uma simples divisão de contagem entre polimorfismos não-sinônimos (Pn) e sinônimos (Ps). O PdelPneu, onde seguimos anotações do PolyPhen, uma  ferramenta que prediz o possível impacto de uma substituição de aminoácidos na estrutura e a função da proteína, onde Pdel é formado pelos SNPs não-sinônimos categorizados como “Probably Damaging”, e Pneu, a soma dos também não-sinônimos “Possibly Damaging”e “Benign” com as variantes sinônimas. Assim, focaremos nossas analises na possível manutenção de SNPs com maior probabilidade de causarem dano. Também calculamos o PHRED, uma medida escalonada de C-score classifica uma variante em relação a todas as substituições possíveis do genoma humano ( eu preciso ler com atenção o artigo do CADD e definir melhor PHRED).<p><br/>
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/estatistica_por_janela.png)
 <div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED em diferentes tamanhos de janelas<sub></div>
 
-<p align="justify">Na figura 3 podemos perceber que todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada. As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.<p><br/><br/>
-<p align="justify">A janela de 78 kb apresentou desvio significante da média genômica para a heterozigosidade. Resolvemos então observar como se comportam as outras estatísticas nessa janela (Figura 4).<p><br/><br/>
+<p align="justify">Na figura 3 podemos perceber que todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada. As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.<p><br/>
+<p align="justify">A janela de 78 kb apresentou desvio significante da média genômica para a heterozigosidade. Resolvemos então observar como se comportam as outras estatísticas nessa janela (Figura 4).<p><br/>
 
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
-<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/><br/>
+<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div>
 
 
 
