@@ -42,6 +42,10 @@
 <div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED em diferentes tamanhos de janelas<sub></div>
 
 <p align="justify">Na figura 3 podemos perceber que todas as estatísticas se aproximam da média genômica conforme se distanciam da região selecionada. As três medidas mostram como a seleção positiva perturbou longas distâncias do genoma.<br/><br/>
+<p align="justify">A janela de 78 kb apresentou desvio significante da média genômica para a heterozigosidade. Resolvemos então observar como se comportam as outras estatísticas nessa janela (Figura 4).<br/><br/>
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
+<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/>
 
 ### Site Frequency Spectrum
 <p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
@@ -66,11 +70,7 @@
 <div align="center"><sub>Fig.4 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
 
 ### Estatísticas gerais 
-#### Violin Plot
 
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
-<div align="center"><sub>Fig.5 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div><br/>
- 
 #### Summary load dos genes da janela (30kb)
 
 <p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  probably damaging (Pd1) , "possibly damaging" (Pd2) ou  "benign (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen.<p><br/>
