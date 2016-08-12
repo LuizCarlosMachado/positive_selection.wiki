@@ -7,7 +7,9 @@
 <p align="justify">No presente documento partimos do pressuposto que a lista de genes fornecida por Colonna e colaboradores, compreende um conjunto de genes com evidência forte para seleção recente (documentado pela alta diferenciação) e com achados robustos (pois há apoio para a hipótese seletiva com base em outros estudos). Nesse sentido, esses loci constituem um conjunto ideal para testar nossa hipótese a respeito do acúmulo de mutações deletérias em regiões adjacentes a sítios selecionados. Assumimos que o alelo derivado está sob seleção, situação mais frequentemente encontrada na espécie humana.<p>
 
 
-<p align="justify">Sob o modelo de varredura seletiva, um alelo selecionado positivamente aumenta de frequência de modo que sua ascensão varre (i.e. diminui) a variação em sítios neutros ligados, reduzindo a diversidade adjacente dentro da população. Assim, a primeira etapa de nossos estudo, foi verificar se nossos dados vão ao encontro a essa previsão teórica. Para isso, a partir dos sítios europeus anotados por Colonna, montamos janelas de tamanhos distintos e medimos a diversidade média dessas janelas e as comparamos com a média da diversidade do genoma. <br/><br/>
+<p align="justify">Sob o modelo de varredura seletiva, um alelo selecionado positivamente aumenta de frequência de modo que sua ascensão varre (i.e. diminui) a variação em sítios neutros ligados, reduzindo a diversidade adjacente dentro da população. Assim, a primeira etapa de nossos estudo, foi verificar se nossos dados vão ao encontro a essa previsão. Para isso, a partir dos sítios europeus anotados por Colonna, montamos janelas de tamanhos distintos e medimos a diversidade média dessas janelas e as comparamos com a média da diversidade do genoma.<p>
+
+<p align="justify">Abaixo podemos ver a queda na diversidade nos sítios selecionados, apesar da diversidade atingir a média genômica apenas em janelas de 2200kb, ela apresenta um desvio significante da média em janelas de até 39 kb.<p>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/heterozigosidade.png)
@@ -19,13 +21,14 @@
 
 **Genes Selecionados nesta janela**
 ```{r}
-"AL136376.1"   "ATP1A1"       "SMYD3"        "CYP26B1"      "GALNT5"              
-"FOXP1"        "AC093677.1"   "ARHGAP10"     "MTHFD2L"      "TLR1"               
-"TLR6"         "PDE7B"        "DNAJB6"       "HIP1"         "ATP6V1H"             
-"MAP4K2"       "PYGM"         "RASGRP2"      "SF1"          "DACH1"              
-"RCBTB2"       "PRKCH"        "RP11-47I22.3" "RP11-47I22.4" "CNTNAP4"      
-"OSGIN1"       "RP11-505K9.4" "LRRC4B"       "CELSR1"       "TRMU"     
-"EPHA6"        "TLR10"        "ZEB1"         "RB1"          "NECAB2"
+[1] "AL136376.1"   "ATP1A1"       "SMYD3"        "CYP26B1"      "EXOC6B"      
+ [6] "GALNT5"       "EPHA6"        "FOXP1"        "AC093677.1"   "ARHGAP10"    
+[11] "MTHFD2L"      "TLR1"         "TLR10"        "TLR6"         "MTFR2"       
+[16] "PDE7B"        "DNAJB6"       "HIP1"         "ATP6V1H"      "ZEB1"        
+[21] "MAP4K2"       "PYGM"         "RASGRP2"      "SF1"          "DACH1"       
+[26] "RB1"          "RCBTB2"       "PRKCH"        "RP11-47I22.3" "RP11-47I22.4"
+[31] "AVEN"         "CNTNAP4"      "NECAB2"       "OSGIN1"       "RP11-505K9.4"
+[36] "GRB2"         "LRRC4B"       "CELSR1"       "TRMU"    
 ```
 
 ### Site Frequency Spectrum
