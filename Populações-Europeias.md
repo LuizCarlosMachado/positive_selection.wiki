@@ -34,6 +34,14 @@
 [31] "AVEN"         "CNTNAP4"      "NECAB2"       "OSGIN1"       "RP11-505K9.4"
 [36] "GRB2"         "LRRC4B"       "CELSR1"       "TRMU"    
 ```
+###Diversas estatísticas em diferentes tamanhos de janelas
+
+<p align="justify">O segundo passo de nosso estudo foi realizar “um experimento” semelhante ao anterior. Verificamos com se comportam diversas estatísticas conforme se aumenta a distância do locus selecionado (Figura 3). Verificamos o Pn/Ps, ou seja, uma simples divisão de contagem entre polimorfismos não-sinônimos (Pn) e sinônimos (Ps). O PdelPneu, onde seguimos anotações do PolyPhen, uma  ferramenta que prediz o possível impacto de uma substituição de aminoácidos na estrutura e a função da proteína, onde Pdel é formado pelos SNPs não-sinônimos categorizados como “Probably Damaging”, e Pneu, a soma dos também não-sinônimos “Possibly Damaging”e “Benign” com as variantes sinônimas. Assim, focaremos nossas analises na possível manutenção de SNPs com maior probabilidade de causarem dano. Também calculamos o PHRED, uma medida escalonada de C-score classifica uma variante em relação a todas as substituições possíveis do genoma humano ( eu preciso ler com atenção o artigo do CADD e definir melhor PHRED).<br/><br/>
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/estatistica_por_janela.png)
+<div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED em diferentes tamanhos de janelas<sub></div>
+
+
 
 ### Site Frequency Spectrum
 <p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
