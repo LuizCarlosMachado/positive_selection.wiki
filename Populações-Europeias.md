@@ -28,53 +28,9 @@
 
 ** Definindo a janela **
 
-
-**Genes Selecionados nesta janela**
-```{r}
-[1] "AL136376.1"   "ATP1A1"       "SMYD3"        "CYP26B1"      "EXOC6B"      
- [6] "GALNT5"       "EPHA6"        "FOXP1"        "AC093677.1"   "ARHGAP10"    
-[11] "MTHFD2L"      "TLR1"         "TLR10"        "TLR6"         "MTFR2"       
-[16] "PDE7B"        "DNAJB6"       "HIP1"         "ATP6V1H"      "ZEB1"        
-[21] "MAP4K2"       "PYGM"         "RASGRP2"      "SF1"          "DACH1"       
-[26] "RB1"          "RCBTB2"       "PRKCH"        "RP11-47I22.3" "RP11-47I22.4"
-[31] "AVEN"         "CNTNAP4"      "NECAB2"       "OSGIN1"       "RP11-505K9.4"
-[36] "GRB2"         "LRRC4B"       "CELSR1"       "TRMU"    
-```
-
-
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
-<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div>
-
-
-<br/>
-### Site Frequency Spectrum
-<p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
-
-
-#### SNPs Codificadores ( Sinônimos e Não Sinônimos)
-
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_coding_positive.png)
-<div align="center"><sub>Fig.5 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div>
-
-<br/>
-#### Não-Sinônimos
-<br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_non_synonymous_positive.png)
-<div align="center"><sub>Fig.6 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
-
-#### Sinônimos
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_synonymous_positive.png)
-<div align="center"><sub>Fig.7 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
-
-#### Probably Damaging
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_probably_damaging_positive.png)
-<div align="center"><sub>Fig.8 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
-
-### Estatísticas gerais 
+<p align="justify">Considerando metade da perda da diversidade está contida nas primeiras 39 kb (i.e. janelas com até este tamanho), que a partir desse tamanho de janela a diversidade não é mais significantemente diferente da média genômica e que o tamanho da janela influencia nas estatísticas calculadas, para as próximas etapas foi adotada a janela de 39kb. Esses sítios ainda passaram por um filtro confiança seguindo as anotações do PolyPhen, que determinam um SNP não-sinônimo (Pn) como:  "Probably Damaging" (Pd1) , "Possibly Damaging" (Pd2) ou  "Benign" (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de 520 SNPs altamente anotados pelo PolyPhen, os quais trabalharemos nas análises a seguir.<p><br/>
 
 #### Summary load dos genes da janela (78kb)
-
-<p align="justify">As anotações do PolyPhen determinam um SNP não-sinônimo (Pn) como:  "Probably Damaging" (Pd1) , "Possibly Damaging" (Pd2) ou  "Benign" (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de SNPs altamente anotados pelo PolyPhen.<p><br/>
 
 
 |GeneName     | n_snp| pdbpn| pn| ps| pb| pd1| pd2| pnps| pdpb| pd1pneu| PHRED|  htz|
@@ -114,6 +70,38 @@
 |TLR10        |    26|  1.00| 18|  8| 14|   3|   1| 2.25| 0.29|    0.13|  9.82| 0.13|
 |CNTNAP4      |    28|  1.00| 14| 14|  7|   4|   3| 1.00| 1.00|    0.17| 13.41| 0.04|
 |ALK          |    36|  1.00| 18| 18|  9|   6|   3| 1.00| 1.00|    0.20| 15.28| 0.08|
+
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
+<div align="center"><sub>Fig.4 Comparações entre a janela selecionada e controle para diversas estatísticas<sub></div>
+
+
+<br/>
+### Site Frequency Spectrum
+<p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
+
+
+#### SNPs Codificadores ( Sinônimos e Não Sinônimos)
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_coding_positive.png)
+<div align="center"><sub>Fig.5 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div>
+
+<br/>
+#### Não-Sinônimos
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_non_synonymous_positive.png)
+<div align="center"><sub>Fig.6 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+
+#### Sinônimos
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_synonymous_positive.png)
+<div align="center"><sub>Fig.7 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+
+#### Probably Damaging
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_probably_damaging_positive.png)
+<div align="center"><sub>Fig.8 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 60k comportando 490 SNPs<sub></div><br/>
+
+### Estatísticas gerais 
+
 
 <br/>
 
