@@ -149,7 +149,7 @@
 
 **Conclusão parcial**
 
-<p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle gnômico, em MAF > 0.02 vemos uma queda muito acentuada de SNPs que podem interferir na análise. As estatísticas utilizadas no violin plot também apontam para a mesma direção. Tendo como ressalva o pnps. Esse teremos que trabalhar mais em sua compreensão<p>
+<p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle gnômico, em MAF > 0.02 vemos uma queda muito acentuada de SNPs que podem interferir na análise. As estatísticas utilizadas no violin plot também apontam para a mesma direção. Tendo como ressalva o pnps. Esse teremos que trabalhar mais em sua compreensão<p><br/>
 
 <br/>
 **Pn/Ps**
