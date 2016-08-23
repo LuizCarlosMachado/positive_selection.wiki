@@ -25,8 +25,7 @@
 <div align="center"><sub>Fig.3 Heretozigosidade, PdelPneu, PnPs e PHRED variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
 <br/>
 **Definindo a janela**
-<br/>
-<p align="justify">Considerando que a metade da perda da diversidade está contida nas primeiras 39 kb (i.e. janelas com até este tamanho), que a partir desse tamanho de janela a diversidade não é mais significantemente diferente da média genômica e que o tamanho da janela influencia nas estatísticas calculadas, para as próximas etapas foi adotada a janela de 39kb. Esses sítios ainda passaram por um filtro confiança seguindo as anotações do PolyPhen, que determinam um SNP não-sinônimo (Pn) como:  "Probably Damaging" (Pd1) , "Possibly Damaging" (Pd2) ou  "Benign" (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de 520 SNPs altamente anotados pelo PolyPhen, os quais trabalharemos nas análises a seguir.<p><br/>
+<br/><p align="justify">Considerando que a metade da perda da diversidade está contida nas primeiras 39 kb (i.e. janelas com até este tamanho), que a partir desse tamanho de janela a diversidade não é mais significantemente diferente da média genômica e que o tamanho da janela influencia nas estatísticas calculadas, para as próximas etapas foi adotada a janela de 39kb. Esses sítios ainda passaram por um filtro confiança seguindo as anotações do PolyPhen, que determinam um SNP não-sinônimo (Pn) como:  "Probably Damaging" (Pd1) , "Possibly Damaging" (Pd2) ou  "Benign" (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de 520 SNPs altamente anotados pelo PolyPhen, os quais trabalharemos nas análises a seguir.<p>
 <br/>
 **Summary load dos genes da janela (78kb)**
 <br/>
@@ -68,30 +67,32 @@
 |TLR10        |    26|  1.00| 18|  8| 14|   3|   1| 2.25| 0.29|    0.13|  9.82| 0.13|
 |CNTNAP4      |    28|  1.00| 14| 14|  7|   4|   3| 1.00| 1.00|    0.17| 13.41| 0.04|
 |ALK          |    36|  1.00| 18| 18|  9|   6|   3| 1.00| 1.00|    0.20| 15.28| 0.08|
+
 <br/>
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/janelas_fixas.png)
 <div align="center"><sub>Fig.4 Heretozigosidade, PdelPneu, PnPs e PHRED se distanciando do SNP HighD com duas janelas fixas de 39kb, janelas com sobreposição de 75%<sub></div>
-<br/>
 
+<br/>
 **Estatísticas em janela de 78kb**
 <br/>
 
-<p align="justify">Definido a janela, fizemos 3000 reamostragem com janelas de tamanhos iguais selecionadas ao acaso no genoma e as expomos as três estatísticas descritas anteriormente . Em seguida, verificamos onde, nessa distribuição de estatísticas, nossos dados estavam inseridos em uma análise de outlier (Figura 4).<p><br/>
+<p align="justify">Definido a janela, fizemos 3000 reamostragem com janelas de tamanhos iguais selecionadas ao acaso no genoma e as expomos as três estatísticas descritas anteriormente . Em seguida, verificamos onde, nessa distribuição de estatísticas, nossos dados estavam inseridos em uma análise de outlier (Figura 4).<p>
 
+<br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
 <div align="center"><sub>Fig.5 Distribuição do resultado da Heterozigosidade, pdelpneu, pnps e PHRED para 3000 reamostragem de janelas de 78kb. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho. <sub></div>
+
+<br/><p align="justify">Os resultados de PdelPneu vai ao encontro da previsão teórica, onde regiões adjacentes a sítios selecionados positivamente apresentariam um enriquecimento de variantes deletérias. Já PnPs , embora significante, apresentam resultados contrários aos que esperávamos, sendo necessário entender melhor seu significado. PHRED em janelas maiores (não apresentadas) se mostram significantemente diferentes do genoma, porém, se trata de uma análise de conservação filogenética onde se considera regiões excluídas nessas análises (íntrons, regiões intergenicas). É interessante verificar a captação de um sinal provocado pela seleção natural, porém será mais informativo quando realizada análise com todas regiões de interesse.<p>
+
 <br/>
-
-<p align="justify">Os resultados de PdelPneu vai ao encontro da previsão teórica, onde regiões adjacentes a sítios selecionados positivamente apresentariam um enriquecimento de variantes deletérias. Já PnPs , embora significante, apresentam resultados contrários aos que esperávamos, sendo necessário entender melhor seu significado. PHRED em janelas maiores (não apresentadas) se mostram significantemente diferentes do genoma, porém, se trata de uma análise de conservação filogenética onde se considera regiões excluídas nessas análises (íntrons, regiões intergenicas). É interessante verificar a captação de um sinal provocado pela seleção natural, porém será mais informativo quando realizada análise com todas regiões de interesse.<p><br/>
-
-
 **Site Frequency Spectrum**
-<p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<br/><br/> 
 
+<br/><p align="justify">Aqui, montaremos diversos Site Frequency Spectrum (SFS) para observarmos o comportamento de variantes no genoma europeu para diferentes variáveis.<p>
 
+<br/>
 **SNPs Codificadores ( Sinônimos e Não Sinônimos)**
-
+<br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_coding_positive.png)
 <div align="center"><sub>Fig.6 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
 
@@ -101,24 +102,28 @@
 **Não-Sinônimos**
 <br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_non_synonymous_positive.png)
-<div align="center"><sub>Fig.7 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div><br/>
-
+<br/><div align="center"><sub>Fig.7 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
+<br/>
 **Sinônimos**
+<br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_synonymous_positive.png)
-<div align="center"><sub>Fig.8 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div><br/>
+<div align="center"><sub>Fig.8 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
 
+<br/>
 **Probably Damaging**
+<br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/sfs_probably_damaging_positive.png)
-<div align="center"><sub>Fig.9 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div><br/>
+<div align="center"><sub>Fig.9 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
 
 
-<p align="justify"> Os SFS como mostrado em estudos anteriores, apresentam um grande excesso de variantes raras, muitas vezes em cópia única e muitas poucas variantes comum ou fixadas na população. De forma geral, as duas classes seguem um padrão bastante semelhante. Alguns testes podem ser feitos para verificar se há diferença entre amostra e controle.<p><br/>
+<br/><p align="justify"> Os SFS como mostrado em estudos anteriores, apresentam um grande excesso de variantes raras, muitas vezes em cópia única e muitas poucas variantes comum ou fixadas na população. De forma geral, as duas classes seguem um padrão bastante semelhante. Alguns testes podem ser feitos para verificar se há diferença entre amostra e controle.<p>
 
-
+<br/>
 **Tabela de contingência**
-<p align="justify"> Com a recente expansão territorial de nossa espécie, as variantes comuns do genoma humano são, em sua maioria, mais antigas que a saída da África, e suas diferentes frequências entre populações são uma ferramenta valiosa na interpretação dos eventos que levaram à manutenção desses polimorfismos.  Se nossa hipótese estiver correta, a seleção positiva está permitindo a manutenção de variantes em sítios vizinhos por efeito carona. Desta forma, esperamos que ao excluir as variantes raras, que, como visto nos SFS estão presentes em grandes quantidades nas duas categorias, acentuaríamos as diferenças entre controle e a janela selecionada. Para testar se existe diferença  na composição de polimorfismos entre a janela selecionada e genoma, e, se os cortes iniciais de MAFs vão de encontro com nossa previsão, montamos tabelas de contingências para diferentes cortes iniciais de MAFs e expusemos os dados a um teste exato de Fisher. Como PnPs apresentou um resultado ainda pouco compreendido, aqui, montaremos as tabelas para as variantes Pd1 e vamos compara-las com o genoma utilizando Pd2, Pb e Ps (Pneu) como variáveis que flutuam estocasticamente <p><br/>
-
+<br/><p align="justify"> Com a recente expansão territorial de nossa espécie, as variantes comuns do genoma humano são, em sua maioria, mais antigas que a saída da África, e suas diferentes frequências entre populações são uma ferramenta valiosa na interpretação dos eventos que levaram à manutenção desses polimorfismos.  Se nossa hipótese estiver correta, a seleção positiva está permitindo a manutenção de variantes em sítios vizinhos por efeito carona. Desta forma, esperamos que ao excluir as variantes raras, que, como visto nos SFS estão presentes em grandes quantidades nas duas categorias, acentuaríamos as diferenças entre controle e a janela selecionada. Para testar se existe diferença  na composição de polimorfismos entre a janela selecionada e genoma, e, se os cortes iniciais de MAFs vão de encontro com nossa previsão, montamos tabelas de contingências para diferentes cortes iniciais de MAFs e expusemos os dados a um teste exato de Fisher. Como PnPs apresentou um resultado ainda pouco compreendido, aqui, montaremos as tabelas para as variantes Pd1 e vamos compara-las com o genoma utilizando Pd2, Pb e Ps (Pneu) como variáveis que flutuam estocasticamente <p>
+<br/>
 **MAF maior que zero**
+<br/>
          
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
@@ -126,8 +131,9 @@
 |**Control**    | 29386   | 192683   |
 
 *p-value = 0.02622*
-
+<br/>
 **MAF maior que 0.001**
+<br/>
 
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
@@ -135,8 +141,9 @@
 |**Control**    | 9472    | 106301   |
 
 *p-value = 0.007944*
-
+<br/>
 **MAF maior que 0.02**
+<br/>
 
 |               | ** Pd1**| **Pneu** |  
 |:-------------:|:-------:|:--------:| 
@@ -145,7 +152,9 @@
 
 *p-value = 0.05383*
 
+<br/>
 **Conclusão parcial**
+<br/><p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle gnômico, em MAF > 0.02 vemos uma queda muito acentuada de SNPs que podem interferir na análise. As estatísticas utilizadas no violin plot também apontam para a mesma direção. Tendo como ressalva o pnps. Esse teremos que trabalhar mais em sua compreensão<p>
 
-<p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle gnômico, em MAF > 0.02 vemos uma queda muito acentuada de SNPs que podem interferir na análise. As estatísticas utilizadas no violin plot também apontam para a mesma direção. Tendo como ressalva o pnps. Esse teremos que trabalhar mais em sua compreensão<p>
+
 
