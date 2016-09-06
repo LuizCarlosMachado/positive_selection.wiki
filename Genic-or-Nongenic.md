@@ -7,4 +7,4 @@
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/exon.png)
-<div align="center"><sub>Fig.1 Heterosigosidade variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb<sub></div>
+<div align="center"><sub>Fig.1 Janelas formadas ao redor da variante sob seleção, *a* mostra que a janela não contem nenhum éxon, enquanto *b*, mostra que a janela alcança o éxon adjacente. <sub></div>
