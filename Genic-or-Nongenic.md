@@ -1,0 +1,3 @@
+**Por quê escolhemos HighD gênicos**
+
+Aqui, discutiremos se a utilização de variantes fora de genes, do trabalho de Colonna e colaboradores, contribui ou prejudica a interpretação de nossos resultados. Para isso, é importante de início, nos atentarmos que nessa fase do estudo estamos trabalhando apenas com regiões codificadoras, ou seja, não temos medições de load para íntrons e regiões não-gênicas.
