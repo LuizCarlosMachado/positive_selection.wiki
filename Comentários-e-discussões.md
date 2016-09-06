@@ -2,6 +2,8 @@
 - Fiz uma nova page com a discussão sobre trabalhar ou não com as variantes não gênicas de Colonna. 
  - Não consegui interpretar algumas coisas da figura 4. Nesse Violin plot temos a junção dos dados gênicos e Não-gênicos. Algumas coisas fazem sentido, resultados interdiários entre o uso de HighD gênicos e highD não-gênicos, como pensei que aconteceria e fiz uma discussão no texto. Ainda tô pensando... Continuo a noite. 
 
+---
+
 **Luiz em 12-Ago-2016**
 
 - Fiz algumas análises, mas ainda faltam algumas tarefas importantes. 
@@ -10,6 +12,8 @@
  - Tentar esclarecer a história do PnPs.
 
 - Podemos marcar um dia da semana pra eu atualizar o wiki? Eu fico mais confortável tendo um dia fixo, e podendo mudar, claro, de acordo com as necessidades semanais do projeto. Ficaria no mínimo um dia da semana. Tudo bem pra você? Eu pensei em quinta, pra nossa conversa de sexta, mas posso qualquer outro dia. 
+
+---
 
 **Luiz em 21-Jul-2016**
 
@@ -24,7 +28,7 @@ Discutido em reunião
  - Partir para uma nova abordagem com genes classicamente descritos sob seleção positiva, todas as análises feitas até agora serão colocadas em uma abordagem baseada em Colonna.
 
 
-
+---
 
 **DM em 21-Jul-2016**
 
