@@ -14,3 +14,5 @@
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/non-genic.png)
 <div align="center"><sub>Fig.2 Janelas formadas ao redor da variante sob seleção, "a" mostra que a janela não contem nenhum éxon, enquanto "b", mostra que a janela alcança o éxon adjacente. <sub></div>
+
+<br/><p align="justify">Cada variante selecionada afeta de maneira distinta as regiões vizinhas, dependendo de alguns fatores, como a taxa de recombinação local e intensidade de seleção. Porém, se imaginarmos hipoteticamente que as 4 variantes da figura 1 apresentam a mesma capacidade de afetar a sua vizinhança, veremos que a distância do SNP selecionado e o próximo gene, pode nos indicar resultados diferentes . Embora a seleção esteja afetando a distribuição de variantes deletérias igualmente nas três janelas, se nossa hipótese inicial estiver correta, os resultados nos indicariam um load maior em d, em seguida c e ao final b. Isso por que dessas três opções, b é o mais distante do SNP selecionado e consequentemente o mais suscetível a seleção purificadora.<p>
