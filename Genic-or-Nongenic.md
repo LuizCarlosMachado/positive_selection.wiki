@@ -23,7 +23,7 @@
 
 <br/>
 **Testando essa intuição com nossos dados**
-<br/><p align="justify">Com os dados completos de Colonna, ou seja, com variantes gênicas e não-gênicas, replicaremos algumas das análises já feitas, com a intenção de ver se a intuição, sobre como a adição dessas novas variáveis afetarão os resultados, se concretiza. 
+<br/><p align="justify">Com os dados completos de Colonna, ou seja, com variantes gênicas e não-gênicas, replicaremos algumas das análises já feitas, com a intenção de ver se a intuição, sobre como a adição dessas novas variáveis afetarão os resultados, se concretiza.<p>
 
 <br/>
 **Violin Plot**
@@ -31,3 +31,5 @@
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/non_genic_colonna.png)
 <div align="center"><sub>Fig.3 Distribuição do resultado da pd1, pb, pd2, ps e heterozigosidade (htz), para 3000 reamostragem de janelas de 78kb, com variantes sob seleção positiva gênicas e não-gênicas. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho. . <sub></div>
+
+<br/><p align="justify">Os Violin plots nos mostram que todas as nossas estatísticas foram perdidas quando adicionado os locus selecionados não-gênicos.<p>
