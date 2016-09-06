@@ -1,4 +1,4 @@
-**Por que escolhemos HighD gênicos**
+**O porquê dos HighD gênicos**
 
 <p align="justify">Aqui, discutiremos se a utilização de variantes fora de genes, do trabalho de Colonna e colaboradores, contribui ou prejudica a interpretação de nossos resultados. Para isso, é importante de início, nos atentarmos que nessa fase do estudo estamos trabalhando apenas com regiões codificadoras, ou seja, não temos medições de load para íntrons e regiões não-gênicas.<p>
 
@@ -9,10 +9,13 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/exon.png)
 <div align="center"><sub>Fig.1 Janelas formadas ao redor da variante sob seleção, "a" mostra que a janela não contem nenhum éxon, enquanto "b", mostra que a janela alcança o éxon adjacente. <sub></div>
 
-<br/><p align="justify">Incluir as variantes sob seleção positiva presentes em regiões não-gênicas aumentaria nosso conjunto de dados, e consequentemente o poder de responder nossas perguntas. Trabalhamos de inicio apenas escolhendo os SNPs de Colonna dentro de regiões gênicas. Essa escolha é justificada pela correlação direta entre queda da intensidade da força seletiva e a distância do locus selecionado. Como podemos ver na figura 2, ao incluir SNPs selecionados positivamente, que se encontram em regiões não-gênicas, estamos interferindo diretamente na distância entre locus selecionado e a região que será analisada, podendo em diversos casos não ter região codificadora dentro da janela (figura 2-a), e em outros casos, analisando genes que estão em diferentes distâncias do locus referência, interferindo na interpretação dos resultados.<p>
+**Regiões não-gênicas**
+
+<br/><p align="justify">Incluir as variantes sob seleção positiva presentes em regiões não-gênicas aumentaria nosso conjunto de dados, e consequentemente o poder de responder nossas perguntas. Como vimos, trabalhamos até agora escolhendo os SNPs de Colonna dentro de regiões gênicas. Essa escolha é justificada pela correlação direta entre queda da intensidade da força seletiva e a distância do locus selecionado. Como podemos ver na figura 2, ao incluir SNPs selecionados positivamente, que se encontram em regiões não-gênicas, estamos interferindo diretamente na distância entre locus selecionado e a região que será analisada, podendo em diversos casos não ter região codificadora dentro da janela (figura 2-a), e em outros casos, analisando genes que estão em diferentes distâncias do locus referência, interferindo na interpretação dos resultados.<p>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/non-genic.png)
 <div align="center"><sub>Fig.2 Janelas formadas ao redor da variante sob seleção, "a" mostra que a janela não contem nenhum éxon, enquanto "b", mostra que a janela alcança o éxon adjacente. <sub></div>
+
 
 <br/><p align="justify">Cada variante selecionada afeta de maneira distinta as regiões vizinhas, dependendo de alguns fatores, como a taxa de recombinação local e intensidade de seleção. Porém, se imaginarmos hipoteticamente que as 4 variantes da figura 1 apresentam a mesma capacidade de afetar a sua vizinhança, veremos que a distância do SNP selecionado e o próximo gene, pode nos indicar resultados diferentes . Embora a seleção esteja afetando a distribuição de variantes deletérias igualmente nas três janelas, se nossa hipótese inicial estiver correta, os resultados nos indicariam um load maior em d, em seguida c e ao final b. Isso por que dessas três opções, b é o mais distante do SNP selecionado e consequentemente o mais suscetível a seleção purificadora.<p>
