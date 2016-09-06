@@ -9,9 +9,10 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/exon.png)
 <div align="center"><sub>Fig.1 Janelas formadas ao redor da variante sob seleção, "a" mostra que a janela não contem nenhum éxon, enquanto "b", mostra que a janela alcança o éxon adjacente. <sub></div>
 
+<br/>
 **Regiões não-gênicas**
 
-<br/><p align="justify">Incluir as variantes sob seleção positiva presentes em regiões não-gênicas aumentaria nosso conjunto de dados, e consequentemente o poder de responder nossas perguntas. Como vimos, trabalhamos até agora escolhendo os SNPs de Colonna dentro de regiões gênicas. Essa escolha é justificada pela correlação direta entre queda da intensidade da força seletiva e a distância do locus selecionado. Como podemos ver na figura 2, ao incluir SNPs selecionados positivamente, que se encontram em regiões não-gênicas, estamos interferindo diretamente na distância entre locus selecionado e a região que será analisada, podendo em diversos casos não ter região codificadora dentro da janela (figura 2-a), e em outros casos, analisando genes que estão em diferentes distâncias do locus referência, interferindo na interpretação dos resultados.<p>
+<p align="justify">Incluir as variantes sob seleção positiva presentes em regiões não-gênicas aumentaria nosso conjunto de dados, e consequentemente o poder de responder nossas perguntas. Como vimos, trabalhamos até agora escolhendo os SNPs de Colonna dentro de regiões gênicas. Essa escolha é justificada pela correlação direta entre queda da intensidade da força seletiva e a distância do locus selecionado. Como podemos ver na figura 2, ao incluir SNPs selecionados positivamente, que se encontram em regiões não-gênicas, estamos interferindo diretamente na distância entre locus selecionado e a região que será analisada, podendo em diversos casos não ter região codificadora dentro da janela (figura 2-a), e em outros casos, analisando genes que estão em diferentes distâncias do locus referência, interferindo na interpretação dos resultados.<p>
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/non-genic.png)
