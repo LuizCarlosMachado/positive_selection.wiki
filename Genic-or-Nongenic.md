@@ -65,5 +65,3 @@
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/genic_and_non_genic.png)
 <div align="center"><sub>Fig.4 Distribuição do resultado da pd1, pb, pd2, ps e heterozigosidade (htz), para 3000 reamostragem de janelas de 78kb, com variantes sob seleção positiva gênicas e não-gênicas. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho.<sub></div>
-
-<br/><p align="justify">Os Violin plots nos mostram que todas as nossas estatísticas foram perdidas quando adicionado os locus selecionados não-gênicos.<p>
