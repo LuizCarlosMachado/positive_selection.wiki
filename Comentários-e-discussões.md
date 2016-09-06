@@ -1,3 +1,7 @@
+**Luiz em 06-Set-2016**
+- Fiz uma nova page com a discussão sobre trabalhar ou não com as variantes não gênicas de Colonna. 
+ - Não consegui interpretar algumas coisas da figura 4. Nesse Violin plot temos a junção dos dados gênicos e Não-gênicos. Algumas coisas fazem sentido, resultados interdiários entre o uso de HighD gênicos e highD não-gênicos, como pensei que aconteceria e fiz uma discussão no texto. Ainda tô pensando... Continuo a noite. 
+
 **Luiz em 12-Ago-2016**
 
 - Fiz algumas análises, mas ainda faltam algumas tarefas importantes. 
