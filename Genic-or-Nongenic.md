@@ -23,7 +23,30 @@
 
 <br/>
 **Testando essa intuição com nossos dados**
-<br/><p align="justify">Com os dados completos de Colonna, ou seja, com variantes gênicas e não-gênicas, replicaremos algumas das análises já feitas, com a intenção de ver se a intuição, sobre como a adição dessas novas variáveis afetarão os resultados, se concretiza.<p>
+<br/><p align="justify">Com os dados completos de Colonna, ou seja, formaremos janelas ao redor das variantes sob seleção positiva em regiões gênicas e não-gênicas, replicaremos algumas das análises já feitas, com a intenção de ver se a intuição, sobre como a adição dessas novas variáveis afetarão os resultados, se concretiza. Abaixo, um sumário dos genes que estaremos adicionando em nossos dados<p>
+
+|selection |GeneName     | n_snp| pdbpn| pn| ps| pb| pd1| pd2|  pnps| pdpb| pd1pneu| PHRED|
+|:---------|:------------|-----:|-----:|--:|--:|--:|---:|---:|-----:|----:|-------:|-----:|
+|positive  |NXNL2        |     2|     1|  1|  1|  0|   0|   1|  1.00|  Inf|    0.00| 18.37|
+|positive  |SLC24A5      |     2|     1|  1|  1|  1|   0|   0|  1.00| 0.00|    0.00|  5.81|
+|positive  |RP11-661C8.3 |     3|     1|  3|  0|  2|   0|   1|   Inf| 0.50|    0.00|  4.29|
+|positive  |ARPC1A       |     3|     1|  2|  1|  1|   0|   1|  2.00| 1.00|    0.00| 22.48|
+|positive  |NAA30        |     3|     1|  2|  1|  2|   0|   0|  2.00| 0.00|    0.00| 13.70|
+|positive  |C16orf72     |     4|     1|  2|  2|  1|   1|   0|  1.00| 1.00|    0.33| 21.11|
+|positive  |TRIP13       |     5|     1|  1|  4|  1|   0|   0|  0.25| 0.00|    0.00| 11.74|
+|positive  |CRIP2        |     5|     1|  2|  3|  1|   1|   0|  0.67| 1.00|    0.25| 14.80|
+|positive  |APPBP2       |     5|     1|  4|  1|  4|   0|   0|  4.00| 0.00|    0.00| 14.73|
+|positive  |GCNT6        |     6|     1|  6|  0|  4|   1|   1|   Inf| 0.50|    0.20| 12.12|
+|positive  |C6orf52      |     7|     1|  4|  3|  2|   0|   2|  1.33| 1.00|    0.00| 11.13|
+|positive  |ADD3         |     7|     1|  6|  1|  4|   1|   1|  6.00| 0.50|    0.17| 20.46|
+|positive  |CRIP1        |    10|     1|  6|  4|  2|   0|   4|  1.50| 2.00|    0.00| 18.63|
+|positive  |C14orf80     |    11|     1| 10|  1|  7|   3|   0| 10.00| 0.43|    0.38| 18.03|
+|positive  |GCNT2        |    12|     1| 12|  0|  6|   1|   5|   Inf| 1.00|    0.09| 18.98|
+|positive  |MTA1         |    13|     1|  3| 10|  3|   0|   0|  0.30| 0.00|    0.00| 12.87|
+|positive  |C20orf195    |    14|     1|  6|  8|  2|   1|   3|  0.75| 2.00|    0.08| 11.50|
+|positive  |PTK6         |    14|     1|  7|  7|  7|   0|   0|  1.00| 0.00|    0.00| 10.37|
+|positive  |SRMS         |    31|     1| 17| 14| 11|   3|   3|  1.21| 0.55|    0.11| 11.51|
+|positive  |HELZ2        |   111|     1| 58| 53| 39|  12|   7|  1.09| 0.49|    0.12|  8.99|
 
 <br/>
 **Violin Plot**
