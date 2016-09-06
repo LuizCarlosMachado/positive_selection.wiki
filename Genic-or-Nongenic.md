@@ -48,8 +48,11 @@
 |SRMS         |    31|     1| 17| 14| 11|   3|   3|  1.21| 0.55|    0.11| 11.51|
 |HELZ2        |   111|     1| 58| 53| 39|  12|   7|  1.09| 0.49|    0.12|  8.99|
 
-<br/><p align="justify">A figura 3 nos mostra algumas análises realizadas apenas com as variantes mostradas acima. Em comparação aos resultados obtidos apenas com as variantes gênicas de Colonna, esses são mais próximos a média genômica, em aguns casos, sendo o oposto do que observamos até então. Como vemos na tabela, há muitos genes com poucos SNPs, o que poderia explicar os desvios de Pd1, Pd2 e Pb do genoma. <p>
 
+
+<br/><p align="justify">A figura 3 nos mostra algumas análises realizadas apenas com as variantes mostradas acima. Em comparação aos resultados obtidos apenas com as variantes gênicas de Colonna, esses são mais próximos a média genômica, em aguns casos, sendo o oposto do que observamos até então. Como vemos na tabela, há muitos genes com poucos SNPs, o que poderia explicar os desvios de Pd1, Pd2 e Pb do genoma.<p>
+<br/>
+**Não-Gênicos**
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/just_non_genic.png)
 <div align="center"><sub>Fig.3 Distribuição do resultado da pd1, pb, pd2, ps e heterozigosidade (htz), para 3000 reamostragem de janelas de 78kb, com variantes sob seleção positiva não-gênicas. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho.<sub></div>
@@ -57,10 +60,10 @@
 
 
 <br/>
-
+**Gênicos e Não-Gênicos**
 
 ![]
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/non_genic/genic_and_non_genic.png)
-<div align="center"><sub>Fig.3 Distribuição do resultado da pd1, pb, pd2, ps e heterozigosidade (htz), para 3000 reamostragem de janelas de 78kb, com variantes sob seleção positiva gênicas e não-gênicas. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho. . <sub></div>
+<div align="center"><sub>Fig.4 Distribuição do resultado da pd1, pb, pd2, ps e heterozigosidade (htz), para 3000 reamostragem de janelas de 78kb, com variantes sob seleção positiva gênicas e não-gênicas. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho.<sub></div>
 
 <br/><p align="justify">Os Violin plots nos mostram que todas as nossas estatísticas foram perdidas quando adicionado os locus selecionados não-gênicos.<p>
