@@ -13,7 +13,8 @@
 (https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/htz_janela_cumulativa.png)
 <div align="center"><sub>Fig.1 Heterosigosidade variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb<sub></div>
 
-**Site Frequency Spectrum (SFS)**
+##<div align="center">Site Frequency Spectrum (SFS)</div>##
+
 
 <p align="justify">A expansão demográfica em decorrência da saída do homem da África, acarretou em um padrão de distribuição das variantes o genoma de acordo com suas frequências nas populações. De forma que o genoma humano apresenta acúmulo de mutações segregantes em baixas frequências (Brena; Lomullher). Neste trabalho se hipotetiza que as das variantes ligadas a sítios sob seleção aumentariam de frequência por efeito carona. Assim, o SFS comparando a janela formada ao redor dos sítios selecionados com o resto do genoma, deve apresentar diferença significante emum teste de comparação.<p> 
 <p align="justify"> Se montou SFS comparando as regiões selecionada e o controle para as variáveis "Colding Sites" que amalgama todos os SNPs utilizados no estudo ( Pn e Ps) e "Probably Damaging" que compara as variantes anotadas pelo  PolyPhen como Pd1.<p> 
