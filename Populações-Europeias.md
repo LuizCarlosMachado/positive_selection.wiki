@@ -15,7 +15,7 @@
 <br/>
 ##<div align="center">Genes Estudados</div>##
 
-<br/><p align="justify">Considerando que a metade da perda da diversidade está contida nas primeiras 39 kb (i.e. janelas com até este tamanho), que a partir desse tamanho de janela a diversidade não é mais significantemente diferente da média genômica e que o tamanho da janela influencia nas estatísticas calculadas, para as próximas etapas foi adotada a janela de 39kb. Esses sítios ainda passaram por um filtro confiança seguindo as anotações do PolyPhen, que determinam um SNP não-sinônimo (Pn) como:  "Probably Damaging" (Pd1) , "Possibly Damaging" (Pd2) ou  "Benign" (Pb).  A soma das três anotações dividido pelos sítios não-sinônimos (PdbPn), permite saber quanto de seus SNPs estão anotados pelo PolyPhen. O sumário abaixo contém 35 genes com PdbPn = 1 e 1 gene (CELSR1) com PdbPn = 0.98, formando um conjunto de 520 SNPs altamente anotados pelo PolyPhen, os quais trabalharemos nas análises a seguir.<p>
+<br/><p align="justify"> Definindo a janela de estudo como toda variante que está a menos de 100kb de distância do HighD, foamando janelas de 200kb, construiu-se um sumário com todas dos dados desse estudo<p>
 <br/>
 **Summary load dos genes da janela (78kb)**
 <br/>
