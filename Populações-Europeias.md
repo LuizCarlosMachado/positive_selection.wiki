@@ -139,24 +139,14 @@
 **Conclusão parcial**
 <br/><p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle genômico quando colocamos um corete inicial de MAF maior que 0.001. O que vai ao encontro de nossa espectativa em que mutações <p>
 
-<br/><p align="justify"> Além da diversidade, algumas estatísticas também variam proporcionalmente conforme o tamanho da janela (Figura 2), indicando que a seleção natural influencia os sítios ligados. Mais especificamente, verificamos o Pn/Ps e o Pdel/Pneu, onde se pode perceber que as estatísticas se aproximam da média genômica em janelas maiores. <p>
-
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/estatistica_janela_cumulativa.png)
-<div align="center"><sub>Fig.2 PdelPneu e PnPs variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
+##<div align="center"> Calculando o Load </div>##
 <br/>
 
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/janelas_fixas.png)
-<div align="center"><sub>Fig.4 Heretozigosidade, PdelPneu, PnPs e PHRED se distanciando do SNP HighD com duas janelas fixas de 39kb, janelas com sobreposição de 75%<sub></div>
+<p align="justify"> Definida a janela se passou ao cálculo do load utilizando das estatísticas de Pn/Ps e Pdel/Pneu, comparando as variantes selecionadas com distribuição controle formada pela re-amostragem<p>
 
 <br/>
-**Estatísticas em janela de 78kb**
-<br/>
-
-<p align="justify">Definido a janela, fizemos 3000 reamostragem com janelas de tamanhos iguais selecionadas ao acaso no genoma e as expomos as três estatísticas descritas anteriormente . Em seguida, verificamos onde, nessa distribuição de estatísticas, nossos dados estavam inseridos em uma análise de outlier (Figura 4).<p>
-
-<br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/coding_region_positive.png)
-<div align="center"><sub>Fig.5 Distribuição do resultado da Heterozigosidade, pdelpneu, pnps e PHRED para 3000 reamostragem de janelas de 78kb. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho. <sub></div>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/violin.pnps.pedelpneu.png)
+<div align="center"><sub>Fig.5 Distribuição do resultado da Heterozigosidade, pdelpneu, pnps e PHRED para 3000 reamostragem de janelas de 100kb. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho. <sub></div>
 
 <br/><p align="justify">Os resultados de PdelPneu vai ao encontro da previsão teórica, onde regiões adjacentes a sítios selecionados positivamente apresentariam um enriquecimento de variantes deletérias. Já PnPs , embora significante, apresentam resultados contrários aos que esperávamos, sendo necessário entender melhor seu significado. PHRED em janelas maiores (não apresentadas) se mostram significantemente diferentes do genoma, porém, se trata de uma análise de conservação filogenética onde se considera regiões excluídas nessas análises (íntrons, regiões intergenicas). É interessante verificar a captação de um sinal provocado pela seleção natural, porém será mais informativo quando realizada análise com todas regiões de interesse.<p>
 
@@ -177,3 +167,17 @@
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/pd2_anlz.png)
 <div align="center"><sub>Fig.11 Distribuição do resultado das variáveis Pn/Ps, Pdel/Pneu, Pdel/Pneu sem Pd2, Pdel/Pneu sem Pb e Pd1/Ps para 3000 reamostragem de janelas de 78kb. Ponto vermelho indica a mesma estatística para a amostra selecionada de mesmo tamanho. <sub></div>
+
+
+
+
+<br/><p align="justify"> Além da diversidade, algumas estatísticas também variam proporcionalmente conforme o tamanho da janela (Figura 2), indicando que a seleção natural influencia os sítios ligados. Mais especificamente, verificamos o Pn/Ps e o Pdel/Pneu, onde se pode perceber que as estatísticas se aproximam da média genômica em janelas maiores. <p>
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/estatistica_janela_cumulativa.png)
+<div align="center"><sub>Fig.2 PdelPneu e PnPs variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
+<br/>
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/prim_rodada/janelas_fixas.png)
+<div align="center"><sub>Fig.4 Heretozigosidade, PdelPneu, PnPs e PHRED se distanciando do SNP HighD com duas janelas fixas de 39kb, janelas com sobreposição de 75%<sub></div>
+
+<br/>
