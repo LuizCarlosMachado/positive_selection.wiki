@@ -148,10 +148,13 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/violin.pnps.pedelpneu.png)
 <div align="center"><sub>Fig.5 Distribuição do resultado da pdelpneu e pnps para 3000 reamostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Selecionado apresentam o mesmo número de SNP em todas as reamostragem. <sub></div>
 
-<br/><p align="justify">Os resultados de PdelPneu vai ao encontro da previsão teórica, onde regiões adjacentes a sítios selecionados positivamente apresentariam um enriquecimento de variantes deletérias. Já PnPs , embora significante, apresentam resultados contrários aos que esperávamos, sendo necessário entender melhor seu significado. PHRED em janelas maiores (não apresentadas) se mostram significantemente diferentes do genoma, porém, se trata de uma análise de conservação filogenética onde se considera regiões excluídas nessas análises (íntrons, regiões intergenicas). É interessante verificar a captação de um sinal provocado pela seleção natural, porém será mais informativo quando realizada análise com todas regiões de interesse.<p>
+<br/><p align="justify"> Os resultados de PdelPneu vai ao encontro da previsão teórica, onde regiões adjacentes a sítios selecionados positivamente apresentariam um enriquecimento de variantes deletérias. Já PnPs , embora significante, apresentam resultados contrários ao esperado. Resultados como esses, que compartilham espectativas iniciais e divergem ao final, abrem discussões sobre metodologias de cálculo do load. Como visto, as duas metodologias utilizadas nesse estudo requerem uma observação mais detalhada, pois se tratam de razões de componentes heterogênios, e estes, podem levar a conclusões precipitadas. <p>
 
+<br/><p align="justify"> Com vista nos resultados inesperados do load, se destrinchou as variáveis que compunham a divião, seja no Pn/Ps ou Pdel/Pneu, em suas formas mais elementares, e foi refeita a análise de comparação entre os selecionados e o controle seguindo as mesmas regras na re-amostragem, obtendo a figura a seguir.<p>
 
-
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/violin.variaveis.separadas.png)
+<div align="center"><sub>Fig.5 Distribuição do resultado da pdelpneu e pnps para 3000 reamostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Selecionado apresentam o mesmo número de SNP em todas as reamostragem. <sub></div>
 
 
 <br/><p align="justify"> Os SFS como mostrado em estudos anteriores, apresentam um grande excesso de variantes raras, muitas vezes em cópia única e muitas poucas variantes comum ou fixadas na população. De forma geral, as duas classes seguem um padrão bastante semelhante. Alguns testes podem ser feitos para verificar se há diferença entre amostra e controle.<p>
