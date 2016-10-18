@@ -154,7 +154,7 @@
 
 <br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/violin.variaveis.separadas.png)
-<div align="center"><sub>Fig.5 Distribuição do resultado da pdelpneu e pnps para 3000 reamostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Selecionado apresentam o mesmo número de SNP em todas as reamostragem. <sub></div>
+<div align="center"><sub>Fig.6 Distribuição do resultado das variáveis Pn, Pd1, Pd2, Pb e Ps para 3000 reamostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Selecionado apresentam o mesmo número de SNP em todas as reamostragem. <sub></div>
 
 
 <br/><p align="justify"> Os SFS como mostrado em estudos anteriores, apresentam um grande excesso de variantes raras, muitas vezes em cópia única e muitas poucas variantes comum ou fixadas na população. De forma geral, as duas classes seguem um padrão bastante semelhante. Alguns testes podem ser feitos para verificar se há diferença entre amostra e controle.<p>
