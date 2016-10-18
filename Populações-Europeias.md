@@ -32,41 +32,31 @@
 <div align="center"><sub>Fig.9 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
 <br/>
 **Tabela de contingência**
-<br/><p align="justify"> Com a recente expansão territorial de nossa espécie, as variantes comuns do genoma humano são, em sua maioria, mais antigas que a saída da África, e suas diferentes frequências entre populações são uma ferramenta valiosa na interpretação dos eventos que levaram à manutenção desses polimorfismos.  Se nossa hipótese estiver correta, a seleção positiva está permitindo a manutenção de variantes em sítios vizinhos por efeito carona. Desta forma, esperamos que ao excluir as variantes raras, que, como visto nos SFS estão presentes em grandes quantidades nas duas categorias, acentuaríamos as diferenças entre controle e a janela selecionada. Para testar se existe diferença  na composição de polimorfismos entre a janela selecionada e genoma, e, se os cortes iniciais de MAFs vão de encontro com nossa previsão, montamos tabelas de contingências para diferentes cortes iniciais de MAFs e expusemos os dados a um teste exato de Fisher. Como PnPs apresentou um resultado ainda pouco compreendido, aqui, montaremos as tabelas para as variantes Pd1 e vamos compara-las com o genoma utilizando Pd2, Pb e Ps (Pneu) como variáveis que flutuam estocasticamente <p>
+<br/><p align="justify"> Com a recente expansão territorial de nossa espécie, as variantes comuns do genoma humano são, em sua maioria, mais antigas que a saída da África, e suas diferentes frequências entre populações são uma ferramenta valiosa na interpretação dos eventos que levaram à manutenção desses polimorfismos.  Se nossa hipótese estiver correta, a seleção positiva está permitindo a manutenção de variantes em sítios vizinhos por efeito carona. Desta forma, esperamos que ao excluir as variantes raras, que, como visto nos SFS estão presentes em grandes quantidades nas duas categorias, acentuaríamos as diferenças entre controle e a janela selecionada. Para testar se existe diferença  na composição de polimorfismos entre a janela selecionada e genoma, e, se os cortes iniciais de MAFs vão de encontro com nossa previsão, montamos tabelas de contingências para diferentes cortes iniciais de MAFs e expusemos os dados a um teste exato de Fisher. Como PnPs apresentou um resultado ainda pouco compreendido, aqui, montaremos as tabelas para as variantes Pd1 e vamos compara-las com o genoma utilizando a soma de Pb e Ps (Pneu) como variáveis que flutuam estocasticamente <p>
 <br/>
 **MAF maior que zero**
 <br/>
-         
+   
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
-|**Positive**   | 85      | 426      | 
-|**Control**    | 29386   | 192683   |
+|**Positive**   | 146     | 712      | 
+|**Control**    | 29317   | 170530   |
 
-*p-value = 0.02622*
+*p-value = 0.0592*
 <br/>
 **MAF maior que 0.001**
 <br/>
 
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
-|**Positive**   | 31      | 202      | 
-|**Control**    | 9472    | 106301   |
+|**Positive**   | 56      | 348      | 
+|**Control**    | 9443    | 86883   |
 
-*p-value = 0.007944*
-<br/>
-**MAF maior que 0.02**
+*p-value = 0.009128*
 <br/>
 
-|               | ** Pd1**| **Pneu** |  
-|:-------------:|:-------:|:--------:| 
-|**Positive**   | 22      | 161      |
-|**Control**    | 6724    | 77831    |
-
-*p-value = 0.05383*
-
-<br/>
 **Conclusão parcial**
-<br/><p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle gnômico, em MAF > 0.02 vemos uma queda muito acentuada de SNPs que podem interferir na análise. As estatísticas utilizadas no violin plot também apontam para a mesma direção. Tendo como ressalva o pnps. Esse teremos que trabalhar mais em sua compreensão<p>
+<br/><p align="justify">O teste exato de Fisher nos mostra que há diferença na composição de polimorfismo entre a janela selecionada e o controle genômico quando colocamos um corete inicial de MAF maior que 0.001. O que vai ao encontro de nossa espectativa em que mutações <p>
 
 <br/><p align="justify"> Além da diversidade, algumas estatísticas também variam proporcionalmente conforme o tamanho da janela (Figura 2), indicando que a seleção natural influencia os sítios ligados. Mais especificamente, verificamos o Pn/Ps e o Pdel/Pneu, onde se pode perceber que as estatísticas se aproximam da média genômica em janelas maiores. <p>
 
