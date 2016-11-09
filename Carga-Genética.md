@@ -1,0 +1,1 @@
+A ideia aqui é colocar diferentes definições gerais de Carga genética da literatura. 
