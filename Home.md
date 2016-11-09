@@ -1,7 +1,7 @@
 
 <p align="justify"> O Objetivo deste trabalho  é examinar as regiões ligadas a loci que se diferenciaram por seleção positiva em populações humanas. <p>
 <br/>
-**Mutation Load**
+**Carga Genética**
 <br/>
 Definições e metodologias de quantificação de Carga Genética.
 <br/>
