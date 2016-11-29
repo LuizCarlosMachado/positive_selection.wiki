@@ -9,6 +9,10 @@
 
 O resultado dessas simulações é apresentado na figura abaixo:
 
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/sanity_test.png)
+<div align="center"><sub>Fig.9 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
+<br/>
 
 
 <p align="justify">Resultados das estatísticas com re-amostragem por genes controlados pelo MAF<p>
