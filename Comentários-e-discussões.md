@@ -1,3 +1,14 @@
+**Luiz em 29-Nov-2016**
+- Tivemos problemas com a re-amostragem, iniciamos diversos testes para retirar o viés dos p-values da re-amostragem, eliminando o erro do tipo II. 
+ - Em todos os meus códigos não constatei redução do víes, utilizando todas as re-amostragem feitas (std por SNPs, SFS por SNPs, Std por genes e SFS por SNPs).
+ - O Jonatas porém, apresentou resultados que mostram que não há viés utilizando re-amostragem por genes. Aqui utilizei essa metodoligia de re-amostragem e refiz todos os testes do projeto. Aquí coloquei apenas os mais o importantes a serem discutidos no momento.
+ - Retirei do grupo controle os loci classificados como Peri, HLA completo, e genes com assinatura de seleção balanceadora pela metodologia da Bárbara. 
+
+
+
+
+
+---
 **Luiz em 06-Set-2016**
 - Fiz uma nova page com a discussão sobre trabalhar ou não com as variantes não gênicas de Colonna. 
  - Não consegui interpretar algumas coisas da figura 4. Nesse Violin plot temos a junção dos dados gênicos e Não-gênicos. Algumas coisas fazem sentido, resultados interdiários entre o uso de HighD gênicos e highD não-gênicos, como pensei que aconteceria e fiz uma discussão no texto. Ainda tô pensando... Continuo a noite. 
