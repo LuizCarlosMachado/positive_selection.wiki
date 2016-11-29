@@ -13,6 +13,7 @@ Apresenta os principais resultados atualizados
 <br/>
 Discussões entre os autores
 https://github.com/LuizCarlosMachado/positive_selection/wiki/Comentários-e-discussões
+<br/>
 **Reamostragem por genes**
 <br/>
 Após descoberta que a re-amostragem utilizada provocava víes no sentido do erro do tipo II, se iniciou uma séria de testes para retirar o viés. Aqui apresetamos os resultados de todas as análises após formulação de uma nova metodologia de re-amostragem.
