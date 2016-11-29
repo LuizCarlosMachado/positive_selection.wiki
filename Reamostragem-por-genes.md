@@ -15,7 +15,9 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <br/>
 
 
-<p align="justify">Resultados das estatísticas com re-amostragem por genes controlados pelo MAF<p>
+<p align="justify">Após verificar que sob alguns cenários a re-amostragem impõe um viés as estatísticas, se decidiu utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
+
+<p align="justify"> Da base de dados que vinha sendo utilizado, modificamos também nosso corte de frequência mínima. Ele era muito rigoroso e estávamos perdendo SNPs confiáveis para as análises. A seguir os resultados utilizando a re-amostragem por gene e o novo conjunto de dados entendo mais SNPs.<p>
 
 ##<div align="center">Site Frequency Spectrum (SFS)</div>##
 
@@ -23,7 +25,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 **SNPs Codificadores ( Sinônimos e Não Sinônimos)**
 <br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_coding_positive.png)
-<div align="center"><sub>Fig.6 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
+<div align="center"><sub>Fig.2 Loci ligados a genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 717 SNPs<sub></div>
 
 <p align="justify">Se nossa hipótese estiver correta, a seleção positiva está permitindo a manutenção de variantes em sítios vizinhos por efeito carona. Desta forma, esperamos que ao excluir as variantes raras, que, como visto nos SFS estão presentes em grandes quantidades nas duas categorias, acentuaríamos as diferenças entre controle e a janela selecionada. Para testar se existe diferença na composição de polimorfismos entre a janela selecionada e genoma, e, se os cortes iniciais de MAFs vão de encontro com nossa previsão, montamos tabelas de contingências para diferentes cortes iniciais de MAFs e expusemos os dados a um teste exato de Fisher. Como PnPs apresentou um resultado ainda pouco compreendido, aqui, montaremos as tabelas para as variantes Pd1 e vamos compara-las com o genoma utilizando a soma de Pb e Ps (Pneu) como variáveis que flutuam de acordo com a demografia.<p>
 
@@ -31,7 +33,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 **Probably Damaging**
 <br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_probably_damaging_positive.png)
-<div align="center"><sub>Fig.9 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
+<div align="center"><sub>Fig.3 Loci ligados a genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 717<sub></div>
 <br/>
    
 |               | **Pd1** | **Pneu** | 
@@ -45,7 +47,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 **Probably Damaging com MAF maior que zero**
 <br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_probably_damaging_positive001.png)
-<div align="center"><sub>Fig.9 Genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 78k comportando 520 SNPs<sub></div>
+<div align="center"><sub>Fig.4 Loci ligados a genes selecionados positivamente na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 717<sub></div>
 <br/>
 
 |               | **Pd1** | **Pneu** | 
