@@ -21,7 +21,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 ##<div align="center">Site Frequency Spectrum (SFS)</div>##
 
-O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas centradas em SNPs HighD e janelas vindas de outras regiões do genoma, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Assim, Se montou $SFS$ comparando SNPs codificanres e deletérios do grupo positivo com o grupo controle.
+<p align="justify">O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas centradas em SNPs HighD e janelas vindas de outras regiões do genoma, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Assim, Se montou SFS comparando SNPs codificanres e deletérios do grupo positivo com o grupo controle.<p>
 
 <br/>
 **SNPs Codificadores ( Sinônimos e Não Sinônimos)**
