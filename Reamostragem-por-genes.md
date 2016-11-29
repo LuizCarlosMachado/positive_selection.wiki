@@ -68,6 +68,6 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <div align="center"><sub>Fig.5 Distribuição do resultado das variáveis Pn, Pd1, Pd2, Pb, Ps, assim como das estatísticas Pn/Ps e Pdel/Pneu para 3000 re-amostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Selecionado apresentam o mesmo número de genes e SNPs dentro do mesmo espectro de frequências em todas as re-amostragem.<sub></div>
 <br/>
 
-** Conclusão Parcial **
+**Conclusão Parcial**
 
 <p align="justify"> A re-amostragem que vinha seno utilizada, como visto na figura 1, apresenta um viés de P-values nos extremos, caracterizando um erro do tipo II. As análises refeitas com a nova re-amostragem, que elimina esse viés, apresenta os mesmos resultados que as análises anteriores em todas as estatística, o P-value de todos os testes mudou, porém não o suficiente para tornar as estatísticas não-significantes. <p>
