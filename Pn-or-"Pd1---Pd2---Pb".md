@@ -13,18 +13,20 @@
 
 <p align="justify">É importante entender que nem todos os SNPs anotados são classificados pelo Polyphen. Na comparação anterior os SNPs do grupo "positivo" passaram por um filtro que retirava genes com poucos SNPs anotados pelo Polyphen. O controle não passou por essa filtragem. Então podemos concluir que esse artefato metodológico estária influenciando na diferença entre as estatísticas. Para quantificar a diferença pode-se somar as variáveis anotadas pelo Polyphen e compara-las com o PN, se a diferença for pequena, as estatísticas PN/PS  e PN_Poly deveriam apresentar os mesmos resultados.<p>
 
+
+<br/>
+**Comparação entre PN e " Pd1 + Pd2 + Pb" sem filtro de anotação**
 |               | **PN** | **Pd1 + Pd2 + Pb** | **Diferença** |**Proporção** |
 |:-------------:|:-------:|:--------:| :--------:| :--------:|
 |**Positive**   | 405     | 405      | 0      |0      |
 |**Control**    | 132552   | 125187   | 7365   |0.0555631   |
 
 
+<p align="justify">A estratégia para comparar essas duas estatísticas sem esse viés foi trabalhar apenas com os genes com alta sobreposição entre PN e anotações do Polyphen. Para isso, retiramos os genes que apresentavam poucos SNPs apresentados e repetimos as análises.<p>
 
 
-
-
-
-
+<br/>
+**Comparação entre PN e " Pd1 + Pd2 + Pb" com filtro de anotação**
 |               | **PN** | **Pd1 + Pd2 + Pb** | **Diferença** |**Proporção** |
 |:-------------:|:-------:|:--------:| :--------:| :--------:|
 |**Positive**   | 405     | 405      | 0      |0      |
