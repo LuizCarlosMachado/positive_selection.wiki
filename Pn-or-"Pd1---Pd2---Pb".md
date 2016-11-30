@@ -43,7 +43,7 @@
 **Conclusão Parcial**
 <br/>
 Con isso pode-se concluir que:
-- Independente da interpretação da comparação entre PN/PS e PN_Poly/PS, se deve utilizar o filtro para anotação do Polyphen e assim PN como a soma de Pd1, Pd2 e Pb. Mesmo com a perda de SNPs do controle (  ), não faz sentido utilizar um método para o grupo positivo e outro para o grupo controle. 
+- Independente da interpretação da comparação entre PN/PS e PN_Poly/PS, se deve utilizar o filtro para anotação do Polyphen e assim PN como a soma de Pd1, Pd2 e Pb. Mesmo com a perda de SNPs do controle (17510), não faz sentido utilizar um método para o grupo positivo e outro para o grupo controle. 
 - O projeto "Peri" não tem passado seu controle sob esse filtro.
 - Como esperado, após a retirada dos genes com SNPs pouco anotados pelo Polyphen, os violin plot de PN/PS e PN_Poly/PS são muito semelhantes. 
 - Ainda temos grande diferença entre Pdel/Pneu e PN/PS. Porém agora PN/PS não é significantemente diferente da distribuição do genoma, porém, o fato de apontarem para sentidos opostos requer explciação. 
