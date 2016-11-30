@@ -24,7 +24,7 @@
 |**Control**    | 132552   | 125187   | 7365   |0.0555631   |
 
 
-<p align="justify">A estratégia para comparar essas duas estatísticas sem esse viés foi trabalhar apenas com os genes com alta sobreposição entre PN e anotações do Polyphen. Para isso, retiramos do controle (assim como já se havia feito no grupo "positivo") os genes que apresentavam poucos SNPs apresentados e repetimos as análises.<p>
+<p align="justify">A estratégia para comparar essas duas estatísticas sem esse viés foi trabalhar apenas com os genes com alta sobreposição entre PN e anotações do Polyphen. Para isso, retiramos do controle (assim como já se havia feito no grupo "positivo") os genes que apresentavam poucos SNPs classificados pelo Polyphen e repetimos as análises.<p>
 
 
 <br/>
