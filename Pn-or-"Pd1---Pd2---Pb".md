@@ -7,7 +7,7 @@
 
 
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/teste_pnps/semfiltro.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/teste_pnps/sem_filtro.png)
 <div align="center"><sub>Fig.1 Estatísticas PN/PS e PN_Poly/PS, sendo PN_Poly definida como a soma de Pd1, Pd2 e Pb divididas po PS. As estatísticas são comparadas com 2000 re-amostragens por genes controlados pelo MAF<sub></div>
 
 
