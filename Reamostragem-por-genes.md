@@ -17,7 +17,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 <p align="justify">Após verificar que a re-amostragem por SNPs impõe um viés as estatísticas, se decidiu utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
 
-<p align="justify"> Da base de dados que vinha sendo utilizado, modificamos também nosso corte de frequência mínima. Ele era muito rigoroso e estávamos perdendo SNPs confiáveis para as análises. A seguir os resultados utilizando a re-amostragem por gene e o novo conjunto de dados contendo mais SNPs.<p>
+<p align="justify">A seguir os resultados utilizando a re-amostragem por gene.<p>
 
 ##<div align="center">Site Frequency Spectrum (SFS)</div>##
 
