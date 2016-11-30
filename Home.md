@@ -17,3 +17,7 @@ https://github.com/LuizCarlosMachado/positive_selection/wiki/Comentários-e-disc
 **Reamostragem por genes**
 <br/>
 Após descoberta que a re-amostragem utilizada provocava víes no sentido do erro do tipo II, se iniciou uma séria de testes para retirar esse erro. Aqui apresentamos os resultados de todas as análises após formulação de uma nova metodologia de re-amostragem.
+<br/>
+**Pn ou "Pd1 Pd2 Pb"**
+<br/>
+Página criada para tentar responder diferença entre Pdel/Pneu e PN/Ps
