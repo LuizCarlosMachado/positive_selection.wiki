@@ -16,6 +16,7 @@
 
 <br/>
 **Comparação entre PN e " Pd1 + Pd2 + Pb" sem filtro de anotação**
+
 |               | **PN** | **Pd1 + Pd2 + Pb** | **Diferença** |**Proporção** |
 |:-------------:|:-------:|:--------:| :--------:| :--------:|
 |**Positive**   | 405     | 405      | 0      |0      |
@@ -27,6 +28,7 @@
 
 <br/>
 **Comparação entre PN e " Pd1 + Pd2 + Pb" com filtro de anotação**
+
 |               | **PN** | **Pd1 + Pd2 + Pb** | **Diferença** |**Proporção** |
 |:-------------:|:-------:|:--------:| :--------:| :--------:|
 |**Positive**   | 405     | 405      | 0      |0      |
