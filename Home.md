@@ -15,8 +15,9 @@ Após descoberta que a re-amostragem utilizada provocava víes no sentido do err
 <br/>
 **Pn ou "Pd1 Pd2 Pb"**
 <br/>
+Página criada para tentar responder diferença entre Pdel/Pneu e PN/Ps
+<br/>
 **Comentários e Discussões**
 <br/>
-Página criada para tentar responder diferença entre Pdel/Pneu e PN/Ps
 Discussões entre os autores
 https://github.com/LuizCarlosMachado/positive_selection/wiki/Comentários-e-discussões
