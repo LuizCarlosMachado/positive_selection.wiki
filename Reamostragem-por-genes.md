@@ -17,8 +17,6 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 <p align="justify">Após verificar que a re-amostragem por SNPs impõe um viés as estatísticas, se decidiu utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
 
-<p align="justify">A seguir os resultados utilizando a re-amostragem por gene.<p>
-
 ##<div align="center">Site Frequency Spectrum (SFS)</div>##
 
 <p align="justify">O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas do grupo positivo e do grupo controle, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Assim, Se montou SFS comparando SNPs codificanres e também os deletérios do grupo positivo com o grupo controle.<p>
