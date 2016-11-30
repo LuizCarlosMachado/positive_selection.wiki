@@ -39,8 +39,9 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/teste_pnps/comfiltro.png)
 <div align="center"><sub>Fig.2 Estatísticas PN/PS e PN_Poly/PS, sendo PN_Poly definida como a soma de Pd1, Pd2 e Pb divididas po PS. As estatísticas são comparadas com 2000 re-amostragens por genes controlados pelo MAF. Os genes escolhidos para essa análise apresentam alta correlação entre PN e (Pd1+Pd2+Pb) <sub></div>
 
-
+<br/>
 **Conclusão Parcial**
+<br/>
 Con isso pode-se concluir que:
 - Independente da interpretação da comparação entre PN/PS e PN_Poly/PS, se deve utilizar o filtro para anotação do Polyphen e assim PN como a soma de Pd1, Pd2 e Pb. Mesmo com a perda de SNPs do controle (  ), não faz sentido utilizar um método para o grupo positivo e outro para o grupo controle. 
 - O projeto "Peri" não tem passado seu controle sob esse filtro.
