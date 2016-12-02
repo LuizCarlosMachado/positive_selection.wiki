@@ -15,7 +15,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <br/>
 
 
-<p align="justify">Após verificar que a re-amostragem por SNPs impõe um viés as estatísticas, se decidiu utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
+<p align="justify">Após verificar que a re-amostragem por SNPs impõe um viés as estatísticas, decidimos utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
 
 <p align="justify">Todas as análises realizadas aqui (no grupo controle e no positivo) foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( Pd1+Pd2+Pb/PN > 0.95). Segue um sumário dos genes estudados:<p>
 
@@ -83,7 +83,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 ##<div align="center">Site Frequency Spectrum (SFS)</div>##
 
-<p align="justify">O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas do grupo positivo e do grupo controle, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Com a mesma finalidade se montou também o SFS entre controle e positivo para a variável Pd1.<p>
+<p align="justify">O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas do grupo positivo e do grupo controle, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Com a mesma finalidade se montou também o SFS entre controle e positivo para a variável Probably Damaging (Pd1).<p>
 
 <br/>
 **SNPs Codificadores ( Sinônimos e Não Sinônimos)**
@@ -92,9 +92,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <div align="center"><sub>Fig.2 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872 SNPs<sub></div>
 
 <br/>
-<p align="justify">
-
-O Teste Exato de Fisher analisa o amalgamado de SNPs que compõe duas categorias, no nosso caso, discriminando os grupos positivo e controle, mas não as diferentes frequências em que esses SNPs se apresentam no SFS. Quando impomos um corte inicial de MAF, com o critério de que variantes em cópia única não passaram por efeitos de seleção natural, estamos criando um novo SFS, e um novo uso do Teste Exato de Fisher realizará a mesma análise. Comparar os P-values desses dois cenários, mesmo que indiretamente, nos permite visualizar não apenas como os grupos se diferem, mas também, como os SNPs estão distribuídos em diferentes frequências. Um P-Value menor no conjunto de dados com cote de MAF, vai ao encontro de nossas expectativas iniciais. Assim, submetemos nossas variáveis Probably Damaging (Pd1) à um Teste Exato de Fisher em dois cortes iniciais de Frequências ( 0 e 0.01) e montamos também um SFS para os dois cenários.<p>
+<p align="justify">O Teste Exato de Fisher analisa o amalgamado de SNPs que compõe duas categorias, no nosso caso, discriminando os grupos positivo e controle, mas não as diferentes frequências em que esses SNPs se apresentam no SFS. Quando impomos um corte inicial de MAF, com o critério de que variantes em cópia única não passaram por efeitos de seleção natural, estamos criando um novo SFS, e um novo uso do Teste Exato de Fisher realizará a mesma análise. Comparar os P-values desses dois cenários, mesmo que indiretamente, nos permite visualizar não apenas como os grupos se diferem, mas também, como os SNPs estão distribuídos em diferentes frequências. Um P-Value menor no conjunto de dados com cote de MAF, vai ao encontro de nossas expectativas iniciais. Assim, submetemos nossos SNPs Pd1 à um Teste Exato de Fisher em dois cortes iniciais de Frequências ( 0 e 0.01) e montamos também um SFS para os dois cenários.<p>
 
 
 <br/>
@@ -124,10 +122,9 @@ O Teste Exato de Fisher analisa o amalgamado de SNPs que compõe duas categorias
 |**Control**    | 8236    | 74270   |
 
 *p-value = 0.006795*
+
 <br/>
-
 ##<div align="center"> Estatísticas variadas no Violin Plot</div>##
-
 <br/>
 
 <br/>
