@@ -17,6 +17,10 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 <p align="justify">Após verificar que a re-amostragem por SNPs impõe um viés as estatísticas, se decidiu utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
 
+<p align="justify">Todas as análises realizadas aqui foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( Pd1+Pd2+Pb/PN > 0.95), tanto no grupo positivo, como no grupo controle. <p>
+
+
+
 ##<div align="center">Site Frequency Spectrum (SFS)</div>##
 
 <p align="justify">O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas do grupo positivo e do grupo controle, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Com a mesma finalidade se montou também o SFS entre controle e positivo para a variável Pd1.<p>
