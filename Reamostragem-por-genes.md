@@ -43,10 +43,10 @@ O resultado dessas simulações é apresentado na figura abaixo:
    
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
-|**Positive**   | 116     | 530      | 
-|**Control**    | 28316   | 164158   |
+|**Positive**   | 144     | 645      | 
+|**Control**    | 25917   | 147886   |
 
-*p-value = 0.02251*
+*p-value = 0.01057*
 <br/>
 
 **Probably Damaging maior que 0.1%**
@@ -57,10 +57,10 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
-|**Positive**   | 45      | 252      | 
-|**Control**    | 9443    | 82962   |
+|**Positive**   | 53      | 315      | 
+|**Control**    | 8236    | 74270   |
 
-*p-value = 0.004417*
+*p-value = 0.006795*
 <br/>
 
 ##<div align="center"> Estatísticas variadas no Violin Plot</div>##
