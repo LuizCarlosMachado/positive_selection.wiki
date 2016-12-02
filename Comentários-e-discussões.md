@@ -1,3 +1,10 @@
+---
+**Luiz em 02-Dez-2016**
+- Na page "re-amostragem" já estou usando o controle para anotações do Polyphen como sugerido na anotação anterior e justificado na page "PN ou "Pd1 + Pd2 + Pb".
+- Eu tinha encontrado um resultado que esse filtro reduzia a distância entre PN/PS e a re-amostragem, a ponto de não ser mais significantemente menor que o controle ( o que seria bom). Mas refiz as mesmas análises 10 vezes em em 8 delas, o PN/PS, mesmo com o filtro, continua significantemente abaixo do controle. Provavelmente o P-value está na borda e variações na distribuição de re-amostragem provoca essa pequena oscilação. Assim, o filtro influencia muito pouco nosso estudo. Mas mantêm-lo me parece a escolha correta. 
+- Esse filtro retirou da distribuição de Pb uma pequena calda fina com Pb baixos. Provavelmente alguns genes com pouco Pb que estavam sendo re-amstrados foram retirados por baixa anotação do Polyphen. Com esses novos resultados, acho esse o maior ganho do filtro, já que esse genes podem ter de fato poucos Pb ou a anotação ruim favorece a ter poucos Pb.
+
+---
 **Luiz em 29-Nov-2016**
 - Tivemos problemas com a re-amostragem, iniciamos diversos testes para retirar o viés dos p-values da re-amostragem, eliminando o erro do tipo II. 
  - Em todos os meus códigos não constatei redução do víes, utilizando todas as re-amostragem feitas (std por SNPs, SFS por SNPs, Std por genes e SFS por SNPs).
