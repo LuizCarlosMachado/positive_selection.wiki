@@ -4,7 +4,7 @@
 <br/>
 **Exploração dos dados**
 <br/>
-Contém análises atualizadas ainda não utilizadas no projeto e algumas análises antigas, mas não descartadas. Essas precisam de atualizações, porém a ideia é manter em mente as análises feitas que não descartamos por completo.
+Contém análises atualizadas ainda não utilizadas no projeto e algumas análises antigas, mas não descartadas. Essas precisam de atualizações, porém a ideia é mante-las em mente já que não descartamos por completo.
 <br/>
 **Reamostragem por genes**
 <br/>
