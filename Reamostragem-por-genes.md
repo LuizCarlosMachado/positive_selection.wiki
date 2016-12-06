@@ -102,13 +102,13 @@ O resultado dessas simulações é apresentado na figura abaixo:
    
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
-|**Positive**   | 144     | 645      | 
-|**Control**    | 25917   | 147886   |
+|**Positive**   | 142     | 631      | 
+|**Control**    | 25003   | 143500   |
 
-*p-value = 0.01057*
+*p-value = 0.004181*
 <br/>
 
-**Probably Damaging maior que 0.1%**
+**Probably Damaging maior que 0.19%**
 <br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_probably_damaging_positive001.png)
 <div align="center"><sub>Fig.4 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
@@ -116,10 +116,10 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 |               | **Pd1** | **Pneu** | 
 |:-------------:|:-------:|:--------:| 
-|**Positive**   | 53      | 315      | 
-|**Control**    | 8236    | 74270   |
+|**Positive**   | 52      | 309      | 
+|**Control**    | 7911    | 72011   |
 
-*p-value = 0.006795*
+*p-value = 0.004153*
 
 <br/>
 ##<div align="center"> Estatísticas variadas no Violin Plot</div>##
