@@ -105,7 +105,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 |**Positive**   | 142     | 631      | 
 |**Control**    | 25003   | 143500   |
 
-*p-value = 0.004181*
+*p-value = 0.005924*
 <br/>
 
 **Probably Damaging maior que 0.19%**
@@ -119,7 +119,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 |**Positive**   | 52      | 309      | 
 |**Control**    | 7911    | 72011   |
 
-*p-value = 0.004153*
+*p-value = 0.004805*
 
 <br/>
 ##<div align="center"> Estatísticas variadas no Violin Plot</div>##
