@@ -7,7 +7,7 @@
 
 
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/teste_pnps/sem_filtro.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/teste_pnps/sem_filtro.png)
 <div align="center"><sub>Fig.1 Estatísticas PN/PS e PN_Poly/PS, sendo PN_Poly definida como a soma de Pd1, Pd2 e Pb divididas po PS. As estatísticas são comparadas com 2000 re-amostragens por genes controlados pelo MAF<sub></div>
 
 
@@ -36,7 +36,7 @@
 |**Control**    | 115042   | 115036   | 6   |5.215487e-05 ~ 0   |
 
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/teste_pnps/comfiltro.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/teste_pnps/comfiltro.png)
 <div align="center"><sub>Fig.2 Estatísticas PN/PS e PN_Poly/PS, sendo PN_Poly definida como a soma de Pd1, Pd2 e Pb divididas po PS. As estatísticas são comparadas com 2000 re-amostragens por genes controlados pelo MAF. Os genes escolhidos para essa análise apresentam alta correlação entre PN e (Pd1+Pd2+Pb) <sub></div>
 
 <br/>
