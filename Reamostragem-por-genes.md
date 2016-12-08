@@ -88,7 +88,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <br/>
 **SNPs Codificadores ( Sinônimos e Não Sinônimos)**
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_coding_positive.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_coding_positive.png)
 <div align="center"><sub>Fig.2 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872 SNPs<sub></div>
 
 <br/>
@@ -98,7 +98,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <br/>
 **Probably Damaging com MAF maior que zero**
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_probably_damaging_positive.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_probably_damaging_positive.png)
 <div align="center"><sub>Fig.3 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
 <br/>
    
@@ -112,7 +112,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 
 **Probably Damaging maior que 0.19%**
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/sfs_probably_damaging_positive001.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_probably_damaging_positive001.png)
 <div align="center"><sub>Fig.4 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
 <br/>
 
@@ -128,7 +128,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <br/>
 
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/total/genic_violin.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/genic_violin.png)
 <div align="center"><sub>Fig.5 Distribuição do resultado das variáveis Pn, Pd1, Pd2, Pb, Ps, assim como das estatísticas Pn/Ps e Pdel/Pneu para 3000 re-amostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Positivo apresentam o mesmo número de genes e SNPs dentro do mesmo espectro de frequências em todas as re-amostragem.<sub></div>
 <br/>
 
