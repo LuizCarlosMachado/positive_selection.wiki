@@ -10,7 +10,7 @@
 O resultado dessas simulações é apresentado na figura abaixo:
 
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/positive/sanity_test.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/sanity_test.png)
 <div align="center"><sub><sub></div>
 <br/>
 
