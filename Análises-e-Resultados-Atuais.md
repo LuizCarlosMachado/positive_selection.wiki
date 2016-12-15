@@ -1,5 +1,5 @@
 
-<p align="justify">Essa página é mais uma exploração de dados com o objetivo de compreender por que a estatística Pn/Ps difere, em todas as análises anteriores, fortemente da estátistica Pd1/Pneu <p>
+<p align="justify">Essa página tem como objetivo de compreender por que a estatística Pn/Ps difere, em todas as análises anteriores, fortemente da estátistica Pd1/Pneu <p>
 
 **Uso de PN ou " Pd1 + Pd2 + Pb"**
 <p align="justify">A Polyphen classifica os SNPs PN em Pd1, Pd2 e Pb. Assim a estatística PN/PS deveria apresentar os mesmos resultados de (Pd1+ Pd2 + Pb)/PS. Comparamos essas duas estatísticas para 2000 re-amostragem por genes controladas por MAF.<p>
