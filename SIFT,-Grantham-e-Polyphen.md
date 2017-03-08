@@ -7,13 +7,7 @@
 <p align="justify">Chun e Fay (2011) sugerem que a sobreposição entre SIFT, Polyphen e o algorítimo criado por eles teriam pouca sopreposição para SNPs deletérios **(Colocar o trecho que falam isso )**, assim, aqui tentaremos explorar a Sobreposição entre Polyphen e SIFT.<p>
 
 
-benign_deleterious                     benign_NA              benign_tolerated 
-                           48                             4                           203 
-               NA_deleterious                         NA_NA                  NA_tolerated 
-                            1                           379                             1 
-possibly_damaging_deleterious   possibly_damaging_tolerated probably_damaging_deleterious 
-                           37                            43                           115 
-  probably_damaging_tolerated 
-                           29 
-
-
+ [1] "GRP"         "POP"         "CHR"         "POS"         "REF"         "ALT"         "all"         "nAL"        
+ [9] "GeneName"    "AnnoType"    "Consequence" "ConsDetail"  "Exon"        "PolyPhenCat" "SIFTcat"     "Grantham"   
+[17] "RawScore"    "PHRED"       "isDerived"   "FeatureID"   "MAF"         "logMAF"      "selection"   "htz"        
+> 
