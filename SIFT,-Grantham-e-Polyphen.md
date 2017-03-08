@@ -7,11 +7,3 @@
 <p align="justify">Chun e Fay (2011) sugerem que a sobreposição entre SIFT, Polyphen e o algorítimo criado por eles teriam pouca sopreposição para SNPs deletérios **(Colocar o trecho que falam isso )**, assim, aqui tentaremos explorar a Sobreposição entre Polyphen e SIFT.<p>
 
 
-
-|Classe do SNP     | n_snp| pdbpn| 
-|:------------|-----:|-----:|
-|Deletério Polyphen e SIFT   |     2|  0.00| 
-|SF1          |     2|  0.00| 
-|RP11-505K9.4 |     2|  0.00|  
-|AC093677.1   |     4|  0.00|  
-|DNAJB6       |     4|  0.00|  
