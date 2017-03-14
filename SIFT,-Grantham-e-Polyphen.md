@@ -5,6 +5,12 @@
 <font color="red">**Sobreposição entre anotações do Polyphen e do SIFT** </font>
 
 <font color="red">kkkkk </font>
+
+```diff
++ this text is highlighted in green
+- this text is highlighted in red
+```
+
 <span style="color: green"> Some green text </span>
 
 <p align="justify">Chun e Fay (2009) sugerem que a sobreposição entre SIFT, Polyphen e o algorítimo criado por eles teriam pouca sopreposição para SNPs deletérios **(Colocar o trecho que falam isso )**, assim, aqui tentaremos explorar a Sobreposição entre Polyphen e SIFT.<p>
