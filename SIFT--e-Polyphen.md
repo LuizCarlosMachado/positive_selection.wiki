@@ -1,4 +1,4 @@
-## Metodologias de identificação de variantes deletérias
+## <div align="center">Metodologias de identificação de variantes deletérias<div >
 
 --------------------------
 
@@ -16,4 +16,3 @@
 :octocat:
 --------------------------
 [Chun e Fay, 2009](http://genome.cshlp.org/content/19/9/1553.long)
-
