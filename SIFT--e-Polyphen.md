@@ -1,6 +1,6 @@
 **<div align="center">Metodologias de identificação de variantes deletérias </div>**
 
-===========================
+--------------------------
 
 <p align="justify"> Em 2008, Chun e Fay identificaram e analisaram mutações não-sinônimas de três genomas humanos (  J. Craig Venter, James D. Watson e um macho Han chinês ) afim de caracterizar mutações deletérias. Nesse trabalho, verificaram a sobreposição de três grandes algoritmos que analisam o efeito da mutação ao fenótipo do indivíduo mutado: Polyphen, SIFT e LTR ( algoritmo criado pelos autores).  Chun e Fay observaram baixa sobreposição entre as metodologias e os SNPs analisados. Utilizando populações da phase 3 do 1000 genomas, verificaremos se os dados atualizados ainda apresentam baixa sobreposição entre as anotações geradas pelo SIFT e Polyphen para SNPs deletérios e neutros. <p>
 
