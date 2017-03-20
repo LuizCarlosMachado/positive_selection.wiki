@@ -9,6 +9,14 @@
 
 
 
+GitHub supports emoji!
+:+1: :sparkles: :camel: :tada:
+:rocket: :metal: :octocat:
+
+
 
 --------------------------
 [Chun e Fay, 2009](http://genome.cshlp.org/content/19/9/1553.long)
+
+
+
