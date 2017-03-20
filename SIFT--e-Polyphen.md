@@ -1,4 +1,4 @@
-##<div align="center">Metodologias de identificação de variantes deletérias </div>
+##Metodologias de identificação de variantes deletérias
 
 --------------------------
 
