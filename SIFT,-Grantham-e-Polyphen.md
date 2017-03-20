@@ -1,4 +1,4 @@
-#<div align="center">Metodologias de identificação de variantes deletérias </div>#
+**<div align="center">Metodologias de identificação de variantes deletérias </div>**
 
 <p align="justify">Afim de verificar se nossos resultados são consistentes utilizando outras metodologias de identificação de efeito de mutação ao fenótipo inserimos em nossa análises classificações do SIFT e também do Grantham .<p>
 
