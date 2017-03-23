@@ -11,7 +11,7 @@
 
 Anotação de SNP | Sobreposição 
 ------------ | -------------
-Neutro       | 75%
+Neutro       | 68%
 Deletério    | 75%
 Total        | 75%
 
