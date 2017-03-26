@@ -2,7 +2,7 @@
 <p align="justify"> O Objetivo deste trabalho  é examinar as regiões ligadas a loci que se diferenciaram por seleção positiva em populações humanas. <p>
 
 <br/>
-** Exploração dos dados 
+**Exploração dos dados 
 <br/>
 Contém análises atualizadas ainda não utilizadas no projeto e algumas análises antigas, mas não descartadas. Essas precisam de atualizações, porém a ideia é mante-las em mente já que não descartamos por completo.
 <br/>
