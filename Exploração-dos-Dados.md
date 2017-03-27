@@ -76,7 +76,7 @@ O resultado dessas simulações é apresentado na figura abaixo:
 <br/>
 **Probably Damaging com MAF maior que zero**
 <br/>
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_probably_damaging_positive.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/sfs_probably_damaging_positive.png)
 <div align="center"><sub>Fig.3 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
 <br/>
    
