@@ -198,10 +198,10 @@
 <p align="justify">  <p>
 
 **PdelPneu seguindo anotações Polyphen e SIFT**
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/pdelpneu_sift_poly.png)
-<div align="center"><sub>Fig.4 Violin Plot de PdelPneu para anotações do Polyphen e SIFT. As fórmulas mostram como classificamos PdelPneu seguindo as anotações dos dois algoritmos<sub></div>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/pdelpneu_sift_poly.png)
+<div align="center"><sub>Fig.9 Violin Plot de PdelPneu para anotações do Polyphen e SIFT. As fórmulas mostram como classificamos PdelPneu seguindo as anotações dos dois algoritmos<sub></div>
 <br/>
 
 **Variáveis utilizadas nas análises**
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/variaveis.png)
-<div align="center"><sub>Fig.5 Violin Plot das classificações de SNPs utilizadas nas análises para populações europeias<sub></div>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/variaveis.png)
+<div align="center"><sub>Fig.10 Violin Plot das classificações de SNPs utilizadas nas análises para populações asiáticas<sub></div>
