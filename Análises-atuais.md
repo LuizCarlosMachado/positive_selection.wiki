@@ -100,5 +100,6 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/pdelpneu_sift_poly.png)
 <div align="center"><sub>Fig.4 Violin Plot de PdelPneu para anotações do Polyphen e SIFT. As fórmulas mostram como classificamos PdelPneu seguindo as anotações dos dois algoritmos<sub></div>
 
-<br/>
-<p align="justify"> Os Violin Plot seguindo anotações Polyphen e SIFT para PdelPneu apontam para a mesma direção, embora com intensidades diferentes. <p>
+** Variáveis utilizadas nas análises**
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/variaveis.png)
+<div align="center"><sub>Fig.4 Violin Plot de PdelPneu para anotações do Polyphen e SIFT. As fórmulas mostram como classificamos PdelPneu seguindo as anotações dos dois algoritmos<sub></div>
