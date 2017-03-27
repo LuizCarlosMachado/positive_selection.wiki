@@ -68,9 +68,10 @@
 |CDC42BPG |    34| 14| 20|  6|        8|   6|   8|       12|
 |ALK      |    36| 18| 18|  9|        5|   3|   6|       13|
 |ABCA12   |    45| 17| 28| 20|       20|   4|   4|        8|
-
+<br/>
 ### Site Frequency Spectrum (SFS)
-
+<p align="justify"> Montamos o SFS entre controle e positivo para as variáveis Deleterious (sift del), anotadas pelo SIFT e paras Probably Damaging (Pd1), anotadas pelo Polyphen.<p>
+<br/>
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/sfs_del_sift_polyphen.png)
 <div align="center"><sub>Fig.1 SFS de SNPs deletérios para anotações (a) SIFT e (b) Polyphen <sub></div>
 <br/>
