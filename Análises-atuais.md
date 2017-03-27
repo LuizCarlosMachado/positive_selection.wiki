@@ -206,6 +206,6 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/variaveis.png)
 <div align="center"><sub>Fig.10 Violin Plot das classificações de SNPs utilizadas nas análises para populações asiáticas<sub></div>
 
-**Carga Genética **
+**Carga Genética**
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/load.png)
 <div align="center"><sub>Fig.11 Violin Plot de carga genética para populações asiáticas utilizando apenas anotações Polyphen <sub></div>
