@@ -84,10 +84,12 @@
 ### Estatísticas variadas no Violin Plot
 **SNPs Neutros classificados pelo Polyphen e SIFT**
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/neutros.png)
-<div align="center"><sub>Fig.2 Violin Plot de SNPs neutros para anotações do Polyphen (direita) e SIFT (esquerda) <sub></div>
+<div align="center"><sub>Fig.2 Violin Plot de SNPs neutros para anotações do Polyphen  e SIFT  <sub></div>
 
 <br/>
 <p align="justify"> Os Violin Plot mostram que em populações europeias, tanto as anotações Polyphen, como as anotações SIFT, apresentam uma redução de SNPs neutros no grupo positivo. Esse resultado reforça a ideia de que a baixa quantidade de SNPs neutros nessa região não é resultado de artefato metodológico<p>
 <br/>
 
 **SNPs Deletérios classificados pelo Polyphen e SIFT**
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/pd_sift_del.png)
+<div align="center"><sub>Fig.3 Violin Plot de SNPs deletérios para anotações do Polyphen ( Pd1 + Pd2) e SIFT (Sift_del)  <sub></div>
