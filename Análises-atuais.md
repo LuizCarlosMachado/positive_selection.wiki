@@ -71,7 +71,6 @@
 
 
 ### Site Frequency Spectrum (SFS)
-<br/>
 <p align="justify"> Montamos o SFS entre controle e positivo para as variáveis Deleterious (sift del), anotadas pelo SIFT e paras Probably Damaging (Pd1), anotadas pelo Polyphen.<p>
 <br/>
 
