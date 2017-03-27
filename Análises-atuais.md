@@ -71,5 +71,7 @@
 
 ### Site Frequency Spectrum (SFS)
 
-![GitHub Logo](/images/logo.png)
-Format: ![Alt Text](url)
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_del_sift_polyphen.png)
+<div align="center"><sub>Fig.3 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
+<br/>
