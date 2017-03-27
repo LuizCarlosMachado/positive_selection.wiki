@@ -76,3 +76,7 @@
 <div align="center"><sub>Fig.3 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
 <br/>
 
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/estatistica_janela_cumulativa.png)
+<div align="center"><sub>Fig.2 PdelPneu e PnPs variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
+<br/>
