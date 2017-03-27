@@ -4,7 +4,7 @@
 
 --------------------------
 ## SIFT  e Polyphen
-<br/>
+
 <p align="justify"> Em 2009, Chun e Fay identificaram e analisaram mutações não-sinônimas de três genomas humanos (  J. Craig Venter, James D. Watson e um macho Han chinês ) afim de caracterizar mutações deletérias. Nesse trabalho, verificaram a sobreposição de três grandes algoritmos que analisam o efeito da mutação ao fenótipo do indivíduo mutado: Polyphen, SIFT e LTR ( algoritmo criado pelos autores).  Chun e Fay observaram baixa sobreposição entre as metodologias e os SNPs analisados. Utilizando populações da phase 3 do 1000 genomas, verificaremos se os dados atualizados ainda apresentam baixa sobreposição entre as anotações geradas pelo SIFT e Polyphen para SNPs deletérios e neutros.<p>
 <p align="justify"> Diferentemente do apresentado de Chun e Fay, em nossos dados os SNPs anotados pelo Polyphen e SIFT apresentam uma sobreposição de 77% em populações europeias e 75% em populações asiáticas, tanto no grupo controle como no grupo positivo. Replicaremos as análises utilizando também a anotação feita pelo SIFT para populações europeias e asiáticas.<p>
 
@@ -69,13 +69,12 @@
 |ALK      |    36| 18| 18|  9|        5|   3|   6|       13|
 |ABCA12   |    45| 17| 28| 20|       20|   4|   4|        8|
 
-<br/>
+
 ### Site Frequency Spectrum (SFS)
 <br/>
 <p align="justify"> Montamos o SFS entre controle e positivo para as variáveis Deleterious (sift del), anotadas pelo SIFT e paras Probably Damaging (Pd1), anotadas pelo Polyphen.<p>
 <br/>
 
-<br/>
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/sfs_del_sift_polyphen.png)
