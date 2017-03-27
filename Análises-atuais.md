@@ -71,7 +71,6 @@
 
 ### Site Frequency Spectrum (SFS)
 
-
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/sfs_del_sift_polyphen.png)
-<div align="center"><sub>Fig.2 PdelPneu e PnPs variando em diferentes tamanhos de janelas, onde a janela n e n+1 se diferenciam por 10kb a mais em n+1<sub></div>
+<div align="center"><sub>Fig.1 SFS de SNPs deletérios para anotações SIFT e Polyphen <sub></div>
 <br/>
