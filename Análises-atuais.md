@@ -1,2 +1,2 @@
-# <div align="center"> Análises e resultados pós qualificação</div>
+# <div align="center"> Análises pós qualificação</div>
 
