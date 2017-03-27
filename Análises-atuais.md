@@ -68,8 +68,10 @@
 |CDC42BPG |    34| 14| 20|  6|        8|   6|   8|       12|
 |ALK      |    36| 18| 18|  9|        5|   3|   6|       13|
 |ABCA12   |    45| 17| 28| 20|       20|   4|   4|        8|
+
 <br/>
 ### Site Frequency Spectrum (SFS)
+<br/>
 <p align="justify"> Montamos o SFS entre controle e positivo para as variáveis Deleterious (sift del), anotadas pelo SIFT e paras Probably Damaging (Pd1), anotadas pelo Polyphen.<p>
 <br/>
 
