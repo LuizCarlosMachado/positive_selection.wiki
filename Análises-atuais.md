@@ -83,4 +83,4 @@
 
 ### Estatísticas variadas no Violin Plot
 
-
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/sfs_del_sift_polyphen.png)
