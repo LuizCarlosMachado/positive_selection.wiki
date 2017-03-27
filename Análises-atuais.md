@@ -88,7 +88,6 @@
 
 <br/>
 <p align="justify"> Os Violin Plot mostram que em populações europeias, tanto as anotações Polyphen, como as anotações SIFT, apresentam uma redução de SNPs neutros no grupo positivo. Esse resultado reforça a ideia de que a baixa quantidade de SNPs neutros nessa região não é resultado de artefato metodológico<p>
-<br/>
 
 **SNPs Deletérios classificados pelo Polyphen e SIFT**
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/pd_sift_del.png)
