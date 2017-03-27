@@ -180,5 +180,28 @@
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/sfs_del_sift_polyphen.png)
-<div align="center"><sub>Fig.1 SFS de SNPs deletérios para anotações (a) SIFT e (b) Polyphen <sub></div>
+<div align="center"><sub>Fig.6 SFS de SNPs deletérios para anotações (a) SIFT e (b) Polyphen <sub></div>
 
+### Estatísticas variadas no Violin Plot
+**SNPs Neutros classificados pelo Polyphen e SIFT**
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/neutros.png)
+<div align="center"><sub>Fig.7 Violin Plot de SNPs neutros para anotações do Polyphen e SIFT  <sub></div>
+
+<br/>
+<p align="justify"> Os Violin Plot mostram que em populações europeias, tanto as anotações Polyphen, como as anotações SIFT, apresentam uma redução de SNPs neutros no grupo positivo. Esse resultado reforça a ideia de que a baixa quantidade de SNPs neutros nessa região não é resultado de artefato metodológico<p>
+
+**SNPs Deletérios classificados pelo Polyphen e SIFT**
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/pd_sift_del.png)
+<div align="center"><sub>Fig.3 Violin Plot de SNPs deletérios para anotações do Polyphen ( Pd1 + Pd2) e SIFT (Sift_del)  <sub></div>
+
+<br/>
+<p align="justify"> Pd1 é a classe de SNP que de acordo com as anotações do Polyphen apresenta a maior probabilidade de causar efeito deletério ao fenótipo do indivíduo que o porta. Por esse motivo, quando calculamos a carga genética em todas as análises desse projeto, classificamos como deletérios os SNPs pertencentes a essa classe. As anotações apresentadas pelo SIFT classificam os SNPs como deletérios e neutros, e, para comparar SIFT e Polyphen, para as anotações do Polyphen, classificaremos como deletérios a soma de Pd1 e Pd2 (Pd), assim, como no SIFT, teremos no Polyphen apenas duas classes, sendo Pd os SNPs deletérios e Pb os SNPs neutros. A sobreposição entre polyphen e SIFT para Pd1 e Deletério; Pb e Neutro é maior que Pd2 e Deletério. Pd2 apresenta menor probabilidade do que Pd1 e maior do que Pb de ser deletério, assim, é provável que a classificação Pd2 do Polyphen esteja diluída entre neutros e deletérios para anotações SIFT, pelo menos, mais frequentemente que Pb e Pd1. Os Violin Plot seguindo anotações Polyphen e SIFT para SNPs deletérios apontam para a mesma direção, embora com intensidades diferentes.  <p>
+
+**PdelPneu seguindo anotações Polyphen e SIFT**
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/pdelpneu_sift_poly.png)
+<div align="center"><sub>Fig.4 Violin Plot de PdelPneu para anotações do Polyphen e SIFT. As fórmulas mostram como classificamos PdelPneu seguindo as anotações dos dois algoritmos<sub></div>
+<br/>
+
+**Variáveis utilizadas nas análises**
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/variaveis.png)
+<div align="center"><sub>Fig.5 Violin Plot das classificações de SNPs utilizadas nas análises para populações europeias<sub></div>
