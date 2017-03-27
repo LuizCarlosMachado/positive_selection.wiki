@@ -70,3 +70,6 @@
 |ABCA12   |    45| 17| 28| 20|       20|   4|   4|        8|
 
 ### Site Frequency Spectrum (SFS)
+
+![GitHub Logo](/images/logo.png)
+Format: ![Alt Text](url)
