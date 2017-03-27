@@ -81,6 +81,6 @@
 <div align="center"><sub>Fig.1 SFS de SNPs deletérios para anotações (a) SIFT e (b) Polyphen <sub></div>
 
 
-### <div align="center"> Estatísticas variadas no Violin Plot</div>##
+### Estatísticas variadas no Violin Plot
 
 
