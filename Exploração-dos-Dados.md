@@ -38,3 +38,78 @@
 <br/>
 
 
+
+<p align="justify">A fim de verificar se a metodologia de re-amostragem poderia introduzir viés de significância sobre os testes estatísticos, realizamos simulações sobre as Hipóteses Nulas e traçamos o histograma dos valores de p.<p>
+<p align="justify">Nas simulações, foram amostrados 50 genes aleatórios 1000 vezes e se mediu o p-valor de várias estáticas usando 3 estratégias de bootstrap.<p>
+
+- Std: compara a estatística com um conjunto de snps re-amostrados aleatoriamente no genoma.
+- Sfs: compara a estatística com um conjunto de snps re-amostrados aleatoriamente no genoma controlando pelo espectro de freqüência alélica (SFS).
+- Gene: compara a estatística com snps em um conjunto de genes aleatórios controlando o SFS.
+
+O resultado dessas simulações é apresentado na figura abaixo:
+
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/sanity_test.png)
+<div align="center"><sub><sub></div>
+<br/>
+
+
+<p align="justify">Após verificar que a re-amostragem por SNPs impõe um viés as estatísticas, decidimos utilizar da re-amostragem por genes, que, como visto na figura acima, apresentam resultados confiáveis para nossas perguntas.<p>
+
+<p align="justify">Todas as análises realizadas aqui (no grupo controle e no positivo) foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( Pd1+Pd2+Pb/PN > 0.95). Segue um sumário dos genes estudados:<p>
+
+
+##<div align="center">Site Frequency Spectrum (SFS)</div>##
+
+<p align="justify">O Espectro de Frequências Alélicas ( Site Frequency Spectrum, SFS) é uma contagem do número de polimorfismos existente em diferentes classes de frequência numa amostra. Aqui, comparamos o SFS das janelas do grupo positivo e do grupo controle, pois podem dar indícios de uma possível manutenção de mutações deletérias no grupo positivo. Com a mesma finalidade se montou também o SFS entre controle e positivo para a variável Probably Damaging (Pd1).<p>
+
+<br/>
+**SNPs Codificadores ( Sinônimos e Não Sinônimos)**
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_coding_positive.png)
+<div align="center"><sub>Fig.2 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872 SNPs<sub></div>
+
+<br/>
+<p align="justify">O Teste Exato de Fisher analisa o amalgamado de SNPs que compõe duas categorias, no nosso caso, discriminando os grupos positivo e controle, mas não as diferentes frequências em que esses SNPs se apresentam no SFS. Quando impomos um corte inicial de MAF, com o critério de que variantes em cópia única não passaram por efeitos de seleção natural, estamos criando um novo SFS, e um novo uso do Teste Exato de Fisher realizará a mesma análise. Comparar os P-values desses dois cenários, mesmo que indiretamente, nos permite visualizar não apenas como os grupos se diferem, mas também, como os SNPs estão distribuídos em diferentes frequências. Um P-Value menor no conjunto de dados com cote de MAF, vai ao encontro de nossas expectativas iniciais. Assim, submetemos nossos SNPs Pd1 à um Teste Exato de Fisher em dois cortes iniciais de Frequências ( 0 e 0.01) e montamos também um SFS para os dois cenários.<p>
+
+
+<br/>
+**Probably Damaging com MAF maior que zero**
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_probably_damaging_positive.png)
+<div align="center"><sub>Fig.3 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
+<br/>
+   
+|               | **Pd1** | **Pneu** | 
+|:-------------:|:-------:|:--------:| 
+|**Positive**   | 142     | 631      | 
+|**Control**    | 25003   | 143500   |
+
+*p-value = 0.005924*
+<br/>
+
+**Probably Damaging maior que 0.19%**
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/sfs_probably_damaging_positive001.png)
+<div align="center"><sub>Fig.4 Loci ligados a genes do grupo positivo na Europa, sendo comparados com o resto do genoma europeu, usando logMAF, janela de 200k comportando 872<sub></div>
+<br/>
+
+|               | **Pd1** | **Pneu** | 
+|:-------------:|:-------:|:--------:| 
+|**Positive**   | 52      | 309      | 
+|**Control**    | 7911    | 72011   |
+
+*p-value = 0.004805*
+
+<br/>
+##<div align="center"> Estatísticas variadas no Violin Plot</div>##
+<br/>
+
+<br/>
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/total/genic_violin.png)
+<div align="center"><sub>Fig.5 Distribuição do resultado das variáveis Pn, Pd1, Pd2, Pb, Ps, assim como das estatísticas Pn/Ps e Pdel/Pneu para 3000 re-amostragem. Ponto preto indica a mesma estatística para as janelas selecionadas. Controle e Positivo apresentam o mesmo número de genes e SNPs dentro do mesmo espectro de frequências em todas as re-amostragem.<sub></div>
+<br/>
+
+**Conclusão Parcial**
+
+<p align="justify"> A re-amostragem que estávamos utilizando, como visto na figura 1, apresenta um viés para P-values extremos, caracterizando um erro do tipo II. As análises refeitas com a nova re-amostragem, que elimina esse viés, apresenta os mesmos resultados que as análises anteriores em todas as estatística, o P-value de todos os testes mudou, porém não o suficiente para tornar as estatísticas não-significantes. <p>
