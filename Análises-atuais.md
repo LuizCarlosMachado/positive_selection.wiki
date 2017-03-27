@@ -82,5 +82,5 @@
 
 
 ### Estatísticas variadas no Violin Plot
-** SNPs Neutros classificados pelo Polyphen e SIFT **
+**SNPs Neutros classificados pelo Polyphen e SIFT**
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/european_pop/total/neutros.png)
