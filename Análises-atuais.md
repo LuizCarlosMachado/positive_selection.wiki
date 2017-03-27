@@ -10,7 +10,6 @@
 
 --------------------------
 ## Populações Europeias 
---------------------------
 
 <p align="justify"> Todas as análises realizadas aqui (no grupo controle e no positivo) foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( (Pd1+Pd2+Pb)/PN > 0.95) e também pelo SIFT (deleterious + tolerated)/PN > 0.95 . Segue um sumário dos genes estudados:<p>
 
@@ -107,7 +106,6 @@
 
 --------------------------
 ## Populações Asiáticas
---------------------------
 
 <p align="justify"> Todas as análises realizadas aqui (no grupo controle e no positivo) foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( (Pd1+Pd2+Pb)/PN > 0.95) e também pelo SIFT (deleterious + tolerated)/PN > 0.95. Segue um sumário dos genes estudados:<p>
 
@@ -175,3 +173,12 @@
 |VWF          |    70| 33| 37| 18|       26|   8|  11|       11|
 |SDK1         |    85| 32| 53| 34|       35|  10|   9|       18|
 |HMCN1        |   116| 42| 74| 27|       51|  10|  37|       23|
+
+### Site Frequency Spectrum (SFS)
+<p align="justify"> Montamos o SFS entre controle e positivo para as variáveis Deleterious (sift del), anotadas pelo SIFT e paras Probably Damaging (Pd1), anotadas pelo Polyphen.<p>
+<br/>
+
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/asian_pop/sfs_del_sift_polyphen.png)
+<div align="center"><sub>Fig.1 SFS de SNPs deletérios para anotações (a) SIFT e (b) Polyphen <sub></div>
+
