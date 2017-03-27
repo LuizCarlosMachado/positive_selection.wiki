@@ -10,6 +10,7 @@
 
 --------------------------
 ## Populações Europeias 
+--------------------------
 
 <p align="justify"> Todas as análises realizadas aqui (no grupo controle e no positivo) foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( (Pd1+Pd2+Pb)/PN > 0.95) e também pelo SIFT (deleterious + tolerated)/PN > 0.95 . Segue um sumário dos genes estudados:<p>
 
@@ -106,6 +107,7 @@
 
 --------------------------
 ## Populações Asiáticas
+--------------------------
 
 <p align="justify"> Todas as análises realizadas aqui (no grupo controle e no positivo) foram feitas com genes que apresentavam a maior parte de seus SNPs anotados pelo Polyphen ( (Pd1+Pd2+Pb)/PN > 0.95) e também pelo SIFT (deleterious + tolerated)/PN > 0.95. Segue um sumário dos genes estudados:<p>
 
