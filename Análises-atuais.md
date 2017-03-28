@@ -6,14 +6,14 @@
 ## SIFT  e Polyphen
 
 <p align="justify"> Em 2009, Chun e Fay identificaram e analisaram mutações não-sinônimas de três genomas humanos (  J. Craig Venter, James D. Watson e um macho Han chinês ) afim de caracterizar mutações deletérias. Nesse trabalho, verificaram a sobreposição de três grandes algoritmos que analisam o efeito da mutação ao fenótipo do indivíduo mutado: Polyphen, SIFT e LTR ( algoritmo criado pelos autores).  Chun e Fay observaram baixa sobreposição entre as metodologias e os SNPs analisados. Utilizando populações da phase 3 do 1000 genomas, verificaremos se os dados atualizados ainda apresentam baixa sobreposição entre as anotações geradas pelo SIFT e Polyphen para SNPs deletérios e neutros.<p>
-<p align="justify"> Diferentemente do apresentado de Chun e Fay, em nossos dados os SNPs anotados pelo Polyphen e SIFT apresentam uma sobreposição de 77% em populações europeias e 75% em populações asiáticas, tanto no grupo controle como no grupo positivo. Replicaremos as análises utilizando também a anotação feita pelo SIFT para populações europeias e asiáticas.<p>
+<p align="justify"> Diferentemente do apresentado de Chun e Fay, em nossos dados os SNPs anotados pelo Polyphen e SIFT apresentam uma sobreposição de 77% em populações europeias e 75% em populações asiáticas, tanto no grupo controle como no grupo positivo. Replicaremos as análises utilizando também a anotação feita pelo SIFT para populações europeias e asiáticas. Segue abaixo um sumário com as porcentagens de sobreposição separado pelas populações e classes de sobreposição baseadas nas anotações Polyphen e SIFT<p>
 
 Pop         |grupo        | Poly_Neu SIFT_Neu |Poly_Neu SIFT_del|Poly_del SIFT_Neu|Poly_del SIFT_del|
 ------------|------------ | ------------------|-----------------|-----------------|-----------------|
-Ásia        | Control     |         48.3      |      11.1       |      12.2       |      28.2       |
-Ásia        | Positive    |         45.1      |       6.5       |      17.7       |      30.1       |
-Europa      | Control     |         50.8      |      10.3       |      12.5       |      26         |
-Europa      | Positive    |         42.8      |      10.1       |      15.2       |      31.8       |
+Ásia        | Control     |         48.5      |      11.1       |      12.2       |      28.2       |
+Ásia        | Positive    |         45.7      |       6.5       |      17.7       |      30.1       |
+Europa      | Control     |         51.2      |      10.3       |      12.5       |      26         |
+Europa      | Positive    |         42.9      |      10.1       |      15.2       |      31.8       |
 -----------------------------------------------------------------------------------------------------
 ## Populações Europeias 
 
