@@ -41,3 +41,60 @@ colnames(p_valor_tab)<- colnames(positive)[3:ncol(positive)]
 p_valor_std_boot <- p_valor_tab
 
 ```
+
+### Sfs Bootstrap 
+```
+p_valor_tab<-as.data.frame(matrix(NA,1,7))
+for(j in 1:1000){
+  # Sample dos genes e gravamos pra ser lido no set_snp_selection
+  genes<-select(data[data$GeneName%in%sample(data$GeneName, 50)], POP, CHR, GeneName)
+  write.table(genes, "~/Dropbox/laboratorio/data/bootstrap_teste.tsv", row.names=F)
+  luiz <- 
+    unique(fread('~/Dropbox/laboratorio/data/bootstrap_teste.tsv'))
+  system.time(
+    data2 <-
+      set_snv_selection(data = data[Consequence %in% c("SYNONYMOUS", "NON_SYNONYMOUS")],
+                        selected_genes = luiz[,GeneName])
+  )
+  
+  sfs_boot <-sfs_bootstrap_control(data2, region = c("positive"), n_samples = 1000)
+  controle <- as.data.frame(eval_load(sfs_boot,  groups = c("POP", "replica")))
+  positive <- cbind(c("A"),as.data.frame(eval_load(data2[selection %in% c("positive")], groups = c("POP")))) 
+  p_valor<-c(NA)
+  for(i in 3:ncol(controle)){
+    p_valor[i-2]<-sum(controle[ ,i]< positive[,i])/length(controle[,i])}
+  p_valor_tab[j,]<-p_valor
+}
+colnames(p_valor_tab)<- colnames(positive)[3:ncol(positive)]
+p_valor_sfs_boot <- p_valor_tab
+```
+
+
+### Gene Sfs Bootstrap 
+```
+p_valor_tab<-as.data.frame(matrix(NA,1,7))
+for(j in 1:5){
+  # Sample dos genes e gravamos pra ser lido no set_snp_selection
+  genes<-select(data[data$GeneName%in%sample(data$GeneName, 15)], POP, CHR, GeneName)
+  write.table(genes, "~/Dropbox/laboratorio/data/bootstrap_teste.tsv", row.names=F)
+  
+  
+  luiz <- 
+    unique(fread('~/Dropbox/laboratorio/data/bootstrap_teste.tsv'))
+  system.time(
+    data2 <-
+      set_snv_selection(data = data[Consequence %in% c("SYNONYMOUS", "NON_SYNONYMOUS")],
+                        selected_genes = luiz[,GeneName])
+  )
+  
+  gene_sfs_boot <- gene_sfs_bootstrap_control(data2, region = c("positive"), n_samples = 100)
+  controle <- as.data.frame(eval_load(gene_sfs_boot,  groups = c("POP", "replica")))
+  positive <- cbind(c("A"),as.data.frame(eval_load(data2[selection %in% c("positive")], groups = c("POP")))) 
+  p_valor<-c(NA)
+  for(i in 3:ncol(controle)){
+    p_valor[i-2]<-sum(controle[ ,i]< positive[,i])/length(controle[,i])}
+  p_valor_tab[j,]<-p_valor
+}
+colnames(p_valor_tab)<- colnames(positive)[3:ncol(positive)]
+p_valor_gene_sfs_boot <- p_valor_tab
+```
