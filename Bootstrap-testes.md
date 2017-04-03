@@ -10,8 +10,7 @@
 --------------------------
 ### Std Bootstrap 
 
-<code> 
-p_valor_tab<-as.data.frame(matrix(NA,1,7))
+<code> p_valor_tab <-as.data.frame(matrix(NA,1,7))
 for(j in 1:1000)
   genes<-select(data[data$GeneName%in%sample(data$GeneName, 50)], POP, CHR, GeneName)
   write.table(genes, "~/Dropbox/laboratorio/data/bootstrap_teste.tsv", row.names=F)
