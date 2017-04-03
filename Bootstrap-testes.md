@@ -8,9 +8,12 @@
 - Gene: compara a estatística com snps em um conjunto de genes aleatórios controlando o SFS.
 
 --------------------------
+
+```
+data <- fread("~/Dropbox/laboratorio/data/eur.maf.tsv") 
+```
 ### Std Bootstrap 
 ```
-# STD_Bootstrap
 p_valor_tab<-as.data.frame(matrix(NA,1,7))
 for(j in 1:1000){
   # Sample dos genes e gravamos pra ser lido no set_snp_selection
