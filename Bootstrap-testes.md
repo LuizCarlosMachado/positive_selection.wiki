@@ -10,10 +10,9 @@
 O resultado dessas simulações é apresentado na figura abaixo:
 --------------------------
 ### Std Bootstrap 
-> # STD_Bootstrap
-p_valor_tab<-as.data.frame(matrix(NA,1,7))
+> p_valor_tab<-as.data.frame(matrix(NA,1,7))
 for(j in 1:1000){
-  # Sample dos genes e gravamos pra ser lido no set_snp_selection
+   Sample dos genes e gravamos pra ser lido no set_snp_selection
   genes<-select(data[data$GeneName%in%sample(data$GeneName, 50)], POP, CHR, GeneName)
   write.table(genes, "~/Dropbox/laboratorio/data/bootstrap_teste.tsv", row.names=F)
   
