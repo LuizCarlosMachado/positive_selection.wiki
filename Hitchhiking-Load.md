@@ -1,22 +1,22 @@
-# <div align="center"> Positive Selection </div>
+## <div align="center"> Positive Selection </div>
 
 
 --------------------------
-## Europe Population
+### Europe Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EUR_load3_gene_sfs_boot.png)
 <div align="center"><sub>Fig.1 Hitchhiking Load in region around positive selection European population <sub></div>
 
 <br/>
 
-## Asian Population
+### Asian Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EAS_load3_gene_sfs_boot.png)
 <div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
 
 <br/>
 
-### Overlap between European and Asian genes
+#### Overlap between European and Asian genes
 
 
  |HighD |GeneName   |POP | n_snp| pn| ps| pd1| pd2| pb|
@@ -26,7 +26,7 @@
  |No    |EXOC6B   |EAS |    11|  6|  5|   3|   2|  1|
  |No    |EXOC6B   |EUR |    11|  5|  6|   2|   1|  2|
 
-# <div align="center"> Balancing Selection </div>
+## <div align="center"> Balancing Selection </div>
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri_load3_sfs_boot.png)
@@ -35,7 +35,7 @@
 
 
 --------------------------
-## Summary HLA Genes
+### Summary HLA Genes
 
 |POP |POP |GeneName | n_snp| PNPS| PdelPneu|
 |:---|:---|:--------|-----:|----:|--------:|
