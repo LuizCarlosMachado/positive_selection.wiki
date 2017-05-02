@@ -29,7 +29,8 @@
 <br/>
 
 
-
+--------------------------
+## Summary HLA Genes
 
 |POP |POP |GeneName | n_snp| PNPS| PdelPneu|
 |:---|:---|:--------|-----:|----:|--------:|
