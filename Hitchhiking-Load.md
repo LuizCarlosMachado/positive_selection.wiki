@@ -24,7 +24,7 @@
 # <div align="center"> Balancing Selection </div>
 
 
-![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri_load3_gene_sfs_boot.png)
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri_load3_sfs_boot.png)
 <div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
 
 
