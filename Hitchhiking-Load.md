@@ -15,8 +15,7 @@
 <div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
 
 <br/>
-**Overlap between European and Asian genes**
-<br/>
+### Overlap between European and Asian genes
 
 
  |HighD |GeneName   |POP | n_snp| pn| ps| pd1| pd2| pb|
