@@ -26,10 +26,10 @@
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri_load3_sfs_boot.png)
 <div align="center"><sub>Fig.3 Hitchhiking Load in region non-ARS in Classic HLA genes Type-I <sub></div>
+<br/>
 
 
 
-</div>
 
 |POP |POP |GeneName | n_snp| PNPS| PdelPneu|
 |:---|:---|:--------|-----:|----:|--------:|
