@@ -2,7 +2,7 @@
 
 
 --------------------------
-### Europe Population
+### European Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EUR_load3_gene_sfs_boot.png)
 <div align="center"><sub>Fig.1 Hitchhiking Load in region around positive selection European population <sub></div>
