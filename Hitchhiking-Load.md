@@ -15,11 +15,15 @@
 <div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
 
 <br/>
+**Overlap between European and Asian genes**
 
-|GeneName |POP | n_snp| pn| ps| pd1| pd2| pb|
-  |:--------|:---|-----:|--:|--:|---:|---:|--:|
-  |HIP1     |EUR |    11|  4|  7|   3|   0|  1|
-  |HIP1     |EAS |    22| 11| 11|   4|   2|  5|
+
+ |HighD |GeneName   |POP | n_snp| pn| ps| pd1| pd2| pb|
+ |:-----|:--------|:---|-----:|--:|--:|---:|---:|--:|
+ |Yes   |HIP1     |EUR |    11|  4|  7|   3|   0|  1|
+ |Yes   |HIP1     |EAS |    22| 11| 11|   4|   2|  5|
+ |No    |EXOC6B   |EAS |    11|  6|  5|   3|   2|  1|
+ |No    |EXOC6B   |EUR |    11|  5|  6|   2|   1|  2|
 
 # <div align="center"> Balancing Selection </div>
 
