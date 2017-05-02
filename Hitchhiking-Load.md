@@ -16,6 +16,11 @@
 
 <br/>
 
+|GeneName |POP | n_snp| pn| ps| pd1| pd2| pb|
+  |:--------|:---|-----:|--:|--:|---:|---:|--:|
+  |HIP1     |EUR |    11|  4|  7|   3|   0|  1|
+  |HIP1     |EAS |    22| 11| 11|   4|   2|  5|
+
 # <div align="center"> Balancing Selection </div>
 
 
