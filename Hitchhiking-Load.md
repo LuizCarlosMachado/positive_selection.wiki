@@ -5,13 +5,22 @@
 ## Europe Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EUR_load3_gene_sfs_boot.png)
-<div align="center"><sub>Fig. Hitchhiking Load in region around positive selection on European population <sub></div>
+<div align="center"><sub>Fig.1 Hitchhiking Load in region around positive selection European population <sub></div>
+
+<br/>
+
+## Asian Population
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EAS_load3_gene_sfs_boot.png)
+<div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
+
+<br/>
+
+# <div align="center"> Balancing Selection </div>
 
 
-
-
-
-
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri_load3_gene_sfs_boot.png)
+<div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
 
 
 
