@@ -1,0 +1,36 @@
+# <div align="center"> Positive Selection </div>
+
+
+--------------------------
+## Europe Population
+
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EUR_load3_gene_sfs_boot.png)
+<div align="center"><sub>Fig. Hitchhiking Load in region around positive selection on European population <sub></div>
+
+
+
+
+
+
+
+
+
+
+
+|POP |POP |GeneName | n_snp| PNPS| PdelPneu|
+|:---|:---|:--------|-----:|----:|--------:|
+|EUR |EUR |HLA-B    |    23| 1.09|     0.15|
+|EUR |EUR |HLA-A    |    33| 0.94|     0.00|
+|EUR |EUR |HLA-C    |    48| 3.80|     0.12|
+|SAS |SAS |HLA-B    |    23| 1.09|     0.15|
+|SAS |SAS |HLA-A    |    30| 1.00|     0.03|
+|SAS |SAS |HLA-C    |    49| 3.45|     0.11|
+|EAS |EAS |HLA-B    |    24| 1.18|     0.14|
+|EAS |EAS |HLA-A    |    29| 1.07|     0.07|
+|EAS |EAS |HLA-C    |    37| 2.70|     0.03|
+|AFR |AFR |HLA-B    |    27| 1.25|     0.17|
+|AFR |AFR |HLA-A    |    33| 1.36|     0.03|
+|AFR |AFR |HLA-C    |    48| 3.36|     0.12|
+|ALL |ALL |HLA-B    |    27| 1.25|     0.17|
+|ALL |ALL |HLA-A    |    43| 1.39|     0.10|
+|ALL |ALL |HLA-C    |    55| 3.23|     0.12|
