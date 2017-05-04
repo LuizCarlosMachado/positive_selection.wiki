@@ -82,11 +82,11 @@
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
-<div align="center"><sub>Fig.4 SFS HLA genes Class-I <sub></div>
+<div align="center"><sub>Fig.5 SFS HLA genes Class-I <sub></div>
 <br/>
 
 ## IntraPeri-SFS Non-ARS in HLA Class-II 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
-<div align="center"><sub>Fig.4 SFS HLA genes Class-II <sub></div>
+<div align="center"><sub>Fig.6 SFS HLA genes Class-II <sub></div>
 <br/>
