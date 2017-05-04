@@ -71,22 +71,21 @@
 |ALL |HLA-A    |   117| 2.44|     0.06| 83| 34|   7|   4| 72|
 
 
-## <div align="center"> SFS IntraPeri Non-ARS </div>
+## SFS IntraPeri Non-ARS 
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.png)
 <div align="center"><sub>Fig.4 SFS HLA genes Class-I and Class-II <sub></div>
 <br/>
 
-## <div align="center"> IntraPeri-SFS Non-ARS in HLA Class-I </div>
+## IntraPeri-SFS Non-ARS in HLA Class-I
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
 <div align="center"><sub>Fig.4 SFS HLA genes Class-I <sub></div>
 <br/>
 
-## <div align="center"> IntraPeri-SFS Non-ARS in HLA Class-II </div>
-
+## IntraPeri-SFS Non-ARS in HLA Class-II 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
 <div align="center"><sub>Fig.4 SFS HLA genes Class-II <sub></div>
