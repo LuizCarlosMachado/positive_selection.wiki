@@ -1,18 +1,23 @@
 ## <div align="center"> Positive Selection </div>
 
+![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/load_Difference_all.pop.png)
+<div align="center"><sub>Fig.1 For each population, the difference between load in regions under positive selection in a) Asia and b) Europe and its population genome mean varying with distance to HighD SNP. Vertical lines indicate HighD SNP distance used in this study.
+ <sub></div>
+
+<br/>
 
 --------------------------
 ### Region under positive selection in European Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EUR_load3_gene_sfs_boot.png)
-<div align="center"><sub>Fig.1 Hitchhiking Load in region around positive selection European population <sub></div>
+<div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection European population <sub></div>
 
 <br/>
 
 ### Region under positive selection Asian Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EAS_load3_gene_sfs_boot.png)
-<div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
+<div align="center"><sub>Fig.3 Hitchhiking Load in region around positive selection Asian population <sub></div>
 
 <br/>
 
@@ -30,7 +35,7 @@
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/load_sfs_boot.png)
-<div align="center"><sub>Fig.3 Hitchhiking Load in region non-ARS in Classic HLA genes Type-I <sub></div>
+<div align="center"><sub>Fig.4 Hitchhiking Load in region non-ARS in Classic HLA genes Type-I <sub></div>
 <br/>
 
 
@@ -75,18 +80,18 @@
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.png)
-<div align="center"><sub>Fig.4 SFS HLA genes Class-I and Class-II <sub></div>
+<div align="center"><sub>Fig.5 SFS HLA genes Class-I and Class-II <sub></div>
 <br/>
 
 ## IntraPeri-SFS Non-ARS in HLA Class-I
 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
-<div align="center"><sub>Fig.5 SFS HLA genes Class-I <sub></div>
+<div align="center"><sub>Fig.6 SFS HLA genes Class-I <sub></div>
 <br/>
 
 ## IntraPeri-SFS Non-ARS in HLA Class-II 
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
-<div align="center"><sub>Fig.6 SFS HLA genes Class-II <sub></div>
+<div align="center"><sub>Fig.7 SFS HLA genes Class-II <sub></div>
 <br/>
