@@ -2,14 +2,14 @@
 
 
 --------------------------
-### European Population
+### Region under positive selection in European Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EUR_load3_gene_sfs_boot.png)
 <div align="center"><sub>Fig.1 Hitchhiking Load in region around positive selection European population <sub></div>
 
 <br/>
 
-### Asian Population
+### Region under positive selection Asian Population
 
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/EAS_load3_gene_sfs_boot.png)
 <div align="center"><sub>Fig.2 Hitchhiking Load in region around positive selection Asian population <sub></div>
