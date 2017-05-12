@@ -95,3 +95,19 @@
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/IntraPeri/sfs_coding_IntraPeri.HLA.Class2.png)
 <div align="center"><sub>Fig.7 SFS HLA genes Class-II <sub></div>
 <br/>
+
+
+
+  |GeneName     | EUR          |  EAS       |  AFR          |          SAS|
+  |:------------|-------------:|-----------:|--------------:|------------:|
+  |-   |AL136376.1    |  AL136376.1| AL136376.1    |  AL136376.1 |   
+  |-   |SF1           |            |               |         SF1 |        
+  |-          |RP11-505K9.4  |            | RP11-505K9.4  |   |      
+  |-          |AC093677.1    | AC093677.1 |  AC093677.1   |  AC093677.1 |      
+  |-          |DNAJB6        |  DNAJB6    |       DNAJB6  |   |      
+  |-          |EMC10         |            |               |EMC10   |      
+  |-          |BCLAF1        |            |        BCLAF1 |  BCLAF1 |      
+  |-          |MYBPC2        |            |       MYBPC2  |   |      
+  |-          |              |     EPHA6  |               | EPHA6  |      
+  |-          |              |            | RP11-47I22.3  |  RP11-47I22.3 |      
+  |-          |              |            |   DACH1       |  DACH1 |   
