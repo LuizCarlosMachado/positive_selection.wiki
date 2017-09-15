@@ -113,3 +113,22 @@ O resultado dessas simulações é apresentado na figura abaixo:
 **Conclusão Parcial**
 
 <p align="justify"> A re-amostragem que estávamos utilizando, como visto na figura 1, apresenta um viés para P-values extremos, caracterizando um erro do tipo II. As análises refeitas com a nova re-amostragem, que elimina esse viés, apresenta os mesmos resultados que as análises anteriores em todas as estatística, o P-value de todos os testes mudou, porém não o suficiente para tornar as estatísticas não-significantes. <p>
+
+
+
+
+
+[1] "|             |Oral Presentation |Round Table |Talks     |Special Talks  |General    |"
+[2] "|:------------|:-----------------|:-----------|:---------|:--------------|:----------|"
+[3] "|Sudeste      |0.6 (223)         |0.33 (171)  |0.08 (13) |0.08 (12)      |0.46 (419) |"
+[4] "|Sul          |0.42 (31)         |0.37 (30)   |0.33 (3)  |No participant |0.39 (64)  |"
+[5] "|Centro Oeste |0.42 (26)         |0.14 (36)   |0 (5)     |0 (1)          |0.24 (68)  |"
+[6] "|Nordeste     |0.56 (39)         |0.25 (16)   |0 (3)     |0 (2)          |0.43 (60)  |"
+[7] "|Norte        |0.56 (18)         |0.5 (10)    |1 (1)     |No participant |0.55 (29)  |"
+[8] "|Total        |0.55 (357)        |0.29 (304)  |0.12 (41) |0.06 (17)      |0.43 (650) |"
+attr(,"format")
+[1] "markdown"
+attr(,"class")
+[1] "knit_asis"
+attr(,"knit_cacheable")
+[1] NA
