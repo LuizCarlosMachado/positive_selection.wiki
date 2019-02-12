@@ -7,6 +7,6 @@ Comparamos as estatísticas Pdel/Pneu propostas pelo Fujita com a estatística p
 <div align="center"><sub>Fig.2 Violin Plot de SNPs neutros para anotações do Polyphen  e SIFT  <sub></div>
 
 
-**SNPs HighD selecionados em EAS**
+**SNPs HighD selecionados em EUR**
 ![](https://github.com/LuizCarlosMachado/positive_selection/blob/master/Figures/Comp.delta.PdelPneu.US_EUR.png)
 <div align="center"><sub>Fig.2 Violin Plot de SNPs neutros para anotações do Polyphen  e SIFT  <sub></div>
